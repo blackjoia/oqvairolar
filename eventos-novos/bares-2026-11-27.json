@@ -8,8 +8,13 @@
       "id": "vira-discos-lounge-act-felipe-saggin-hercules-2026-11-27",
       "titulo": "Vira Discos: Lounge Act com o seletor Felipe Saggin",
       "categoria": "musica",
-      "generos": ["Indie", "Rock"],
-      "atracoes": ["Felipe Saggin"],
+      "generos": [
+        "Indie",
+        "Rock"
+      ],
+      "atracoes": [
+        "Felipe Saggin"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Hercules",
       "endereco": "Rua Rio Grande do Sul, 1015 · Alvorada",
@@ -23,8 +28,12 @@
       "id": "leo-e-felipe-distrito-99-2026-11-27",
       "titulo": "Léo & Felipe ao vivo",
       "categoria": "musica",
-      "generos": ["Sertanejo"],
-      "atracoes": ["Léo & Felipe"],
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Léo & Felipe"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Distrito 99 Choperia",
       "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
@@ -37,8 +46,12 @@
       "id": "igor-stolfo-distrito-99-2026-11-28",
       "titulo": "Igor Stolfo e banda",
       "categoria": "musica",
-      "generos": ["Sertanejo"],
-      "atracoes": ["Igor Stolfo"],
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Igor Stolfo"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Distrito 99 Choperia",
       "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
@@ -51,8 +64,13 @@
       "id": "boka-vianna-zureta-rosin-distrito-99-2026-11-29",
       "titulo": "Boka Vianna & Zureta Rosin: rock nacional no pôr do sol",
       "categoria": "musica",
-      "generos": ["Rock"],
-      "atracoes": ["Boka Vianna", "Zureta Rosin"],
+      "generos": [
+        "Rock"
+      ],
+      "atracoes": [
+        "Boka Vianna",
+        "Zureta Rosin"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Distrito 99 Choperia",
       "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
@@ -65,8 +83,12 @@
       "id": "digao-boteco-choppbel-2026-11-27",
       "titulo": "Digão ao vivo",
       "categoria": "musica",
-      "generos": ["Sertanejo"],
-      "atracoes": ["Digão"],
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Digão"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Boteco Choppbel",
       "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
@@ -80,8 +102,12 @@
       "id": "jefferson-zanatta-boteco-choppbel-2026-11-28",
       "titulo": "Jefferson Zanatta ao vivo",
       "categoria": "musica",
-      "generos": ["Sertanejo"],
-      "atracoes": ["Jefferson Zanatta"],
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Jefferson Zanatta"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Boteco Choppbel",
       "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
@@ -95,21 +121,30 @@
       "id": "flashback-dj-android-bigorna-2026-11-28",
       "titulo": "Flashback com DJ Android",
       "categoria": "musica",
-      "generos": ["Eletrônica", "Pop"],
-      "atracoes": ["DJ Android"],
+      "generos": [
+        "Eletrônica",
+        "Pop"
+      ],
+      "atracoes": [
+        "DJ Android"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Bigorna Bar",
       "endereco": "Rua Octaviano Teixeira dos Santos",
       "instagram": "bigorna.bar",
       "inicio": "2026-11-28T22:00:00-03:00",
       "descricao": "Noite de clássicos que marcaram época com o flashback do DJ Android (@djandroidd). Evento com bandeira azul: acréscimo de R$ 1 em todos os produtos.",
-      "fonte": "https://www.instagram.com/bigorna.bar/p/DgNx_MTP8gY/"
+      "fonte": "https://www.instagram.com/bigorna.bar/p/DgNx_MTP8gY/",
+      "cartazUrl": "https://oquevairolar.com.br/cartazes/flashback-dj-android-bigorna.jpg",
+      "rev": 2
     },
     {
       "id": "techno-bar-do-plets-2026-11-28",
       "titulo": "Techno no Plets",
       "categoria": "musica",
-      "generos": ["Eletrônica"],
+      "generos": [
+        "Eletrônica"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Bar do Plets",
       "instagram": "bardoplets",
@@ -123,7 +158,10 @@
       "id": "odisseia-rock-festival-8-2027-01-23",
       "titulo": "8º Odisseia Rock Festival",
       "categoria": "musica",
-      "generos": ["Rock", "Metal"],
+      "generos": [
+        "Rock",
+        "Metal"
+      ],
       "cidade": "Francisco Beltrão",
       "localNome": "Parque de Exposições Jayme Canet Jr. (restaurante)",
       "endereco": "Centro de Eventos, Rua União da Vitória, Miniguaçu",
