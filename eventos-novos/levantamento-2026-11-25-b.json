@@ -191,12 +191,13 @@
         "Corrida de rua"
       ],
       "cidade": "Francisco Beltrão",
-      "localNome": "Francisco Beltrão (local a confirmar)",
+      "localNome": "Francisco Beltrão",
       "inicio": "2026-12-05T16:30:00-03:00",
       "preco": "R$ 60 (quase esgotada)",
       "ingressoUrl": "https://quedasadventure.com.br",
       "descricao": "Corrida infantil com percursos por idade e 50 vagas. Inscrição com camiseta, número de peito e medalha.",
-      "fonte": "https://diariodosudoeste.com.br/corrida-pela-vida-de-francisco-beltrao-segue-com-inscricoes/"
+      "fonte": "https://diariodosudoeste.com.br/corrida-pela-vida-de-francisco-beltrao-segue-com-inscricoes/",
+      "rev": 2
     }
   ]
 }
