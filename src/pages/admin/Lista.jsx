@@ -3,9 +3,10 @@ import { Link, useSearchParams } from 'react-router-dom'
 import Cartaz from '../../components/Cartaz'
 import { Download, MoreHorizontal, Plus } from 'lucide-react'
 import { listarTodos, mudarStatus, apagarEvento, criarEvento } from '../../lib/eventos'
-import { diaMes, mesCurto, hora, diaSemana } from '../../lib/datas'
+import { diaMes, mesCurto, hora, diaSemana, inicioDoDia } from '../../lib/datas'
 import { STATUS } from '../../lib/constantes'
 import { acharParecidos } from '../../lib/parecidos'
+import { agora } from '../../lib/relogio'
 
 const ABAS = [
   { id: 'proximos', nome: 'Próximos' },
@@ -24,7 +25,7 @@ export default function Lista() {
   const carregar = () => listarTodos().then(setEventos).catch((e) => { console.error(e); setErro('Erro ao carregar eventos: ' + e.message) })
   useEffect(() => { carregar() }, [])
 
-  const hoje = new Date(); hoje.setHours(0, 0, 0, 0)
+  const hoje = inicioDoDia()
   const contagem = useMemo(() => {
     const c = { proximos: 0, pendente: 0, rascunho: 0, passados: 0 }
     ;(eventos || []).forEach((e) => {
@@ -60,7 +61,7 @@ export default function Lista() {
     const dados = (eventos || []).map((e) => ({ ...e, inicio: e.inicio?.toISOString(), fim: e.fim?.toISOString() || null, criadoEm: e.criadoEm?.toDate?.().toISOString(), atualizadoEm: e.atualizadoEm?.toDate?.().toISOString() }))
     const a = document.createElement('a')
     a.href = URL.createObjectURL(new Blob([JSON.stringify(dados, null, 2)], { type: 'application/json' }))
-    a.download = `backup-eventos-${new Date().toISOString().slice(0, 10)}.json`
+    a.download = `backup-eventos-${agora().toISOString().slice(0, 10)}.json`
     a.click()
   }
 

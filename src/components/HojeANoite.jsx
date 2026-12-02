@@ -3,15 +3,16 @@ import { MapPin } from 'lucide-react'
 import Cartaz from './Cartaz'
 import { clique } from '../lib/visitas'
 import Bombando from './Bombando'
-import { faixaDia, horaDe, situacao } from '../lib/datas'
+import { faixaDia, horaDe, situacao, horaSP } from '../lib/datas'
 import { bombando } from '../lib/alta'
+import { agora as agoraApp } from '../lib/relogio'
 
 // Faixa de cartazes grandes no topo, deslizando como stories: o que rola hoje à noite.
 // Sem nada à noite, mostra o que tem hoje; sem nada hoje, o que tem amanhã.
-function escolher(eventos, agora = new Date()) {
+function escolher(eventos, agora = agoraApp()) {
   const naFaixa = (id) => { const [ini, fim] = faixaDia(id); return eventos.filter((e) => e.inicio < fim && (e.fim || e.inicio) >= ini && situacao(e, agora)?.tipo !== 'passou') }
   const hoje = naFaixa('hoje')
-  const noite = hoje.filter((e) => e.inicio.getHours() >= 17 || situacao(e, agora)?.tipo === 'agora')
+  const noite = hoje.filter((e) => horaSP(e.inicio) >= 17 || situacao(e, agora)?.tipo === 'agora')
   if (noite.length) return { titulo: 'Hoje à noite', itens: noite }
   if (hoje.length) return { titulo: 'Hoje', itens: hoje }
   const amanha = naFaixa('amanha')

@@ -6,6 +6,7 @@ import { db } from '../../lib/firebase'
 import { listarTodos } from '../../lib/eventos'
 import { CATEGORIAS } from '../../lib/constantes'
 import { Users, UserPlus, Eye, Ticket, Share2, Send, MousePointerClick, Inbox, CalendarDays, Plus, Link2, Copy, Check } from 'lucide-react'
+import { agora as agoraApp, agoraMs } from '../../lib/relogio'
 
 const PERIODOS = [[7, '7 dias'], [30, '30 dias'], [90, '90 dias']]
 const SEMANA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
@@ -39,7 +40,7 @@ export default function Estatisticas() {
   // Contas criadas (login com Google): total e quantas no período escolhido
   useEffect(() => {
     const col = collection(db, 'usuarios')
-    const desde = Timestamp.fromDate(new Date(Date.now() - dias * 86400000))
+    const desde = Timestamp.fromDate(new Date(agoraMs() - dias * 86400000))
     Promise.all([getCountFromServer(col), getCountFromServer(query(col, where('criadoEm', '>=', desde)))])
       .then(([t, p]) => setContas({ total: t.data().count, periodo: p.data().count }))
       .catch((e) => { console.error(e); setContas({ total: null, periodo: null }) })
@@ -55,7 +56,7 @@ export default function Estatisticas() {
 
     // Série por dia, com todos os dias do período (inclusive os zerados)
     const porDia = new Map()
-    for (let i = dias - 1; i >= 0; i--) porDia.set(chaveDia(new Date(Date.now() - i * 86400000)), { vis: new Set(), pag: 0 })
+    for (let i = dias - 1; i >= 0; i--) porDia.set(chaveDia(new Date(agoraMs() - i * 86400000)), { vis: new Set(), pag: 0 })
     paginas.forEach((v) => { const d = porDia.get(chaveDia(v.em)); if (d) { d.vis.add(v.visitante); d.pag++ } })
     const serie = [...porDia.entries()].map(([k, d]) => ({ k, visitantes: d.vis.size, paginas: d.pag }))
 
@@ -239,7 +240,7 @@ function GerarLink() {
 }
 
 function Resumo({ eventos }) {
-  const agora = new Date()
+  const agora = agoraApp()
   const pend = eventos.filter((e) => e.status === 'pendente').length
   const prox = eventos.filter((e) => e.status === 'publicado' && (e.fim || e.inicio) >= agora)
   const semana = prox.filter((e) => e.inicio - agora < 7 * 86400000).length

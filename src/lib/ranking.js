@@ -4,8 +4,9 @@ import { doc, getDoc, setDoc, serverTimestamp } from 'firebase/firestore'
 import { db, auth } from './firebase'
 import { km } from './distancia'
 import { clique } from './visitas'
+import { agora as agoraApp } from './relogio'
 
-export const mesAtual = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit' }).format(d).slice(0, 7)
+export const mesAtual = (d = agoraApp()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit' }).format(d).slice(0, 7)
 export const nomeMes = (m) => new Intl.DateTimeFormat('pt-BR', { month: 'long', timeZone: 'UTC' }).format(new Date(m + '-15T12:00:00Z'))
 
 export async function buscarRanking(mes = mesAtual()) {
@@ -14,7 +15,8 @@ export async function buscarRanking(mes = mesAtual()) {
 }
 
 // "Tô aqui" só no horário (30 min antes do início até o fim; sem fim, 8 horas depois) e com o local no mapa.
-export function janelaCheckin(e, agora = new Date()) {
+export function janelaCheckin(e, ref = agoraApp()) {
+  const agora = ref
   if (!e.lat || !e.lng) return false
   const ini = e.inicio.getTime() - 30 * 60000, fim = (e.fim || new Date(e.inicio.getTime() + 8 * 3600000)).getTime()
   return agora.getTime() >= ini && agora.getTime() <= fim

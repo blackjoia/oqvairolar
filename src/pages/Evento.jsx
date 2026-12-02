@@ -23,6 +23,7 @@ import { useAmigos } from '../lib/amigos-ctx'
 import Bora from '../components/Bora'
 import { marcarConviteVisto } from '../lib/amigos'
 import { CalendarDays, MapPin, Ticket, Instagram, CalendarPlus, Share2, Check, Navigation, ImageDown, ArrowLeft, PartyPopper, Star, Bell, BellRing, LoaderCircle, MessageCircle, MapPinCheck, Hand } from 'lucide-react'
+import { agora, agoraMs } from '../lib/relogio'
 
 export default function Evento() {
   const { id } = useParams()
@@ -203,8 +204,8 @@ export default function Evento() {
                 })()}</span></span>
               </div>
             )}
-            {e.inicio > new Date(Date.now() - 4 * 3600000) && <Bora evento={e} />}
-            {minha === 'vou' && e.inicio > new Date(Date.now() - 4 * 3600000) && (
+            {e.inicio > new Date(agoraMs() - 4 * 3600000) && <Bora evento={e} />}
+            {minha === 'vou' && e.inicio > new Date(agoraMs() - 4 * 3600000) && (
               <a onClick={() => clique('chamar-galera', e.id)} target="_blank" rel="noreferrer"
                 href={`https://wa.me/?text=${encodeURIComponent(`Bora? Eu vou no ${e.titulo}, ${rotuloDia(e.inicio).toLowerCase().replace(' · ', ', ')} ${asHora(e)}${e.localNome ? ` no ${e.localNome}` : ''}.\n${url}?o=galera`)}`}
                 className="btn mt-2 w-full border-2 border-accent bg-accent/15 py-3 text-ink hover:bg-accent/25">
@@ -220,7 +221,7 @@ export default function Evento() {
                 <button onClick={() => import('../lib/auth').then((m) => m.entrarComGoogle()).catch((x) => setAviso(x.message))} className="font-semibold text-brand-ink underline underline-offset-2">Faça login</button> para ver quais amigos vão.
               </p>
             )}
-            {lembrete.suporte && lembrete.suporte !== 'nao-suporta' && e.inicio > new Date() && (
+            {lembrete.suporte && lembrete.suporte !== 'nao-suporta' && e.inicio > agora() && (
               <>
                 <button onClick={alternarLembrete} disabled={lembrete.carregando} aria-pressed={lembrete.ligado}
                   className={`btn mt-2 w-full py-3 ${lembrete.ligado ? 'bg-brand/10 text-brand-ink' : 'border border-line bg-surface text-ink hover:bg-surface-2'}`}>

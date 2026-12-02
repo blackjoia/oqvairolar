@@ -8,13 +8,14 @@ import { useAmigos } from '../lib/amigos-ctx'
 import { rotuloDia, horaDe } from '../lib/datas'
 import { bombando, pontos } from '../lib/alta'
 import { useAuth } from '../lib/auth'
+import { agoraMs } from '../lib/relogio'
 
 // "Em alta na semana": os 5 eventos dos próximos 7 dias com mais "Eu vou" (e, no empate, mais acessos).
 // Numerados grandes, como uma lista de mais tocadas.
 export default function EmAlta({ eventos }) {
   const { user } = useAuth() || {}
   const { vao } = useAmigos()
-  const limite = Date.now() + 7 * 86400000
+  const limite = agoraMs() + 7 * 86400000
   const top = eventos.filter((e) => e.inicio.getTime() < limite && pontos(e) > 0)
     .sort((a, b) => pontos(b) - pontos(a) || a.inicio - b.inicio).slice(0, 5)
   if (top.length < 3) return null

@@ -6,6 +6,7 @@ import { Rodape } from './Inicio'
 import { useAuth } from '../lib/auth'
 import { buscarRanking, mesAtual, nomeMes, DEMO } from '../lib/ranking'
 import { ArrowLeft, Trophy, MapPin, Share2, Check, Crown, MapPinCheck, Timer } from 'lucide-react'
+import { agora as agoraApp } from '../lib/relogio'
 
 
 // Ranking do mês: quem mais foi em rolê e os bares mais movimentados. Zera todo dia 1º.
@@ -22,7 +23,7 @@ function Avatar({ x, tamanho = 'size-11', bar }) {
 
 const unidade = (n, bar) => bar ? (n === 1 ? 'check-in' : 'check-ins') : (n === 1 ? 'rolê' : 'rolês')
 const diasParaZerar = () => {
-  const agora = new Date(); const prox = new Date(agora.getFullYear(), agora.getMonth() + 1, 1)
+  const agora = agoraApp(); const [a, m] = mesAtual(agora).split('-').map(Number); const prox = new Date(`${m === 12 ? a + 1 : a}-${String(m === 12 ? 1 : m + 1).padStart(2, '0')}-01T00:00:00-03:00`)
   return Math.max(1, Math.ceil((prox - agora) / 86400000))
 }
 

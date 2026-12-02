@@ -21,6 +21,7 @@ import { filtro, clique } from '../lib/visitas'
 import { normalizar } from '../lib/parecidos'
 import { useMinhaPosicao, pedirLocalizacao, esquecerLocalizacao } from '../lib/distancia'
 import { X, CalendarX2, Search, Navigation, LoaderCircle, ArrowRight, WifiOff } from 'lucide-react'
+import { agora as agoraApp, agoraMs, useRelogio } from '../lib/relogio'
 
 const DIAS = [
   { id: 'todos', nome: 'Tudo' },
@@ -80,7 +81,8 @@ export default function Inicio() {
     })
   }, [])
 
-  const agora = new Date()
+  useRelogio() // redesenha se a hora do servidor chegar depois
+  const agora = agoraApp()
   const futuros = useMemo(() => (eventos || []).filter((e) => (e.fim || new Date(e.inicio.getTime() + 6 * 3600000)) > agora), [eventos])
 
   // Cidades com rolê, as com mais eventos primeiro: [nome, quantidade]
@@ -169,7 +171,7 @@ export default function Inicio() {
           </h1>
           <p className="mt-4 hidden max-w-xl text-muted md:block">Shows, festas, corridas e tudo o que tá rolando por aqui. Escolhe o rolê.{' '}
             <Link to="/semana" className="link-toque -my-2 whitespace-nowrap font-semibold text-brand-ink underline-offset-4 hover:underline">Ver a semana inteira <ArrowRight className="inline size-4 align-[-2px]" aria-hidden /></Link></p>
-          {RANKING_LIGADO && <Destaques semana={eventos ? eventos.filter((e) => e.inicio - Date.now() < 7 * 86400000).length : 0} />}
+          {RANKING_LIGADO && <Destaques semana={eventos ? eventos.filter((e) => e.inicio - agoraMs() < 7 * 86400000).length : 0} />}
           <label className="relative mt-4 block max-w-xl md:mt-5">
             <span className="sr-only">Buscar</span>
             <Search className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted" aria-hidden />

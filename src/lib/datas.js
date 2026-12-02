@@ -1,3 +1,5 @@
+import { agora } from './relogio'
+
 const TZ = 'America/Sao_Paulo'
 
 export const toDate = (v) => (v?.toDate ? v.toDate() : v instanceof Date ? v : v ? new Date(v) : null)
@@ -14,10 +16,22 @@ export const asHora = (e) => (e?.semHora ? '(horário a confirmar)' : `às ${hor
 export const dataLonga = (d) => fmt(d, { weekday: 'long', day: 'numeric', month: 'long' })
 export const chaveDia = (d) => fmt(d, { year: 'numeric', month: '2-digit', day: '2-digit' }) // dd/mm/aaaa
 
-export function inicioDoDia(d = new Date()) {
-  const x = new Date(d); x.setHours(0, 0, 0, 0); return x
+// Partes da data no fuso de São Paulo (vale para qualquer fuso configurado no aparelho).
+export function partesSP(d = agora()) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23', weekday: 'short' })
+    .formatToParts(d).map((x) => [x.type, x.value]))
+  const dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday)
+  return { ano: p.year, mes: p.month, dia: p.day, hora: Number(p.hour), dow }
 }
-export function addDias(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x }
+export const diaDaSemana = (d) => partesSP(d).dow // 0 dom ... 6 sáb
+export const horaSP = (d) => partesSP(d).hora
+
+// Meia-noite de São Paulo do dia de "d" (sem horário de verão desde 2019: sempre -03:00).
+export function inicioDoDia(d = agora()) {
+  const { ano, mes, dia } = partesSP(d)
+  return new Date(`${ano}-${mes}-${dia}T00:00:00-03:00`)
+}
+export function addDias(d, n) { return new Date(new Date(d).getTime() + n * 86400000) }
 
 export function rotuloDia(d) {
   const hoje = inicioDoDia()
@@ -37,7 +51,7 @@ export function faixaDia(id) {
     case 'amanha': return [addDias(hoje, 1), addDias(hoje, 2)]
     case 'fds': {
       // Sexta, sábado e domingo. Se já é fim de semana, começa hoje.
-      const dow = hoje.getDay() // 0 dom, 5 sex, 6 sáb
+      const dow = diaDaSemana(hoje) // 0 dom, 5 sex, 6 sáb
       const ateSegunda = dow === 0 ? 1 : 8 - dow
       const ini = dow === 0 || dow >= 5 ? hoje : addDias(hoje, 5 - dow)
       return [ini, addDias(hoje, ateSegunda)]
@@ -55,8 +69,8 @@ export function paraInputLocal(d) {
 }
 
 // "Rolando agora", "Começa em 2h" ou "Já rolou". Sem hora de fim, conta 4 horas de evento.
-export function situacao(e, agora = new Date()) {
-  const ini = e.inicio, fim = e.fim || new Date(ini.getTime() + 4 * 3600000)
+export function situacao(e, ref = agora()) {
+  const agora = ref, ini = e.inicio, fim = e.fim || new Date(ini.getTime() + 4 * 3600000)
   if (agora >= fim) return { tipo: 'passou', texto: 'Já rolou' }
   if (agora >= ini) return { tipo: 'agora', texto: 'Rolando agora' }
   const min = Math.round((ini - agora) / 60000)

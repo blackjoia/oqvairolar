@@ -4,6 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // Dia em que esta versão foi gerada: o relógio do app nunca mostra uma data anterior a ela (src/lib/relogio.js).
+  define: { __PUBLICADO_EM__: JSON.stringify(new Date().toISOString()) },
   build: {
     rollupOptions: {
       output: {
