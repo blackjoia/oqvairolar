@@ -1,0 +1,55 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "thiago-e-clara-quintal-bar-realeza-2026-12-04",
+      "titulo": "Thiago e Clara no Quintal Bar",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo",
+        "Rock"
+      ],
+      "atracoes": [
+        "Thiago e Clara"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Quintal Bar",
+      "endereco": "Av. Bruno Zuttion · anexo ao CTG Sinuelo da Saudade",
+      "lat": -25.7649968,
+      "lng": -53.5243231,
+      "instagram": "quintalbar_gastronomia",
+      "inicio": "2026-12-04T21:00:00-03:00",
+      "semHora": true,
+      "preco": "Chopp a R$ 5 a caneca",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/hn9cf8sh31r4uigme9ta.jpg",
+      "descricao": "Sexta de sertanejo e rock nacional com Thiago e Clara. Chopp a R$ 5 a caneca.",
+      "fonte": "https://www.instagram.com/p/DgTKw0TyADA/"
+    },
+    {
+      "id": "grupo-balancae-quintal-bar-realeza-2026-12-11",
+      "titulo": "Grupo Balançae no Quintal Bar",
+      "categoria": "musica",
+      "generos": [
+        "Pagode"
+      ],
+      "atracoes": [
+        "Grupo Balançae"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Quintal Bar",
+      "endereco": "Av. Bruno Zuttion · anexo ao CTG Sinuelo da Saudade",
+      "lat": -25.7649968,
+      "lng": -53.5243231,
+      "instagram": "quintalbar_gastronomia",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada livre",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/agyly7vioxgji9l1cnb4.jpg",
+      "descricao": "Pagodinho de respeito com o Grupo Balançae, a partir das 21h. Reserve sua mesa.",
+      "fonte": "https://www.instagram.com/p/DgTLNDpyHdW/"
+    }
+  ]
+}
