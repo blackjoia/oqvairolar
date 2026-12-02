@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import Cartaz from '../../components/Cartaz'
+import QuemVaiAdmin from '../../components/QuemVaiAdmin'
 import { Download, MoreHorizontal, Plus } from 'lucide-react'
 import { listarTodos, mudarStatus, apagarEvento, criarEvento } from '../../lib/eventos'
 import { diaMes, mesCurto, hora, diaSemana, inicioDoDia } from '../../lib/datas'
@@ -105,6 +106,7 @@ export default function Lista() {
               )}
               {e.destaque && <span className="mt-0.5 mr-1 inline-block rounded-full bg-brand px-2 py-0.5 text-xs font-bold text-on-brand">Destaque</span>}
               {e.serie && <span className="mt-0.5 inline-block rounded-full border border-line px-2 py-0.5 text-xs text-muted">Repete</span>}
+              {e.status === 'publicado' && <QuemVaiAdmin evento={e} />}
             </div>
             <div className="flex shrink-0 flex-col gap-1 sm:flex-row">
               {e.status !== 'publicado'

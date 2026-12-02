@@ -137,3 +137,12 @@ export async function registrarAparelho(uid) {
   await setDoc(ref, { tokens: arrayUnion(token), em: serverTimestamp() }, { merge: true })
     .catch(() => setDoc(ref, { tokens: [token], em: serverTimestamp() }))
 }
+
+// Painel admin: todas as presenças de um evento com o nome de quem marcou (as regras liberam tudo para o admin).
+export async function presencasDoEvento(eventoId) {
+  const snap = await getDocs(query(collection(db, 'presencas'), where('eventoId', '==', eventoId)))
+  const ps = snap.docs.map((d) => d.data())
+  const us = await Promise.all(ps.map((p) => (p.uid ? buscarUsuario(p.uid) : null)))
+  return ps.map((p, i) => ({ ...p, usuario: us[i], em: p.em?.toDate?.() || null }))
+    .sort((a, b) => (a.tipo === b.tipo ? (b.em || 0) - (a.em || 0) : a.tipo === 'vou' ? -1 : 1))
+}
