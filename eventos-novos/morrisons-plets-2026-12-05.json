@@ -1,0 +1,24 @@
+{
+  "comum": {"status": "publicado", "origem": "importado"},
+  "eventos": [
+    {
+      "id": "morrisons-tributo-the-doors-plets-2026-12-05",
+      "titulo": "Morrisons: tributo ao The Doors",
+      "categoria": "musica",
+      "generos": ["Rock", "Cover"],
+      "atracoes": ["Morrisons"],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar do Plets",
+      "endereco": "Rua Florianópolis, 155 · Centro",
+      "lat": -26.073281,
+      "lng": -53.0559627,
+      "instagram": "bardoplets",
+      "inicio": "2026-12-05T22:00:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/yfso2xf6qsazsr5yklyl.jpg",
+      "descricao": "Sábado de rock no Plets: Morrisons faz cover de The Doors, com os clássicos ao vivo. Entrada gratuita.",
+      "fonte": "https://www.instagram.com/p/DgdIVJ0Rn5y/"
+    }
+  ]
+}
