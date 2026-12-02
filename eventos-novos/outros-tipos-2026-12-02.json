@@ -1,0 +1,279 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "super-sabadao-perola-negra-universitaria-tradicao-2026-12-05",
+      "titulo": "Super Sabadão com Pérola Negra e Universitária",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Pérola Negra",
+        "Universitária"
+      ],
+      "cidade": "Coronel Vivida",
+      "localNome": "Tradição Centro de Eventos",
+      "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+      "lat": -25.9307025,
+      "lng": -52.7184933,
+      "instagram": "tradicaocentrodeeventos",
+      "inicio": "2026-12-05T23:00:00-03:00",
+      "gratuito": false,
+      "preco": "Ingressos antecipados (46) 99131-4400 · mulheres não pagam até as 23h",
+      "descricao": "Baile com duas atrações e cinco horas de festa: Pérola Negra (turnê de 24 anos) e Universitária. Mulheres não pagam chegando até as 23h. Camarotes: (46) 99117-7700.",
+      "fonte": "https://www.instagram.com/p/DgYmiFSh-fY/"
+    },
+    {
+      "id": "domingueira-banda-cruzeiro-ctg-recordando-os-pagos-2026-12-06",
+      "titulo": "Domingueira com Banda Cruzeiro",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Gaúcha / Nativista"
+      ],
+      "atracoes": [
+        "Banda Cruzeiro"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "CTG Recordando os Pagos",
+      "endereco": "Rua Maringá, 922 · Vila Nova",
+      "lat": -26.0775351,
+      "lng": -53.0410653,
+      "instagram": "ctgrecordandofb",
+      "inicio": "2026-12-06T15:00:00-03:00",
+      "gratuito": false,
+      "preco": "R$ 30",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/hjophsxnnrzhxvvj4fwb.jpg",
+      "descricao": "Tarde de baile no CTG Recordando os Pagos, ao som da Banda Cruzeiro.",
+      "fonte": "https://www.instagram.com/p/DgXyje4BdBM/"
+    },
+    {
+      "cidade": "Itapejara d'Oeste",
+      "instagram": "departamentodeculturaitapejara",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/sgsjdahmu15w1veagh05.webp",
+      "fonte": "https://www.instagram.com/p/Dfz6pRtIoiE/",
+      "id": "feican-festival-itapejarense-da-cancao-2026-12-10",
+      "titulo": "FEICAN: Festival Itapejarense da Canção",
+      "categoria": "cultura",
+      "generos": [
+        "Festival"
+      ],
+      "localNome": "Centro de Eventos Victor Getúlio Piazza",
+      "endereco": "Rua Darci Dalmolin · Centro",
+      "lat": -25.9601809,
+      "lng": -52.8090795,
+      "inicio": "2026-12-10T20:00:00-03:00",
+      "fim": "2026-12-12T23:59:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Três noites de festival da canção (10, 11 e 12/12), na programação dos 62 anos de Itapejara d'Oeste."
+    },
+    {
+      "cidade": "Itapejara d'Oeste",
+      "instagram": "departamentodeculturaitapejara",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/sgsjdahmu15w1veagh05.webp",
+      "fonte": "https://www.instagram.com/p/Dfz6pRtIoiE/",
+      "id": "final-municipal-futebol-itapejara-2026-12-12",
+      "titulo": "Final do Campeonato Municipal de Futebol de Itapejara",
+      "categoria": "esporte",
+      "generos": [
+        "Futebol"
+      ],
+      "localNome": "Estádio Municipal João Oldoni",
+      "lat": -25.9600043,
+      "lng": -52.8111774,
+      "inicio": "2026-12-12T15:00:00-03:00",
+      "semHora": true,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Decisão do Campeonato Municipal de Futebol, na programação dos 62 anos de Itapejara d'Oeste."
+    },
+    {
+      "cidade": "Itapejara d'Oeste",
+      "instagram": "departamentodeculturaitapejara",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/sgsjdahmu15w1veagh05.webp",
+      "fonte": "https://www.instagram.com/p/Dfz6pRtIoiE/",
+      "id": "tarde-da-familia-itapejara-2026-12-13",
+      "titulo": "Tarde da Família com Rakel Teixeira",
+      "categoria": "outros",
+      "generos": [
+        "Infantil",
+        "Natal"
+      ],
+      "atracoes": [
+        "Rakel Teixeira"
+      ],
+      "localNome": "Arena Coberta do Largo da Paz",
+      "lat": -25.9604635,
+      "lng": -52.80905,
+      "inicio": "2026-12-13T14:00:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Brinquedos e chocolates para crianças de 0 a 12 anos, infláveis, algodão-doce, pipoca e show com Rakel Teixeira. Faz parte dos 62 anos de Itapejara d'Oeste."
+    },
+    {
+      "cidade": "Itapejara d'Oeste",
+      "instagram": "departamentodeculturaitapejara",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/sgsjdahmu15w1veagh05.webp",
+      "fonte": "https://www.instagram.com/p/Dfz6pRtIoiE/",
+      "id": "cleiton-e-camargo-aniversario-itapejara-2026-12-13",
+      "titulo": "Cleiton & Camargo no aniversário de Itapejara",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Cleiton & Camargo"
+      ],
+      "localNome": "Arena Coberta do Largo da Paz",
+      "lat": -25.9604635,
+      "lng": -52.80905,
+      "inicio": "2026-12-13T21:30:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Show de aniversário dos 62 anos de Itapejara d'Oeste."
+    },
+    {
+      "id": "farms-6a-edicao-dois-vizinhos-2026-12-12",
+      "titulo": "Farm's 6ª edição",
+      "categoria": "festa",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Menor Teteu",
+        "Paula Machado",
+        "Os Dalpizzol",
+        "Willian Isaac",
+        "Yan Vitor"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Borraio do Borsatti",
+      "endereco": "Rua Araucária · Vitória",
+      "lat": -25.7138466,
+      "lng": -53.0834847,
+      "instagram": "farmsdv",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Ingressos no eventfest.com.br · mesas e camarotes (46) 99923-0242",
+      "ingressoUrl": "https://eventfest.com.br/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ajz1qpwt7t4kxlbhrsso.jpg",
+      "descricao": "A festa agro de Dois Vizinhos chega à 6ª edição com Menor Teteu cantando sertanejo, Paula Machado, Os Dalpizzol, o violinista Willian Isaac e o DJ Yan Vitor.",
+      "fonte": "https://www.instagram.com/p/DgavvoIRr4d/"
+    },
+    {
+      "id": "exposicao-belezas-brasileiras-dois-vizinhos-2026-12-12",
+      "titulo": "Exposição Belezas Brasileiras",
+      "categoria": "cultura",
+      "generos": [
+        "Exposição"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Biblioteca Pública Municipal",
+      "endereco": "Av. Pref. Dedi Barrichello Montagner, 191 · Centro Norte",
+      "lat": -25.7485797,
+      "lng": -53.0542687,
+      "instagram": "culturadvz",
+      "inicio": "2026-12-12T19:30:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/zvnnynab5gub4f7czsgr.jpg",
+      "descricao": "Abertura da exposição com cerca de 35 obras dos alunos das Oficinas de Artes Plásticas e mostra de artesanato. Algumas peças estarão à venda, com o valor indo todo para os autores.",
+      "fonte": "https://www.instagram.com/p/DgIx1BTsCB9/"
+    },
+    {
+      "id": "domingueira-ebanos-aquas-club-2026-12-13",
+      "titulo": "Domingueira com Banda Ébanos",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Ébanos"
+      ],
+      "cidade": "Salto do Lontra",
+      "localNome": "Aquas Club",
+      "lat": -25.797868,
+      "lng": -53.319372,
+      "instagram": "clubaquas",
+      "inicio": "2026-12-13T17:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Domingueira no Aquas Club com a Banda Ébanos.",
+      "fonte": "https://www.instagram.com/p/DgP4TujNhwd/"
+    },
+    {
+      "id": "festival-de-verao-bison-e-comassetto-splendore-2026-12-19",
+      "titulo": "Festival de Verão com Bison & Comassetto e Resenha da Muerada",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Bison & Comassetto",
+        "Resenha da Muerada"
+      ],
+      "cidade": "Chopinzinho",
+      "localNome": "Splendore Centro de Eventos",
+      "lat": -25.8653239,
+      "lng": -52.5192726,
+      "instagram": "splendorecentrodeeventos",
+      "inicio": "2026-12-19T22:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Ingressos no ingressonacional.com.br · camarotes (46) 99933-4036",
+      "ingressoUrl": "https://www.ingressonacional.com.br/",
+      "descricao": "Festival de Verão no Splendore com Bison & Comassetto e a Resenha da Muerada.",
+      "fonte": "https://www.instagram.com/p/DgFnlqSRANr/"
+    },
+    {
+      "id": "reveillon-renascenca-lago-yara-2026-12-30",
+      "titulo": "Réveillon de Renascença no Lago Yara",
+      "categoria": "festa",
+      "generos": [
+        "Réveillon e Carnaval"
+      ],
+      "cidade": "Renascença",
+      "localNome": "Parque Yara (Lago Municipal)",
+      "lat": -26.1572222,
+      "lng": -52.9611111,
+      "instagram": "prefeituraderenascenca",
+      "inicio": "2026-12-30T20:00:00-03:00",
+      "fim": "2026-12-31T23:59:00-03:00",
+      "semHora": true,
+      "gratuito": true,
+      "preco": "Festa pública",
+      "descricao": "A Prefeitura de Renascença faz as festividades de Réveillon nos dias 30 e 31 de dezembro no Lago Yara. As atrações ainda não foram anunciadas.",
+      "fonte": "https://www.instagram.com/p/Dgcq5jNRXzW/"
+    },
+    {
+      "id": "reveillon-el-toro-evi-goffin-pato-branco-2026-12-31",
+      "titulo": "Réveillon El Toro com Evi Goffin",
+      "categoria": "festa",
+      "generos": [
+        "Réveillon e Carnaval"
+      ],
+      "atracoes": [
+        "Evi Goffin",
+        "DJ André Zanella"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Centro de Eventos El Toro",
+      "lat": -26.2233645,
+      "lng": -52.6726004,
+      "instagram": "centrodeeventoseltoro",
+      "inicio": "2026-12-31T21:00:00-03:00",
+      "gratuito": false,
+      "preco": "Ingressos no ticketmais.com.br, com opções de ceia",
+      "ingressoUrl": "https://www.ticketmais.com.br/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/j6awmnhhmdlp5fpglbez.jpg",
+      "descricao": "Virada com Evi Goffin, a voz do Lasgo, ao vivo, e o DJ André Zanella. Ingressos também na Churrascaria El Toro e no Asia Club Gastrobar.",
+      "fonte": "https://www.instagram.com/p/DgcseEUSKnD/"
+    }
+  ]
+}
