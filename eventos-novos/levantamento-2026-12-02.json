@@ -1,0 +1,903 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "karaoke-choppbel-2026-12-03",
+      "titulo": "Karaokê no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Karaokê"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "inicio": "2026-12-03T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: noite de karaokê. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "fran-soares-choppbel-2026-12-04",
+      "titulo": "Fran Soares no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Fran Soares"
+      ],
+      "inicio": "2026-12-04T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Fran Soares ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "julio-ao-vivo-choppbel-2026-12-05",
+      "titulo": "Júlio ao vivo no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Júlio"
+      ],
+      "inicio": "2026-12-05T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Júlio ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "karaoke-choppbel-2026-12-10",
+      "titulo": "Karaokê no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Karaokê"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "inicio": "2026-12-10T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: noite de karaokê. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "jorge-lara-choppbel-2026-12-11",
+      "titulo": "Jorge Lara no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Jorge Lara"
+      ],
+      "inicio": "2026-12-11T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Jorge Lara ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "michele-e-fernando-choppbel-2026-12-12",
+      "titulo": "Michele & Fernando no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Michele & Fernando"
+      ],
+      "inicio": "2026-12-12T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Michele & Fernando ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "showke-com-luizao-da-moda-choppbel-2026-12-17",
+      "titulo": "Showkê com Luizão da Moda",
+      "categoria": "musica",
+      "generos": [
+        "Karaokê",
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Luizão da Moda"
+      ],
+      "inicio": "2026-12-17T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Luizão da Moda ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "os-compadres-choppbel-2026-12-18",
+      "titulo": "Os Compadres no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Os Compadres"
+      ],
+      "inicio": "2026-12-18T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Os Compadres ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "gean-e-flavio-choppbel-2026-12-19",
+      "titulo": "Gean & Flávio no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Gean & Flávio"
+      ],
+      "inicio": "2026-12-19T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Gean & Flávio ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "michel-dutra-choppbel-2026-12-23",
+      "titulo": "Michel Dutra no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Michel Dutra"
+      ],
+      "inicio": "2026-12-23T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Michel Dutra ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "vinicius-e-cuiabano-choppbel-2026-12-26",
+      "titulo": "Vinícius & Cuiabano no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Vinícius & Cuiabano"
+      ],
+      "inicio": "2026-12-26T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Vinícius & Cuiabano ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "henri-e-andri-choppbel-2026-12-30",
+      "titulo": "Henri & Andri no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Henri & Andri"
+      ],
+      "inicio": "2026-12-30T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Henri & Andri ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "jeferson-zanatta-choppbel-2027-01-02",
+      "titulo": "Jeferson Zanatta no Boteco Choppbel",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Boteco Choppbel",
+      "endereco": "Rua Curitiba, 1127 · Presidente Kennedy",
+      "lat": -26.0750054,
+      "lng": -53.0471314,
+      "instagram": "botecochoppbelfb",
+      "atracoes": [
+        "Jeferson Zanatta"
+      ],
+      "inicio": "2027-01-02T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Jeferson Zanatta ao vivo. Horário a confirmar.",
+      "fonte": "https://www.instagram.com/p/DgbAuK7CVpm/"
+    },
+    {
+      "id": "quadradinho-sertanejo-antony-willian-box46-2026-12-03",
+      "titulo": "Quadradinho Sertanejo: Antony e Willian + DJ Pepo",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Box46 Conveniência",
+      "endereco": "Av. Júlio Assis Cavalheiro, 1931 · Industrial",
+      "lat": -26.0821569,
+      "lng": -53.0477959,
+      "instagram": "box46conveniencia",
+      "atracoes": [
+        "Antony e Willian",
+        "DJ Pepo"
+      ],
+      "preco": "Elas free · eles R$ 25",
+      "inicio": "2026-12-03T21:00:00-03:00",
+      "semHora": true,
+      "descricao": "Quinta de modão na Box 46 com Antony e Willian e DJ Pepo. Promoções até 23h59.",
+      "fonte": "https://www.instagram.com/p/DgVyM_Iiwwf/"
+    },
+    {
+      "id": "the-who-knows-formosa-pub-2026-12-04",
+      "titulo": "The Who Knows: rock and roll",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Formosa Pub",
+      "endereco": "Rua Ponta Grossa, 2080 · Centro",
+      "lat": -26.0758613,
+      "lng": -53.053133,
+      "instagram": "formosapub",
+      "atracoes": [
+        "The Who Knows"
+      ],
+      "preco": "R$ 10",
+      "inicio": "2026-12-04T20:30:00-03:00",
+      "descricao": "The Who Knows (Angelo Roman, Marcos Damke, Douglas Godoy e Mauricio Escher) no Formosa. Reservas pelo WhatsApp (46) 99103-7545.",
+      "fonte": "https://www.instagram.com/formosapub/p/DgVuSZ9FmLG/"
+    },
+    {
+      "id": "juliana-mattos-balken-2026-12-04",
+      "titulo": "Juliana Mattos, a loira dos modão",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "atracoes": [
+        "Juliana Mattos"
+      ],
+      "inicio": "2026-12-04T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Música ao vivo no Balken com Juliana Mattos.",
+      "fonte": "https://www.instagram.com/p/DgceTBWRPpV/"
+    },
+    {
+      "id": "michele-fernando-balken-2026-12-05",
+      "titulo": "Michele e Fernando no Balken",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "atracoes": [
+        "Michele e Fernando"
+      ],
+      "inicio": "2026-12-05T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Música ao vivo no Balken com Michele e Fernando, \"a dupla é sucesso\".",
+      "fonte": "https://www.instagram.com/p/DgceTBWRPpV/"
+    },
+    {
+      "id": "cacio-marcos-consulado-2026-12-04",
+      "titulo": "Cácio & Marcos no Consulado",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo",
+        "Funk"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Consulado",
+      "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+      "lat": -26.0756132,
+      "lng": -53.0442116,
+      "instagram": "consuladopubbar",
+      "atracoes": [
+        "Cácio & Marcos"
+      ],
+      "inicio": "2026-12-04T23:00:00-03:00",
+      "semHora": true,
+      "descricao": "Os reis do funknejo, Cácio & Marcos, no Consulado.",
+      "fonte": "https://www.instagram.com/consuladopubbar/"
+    },
+    {
+      "id": "panic-funk-consulado-2026-12-05",
+      "titulo": "Panic Funk no Consulado",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Consulado",
+      "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+      "lat": -26.0756132,
+      "lng": -53.0442116,
+      "instagram": "consuladopubbar",
+      "atracoes": [
+        "Panic Funk",
+        "DJ Marqz"
+      ],
+      "inicio": "2026-12-05T23:00:00-03:00",
+      "semHora": true,
+      "descricao": "Noite de funk e mega funk com Panic Funk e DJ Marqz.",
+      "fonte": "https://www.instagram.com/consuladopubbar/"
+    },
+    {
+      "id": "boiler-consulado-2026-12-06",
+      "titulo": "Boiler no Consulado",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Consulado",
+      "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+      "lat": -26.0756132,
+      "lng": -53.0442116,
+      "instagram": "consuladopubbar",
+      "atracoes": [
+        "DJ La Porte",
+        "DJ Melt",
+        "DJ Matheus Mello"
+      ],
+      "inicio": "2026-12-06T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "Domingo de Boiler: DJs com a pista no telão. DJ La Porte, DJ Melt e DJ Matheus Mello.",
+      "fonte": "https://www.instagram.com/consuladopubbar/"
+    },
+    {
+      "id": "tchulinhus-plets-2026-12-04",
+      "titulo": "Tchulinhus no Plets",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica",
+        "Funk"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar do Plets",
+      "endereco": "Rua Florianópolis, 155 · Centro",
+      "lat": -26.073281,
+      "lng": -53.0559627,
+      "instagram": "bardoplets",
+      "atracoes": [
+        "Tchulinhus"
+      ],
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-04T22:00:00-03:00",
+      "descricao": "DJ Tchulinhus no som: funk, dancehall, rock doido, tecnobrega e hyperpop.",
+      "fonte": "https://www.instagram.com/p/DgYvTPRgrBH/"
+    },
+    {
+      "id": "caso-marcado-rainha-musical-challe-2026-12-04",
+      "titulo": "Caso Marcado + Rainha Musical",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Challé Clube",
+      "endereco": "PR-483, km 2 · Água Branca",
+      "lat": -26.1060121,
+      "lng": -53.0580244,
+      "instagram": "challeclubeoficial",
+      "atracoes": [
+        "Banda Caso Marcado",
+        "Rainha Musical"
+      ],
+      "preco": "Até 23h: elas R$ 20, eles R$ 40 (bilheteria)",
+      "inicio": "2026-12-04T23:00:00-03:00",
+      "descricao": "Bailão no Challé com a Banda Caso Marcado às 23h e Rainha Musical fechando a festa.",
+      "fonte": "https://www.instagram.com/p/DgbKk5xz1rH/"
+    },
+    {
+      "id": "banda-real-do-pr-caldeirao-2026-12-05",
+      "titulo": "Banda Real do PR no Caldeirão",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Caldeirão Francisco Beltrão",
+      "endereco": "Rod. Ricieri Cella",
+      "lat": -26.0225425,
+      "lng": -53.0516776,
+      "instagram": "caldeiraocasasdeshowsfb",
+      "atracoes": [
+        "Banda Real do PR"
+      ],
+      "preco": "Mulheres free a noite toda · homens R$ 40 até 23h",
+      "inicio": "2026-12-05T23:00:00-03:00",
+      "semHora": true,
+      "descricao": "Bailão com a Banda Real a noite toda.",
+      "fonte": "https://www.instagram.com/p/DgaXprtBEu2/"
+    },
+    {
+      "id": "eletro-party-magic-2026-12-19",
+      "titulo": "Eletro Party · Magic",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Francisco Beltrão (local a divulgar)",
+      "instagram": "box46conveniencia",
+      "inicio": "2026-12-19T22:00:00-03:00",
+      "semHora": true,
+      "descricao": "Nova edição da Eletro Party, com estreias no line-up. Local e atrações ainda a divulgar.",
+      "fonte": "https://www.instagram.com/p/DgbKfILRs1R/"
+    },
+    {
+      "id": "verao-nobar-murilo-santini-2026-12-03",
+      "titulo": "Inauguração do Verão noBar: Murilo e Santini + DJ Bocchi",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo",
+        "Funk"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "atracoes": [
+        "Murilo e Santini",
+        "DJ Bocchi"
+      ],
+      "gratuito": true,
+      "preco": "Entrada grátis",
+      "inicio": "2026-12-03T21:00:00-03:00",
+      "semHora": true,
+      "descricao": "QuintaNeja com Murilo e Santini e depois DJ Bocchi no funk.",
+      "fonte": "https://www.instagram.com/p/Dga-vyfEknb/"
+    },
+    {
+      "id": "loez-deh-nobar-pb-2026-12-04",
+      "titulo": "Loez + Deh no noBar",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "atracoes": [
+        "Loez",
+        "Deh"
+      ],
+      "preco": "Universitário grátis · clube R$ 30",
+      "inicio": "2026-12-04T22:00:00-03:00",
+      "semHora": true,
+      "descricao": "Estreia dos sete drinks novos do noBar, com Loez e Deh.",
+      "fonte": "https://www.instagram.com/p/Dga-vyfEknb/"
+    },
+    {
+      "id": "after-intermed-nobar-pb-2026-12-05",
+      "titulo": "After Intermed 2026",
+      "categoria": "festa",
+      "generos": [
+        "Universitária"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "fim": "2026-12-06T04:00:00-03:00",
+      "atracoes": [
+        "Medbox",
+        "DJ Thiago PR",
+        "DJ Alysson Jantara"
+      ],
+      "inicio": "2026-12-05T22:00:00-03:00",
+      "semHora": true,
+      "descricao": "After do Intermed com mais de 20 atléticas: Medbox até 0h, DJ Thiago PR (0h às 2h) e DJ Alysson Jantara (2h às 4h).",
+      "fonte": "https://www.instagram.com/p/Dga-vyfEknb/"
+    },
+    {
+      "id": "kaue-davi-nobar-pb-2026-12-06",
+      "titulo": "Final da Copa do Brasil + Kaue e Davi",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "atracoes": [
+        "Kaue e Davi"
+      ],
+      "inicio": "2026-12-06T15:30:00-03:00",
+      "descricao": "Palmeiras x Grêmio no telão (bar abre às 15h30) e depois do jogo sertanejo com Kaue e Davi.",
+      "fonte": "https://www.instagram.com/p/Dga-vyfEknb/"
+    },
+    {
+      "id": "acordes-pela-vida-rock-de-galpao-2026-12-11",
+      "titulo": "Acordes pela Vida: Orquestra Sanfônica + Rock de Galpão",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Clube Pinheiros",
+      "endereco": "R. Itapuã, 1588 · Parzianello",
+      "lat": -26.2202195,
+      "lng": -52.6660069,
+      "atracoes": [
+        "Orquestra Sanfônica de Pato Branco",
+        "Rock de Galpão"
+      ],
+      "preco": "1º lote R$ 80",
+      "inicio": "2026-12-11T20:30:00-03:00",
+      "descricao": "Orquestra Sanfônica de Pato Branco e a banda gaúcha Rock de Galpão (turnê \"De Boina, Alpargata e Bombacha\"). A renda vai para o Grupo de Apoio à Mama (Gama) e o Hospital do Câncer. Ingresso por Pix pelo QR Code da divulgação, comprovante pelo WhatsApp (46) 98402-2585.",
+      "fonte": "https://conectapatobranco.com.br/"
+    },
+    {
+      "id": "festival-da-cancao-renascenca-2026-12-02",
+      "titulo": "Festival Municipal da Canção de Renascença",
+      "categoria": "musica",
+      "generos": [
+        "Ao vivo"
+      ],
+      "cidade": "Renascença",
+      "localNome": "Centro Paroquial Cristo Rei",
+      "endereco": "R. Nereu Ramos · Centro",
+      "lat": -26.1578912,
+      "lng": -52.9699132,
+      "fim": "2026-12-03T23:00:00-03:00",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "atracoes": [
+        "Banda Herança Sonora"
+      ],
+      "inicio": "2026-12-02T19:00:00-03:00",
+      "descricao": "32 cantores em cinco categorias, com a Banda Herança Sonora. Eliminatória na quarta (02/12) e final na quinta (03/12), a partir das 19h.",
+      "fonte": "https://jornaldebeltrao.com.br/"
+    },
+    {
+      "id": "nbb-pato-basquete-pinheiros-2026-12-02",
+      "titulo": "NBB: Pato Basquete x Pinheiros",
+      "categoria": "esporte",
+      "generos": [
+        "Basquete"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Ginásio do Sesi",
+      "endereco": "Sesi Pato Branco",
+      "lat": -26.234993,
+      "lng": -52.6799046,
+      "instagram": "patobasquete",
+      "atracoes": [
+        "Pato Basquete",
+        "Pinheiros"
+      ],
+      "preco": "R$ 15 + 1 brinquedo",
+      "inicio": "2026-12-02T19:30:00-03:00",
+      "descricao": "Jogo do NBB no Sesi com ação solidária: ingresso promocional de R$ 15 + um brinquedo (Campanha do Brinquedo Sesc/RPC).",
+      "fonte": "https://www.instagram.com/patobasquete/"
+    },
+    {
+      "id": "nbb-pato-basquete-sesi-franca-2026-12-05",
+      "titulo": "NBB: Pato Basquete x Sesi Franca",
+      "categoria": "esporte",
+      "generos": [
+        "Basquete"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Ginásio do Sesi",
+      "endereco": "Sesi Pato Branco",
+      "lat": -26.234993,
+      "lng": -52.6799046,
+      "instagram": "patobasquete",
+      "atracoes": [
+        "Pato Basquete",
+        "Sesi Franca"
+      ],
+      "inicio": "2026-12-05T18:00:00-03:00",
+      "descricao": "8ª rodada do NBB no Ginásio do Sesi.",
+      "fonte": "https://lnb.com.br/nbb/tabela-de-jogos/"
+    },
+    {
+      "id": "nbb-pato-basquete-basket-osasco-2026-12-13",
+      "titulo": "NBB: Pato Basquete x Basket Osasco",
+      "categoria": "esporte",
+      "generos": [
+        "Basquete"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Ginásio do Sesi",
+      "endereco": "Sesi Pato Branco",
+      "lat": -26.234993,
+      "lng": -52.6799046,
+      "instagram": "patobasquete",
+      "atracoes": [
+        "Pato Basquete",
+        "Basket Osasco"
+      ],
+      "inicio": "2026-12-13T11:00:00-03:00",
+      "descricao": "10ª rodada do NBB no Ginásio do Sesi. Último jogo em casa no ano.",
+      "fonte": "https://lnb.com.br/nbb/tabela-de-jogos/"
+    },
+    {
+      "id": "trilha-coroneis-da-trilha-2026-12-05",
+      "titulo": "Trilha Coronéis da Trilha",
+      "categoria": "esporte",
+      "generos": [
+        "Trilha"
+      ],
+      "cidade": "Coronel Domingos Soares",
+      "localNome": "Coronel Domingos Soares (local a confirmar)",
+      "inicio": "2026-12-05T08:00:00-03:00",
+      "semHora": true,
+      "descricao": "Trilha de moto do grupo Coronéis da Trilha. Horário e ponto de saída a confirmar.",
+      "fonte": "https://brasiloffroad.com.br/agenda/"
+    },
+    {
+      "id": "trilha-os-dtonados-2026-12-05",
+      "titulo": "Trilha Os DTonados",
+      "categoria": "esporte",
+      "generos": [
+        "Trilha"
+      ],
+      "cidade": "Santo Antônio do Sudoeste",
+      "localNome": "Santo Antônio do Sudoeste (local a confirmar)",
+      "inicio": "2026-12-05T08:00:00-03:00",
+      "semHora": true,
+      "descricao": "Trilha de moto do grupo Os DTonados. Horário e ponto de saída a confirmar.",
+      "fonte": "https://brasiloffroad.com.br/agenda/"
+    },
+    {
+      "id": "varzeano-terceirona-final-2026-12-06",
+      "titulo": "Varzeano de Beltrão: final da Terceirona",
+      "categoria": "esporte",
+      "generos": [
+        "Futebol"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Francisco Beltrão (campo a confirmar)",
+      "atracoes": [
+        "Pinheiros",
+        "União Seção Progresso"
+      ],
+      "inicio": "2026-12-06T15:00:00-03:00",
+      "semHora": true,
+      "descricao": "Decisão do título da 3ª divisão do Campeonato Varzeano: Pinheiros x União Seção Progresso.",
+      "fonte": "https://jornaldebeltrao.com.br/"
+    },
+    {
+      "id": "copa-palmas-futsal-final-2026-12-12",
+      "titulo": "Final da Copa Palmas de Futsal",
+      "categoria": "esporte",
+      "generos": [
+        "Futsal"
+      ],
+      "cidade": "Palmas",
+      "localNome": "Palmas (ginásio a confirmar)",
+      "inicio": "2026-12-12T19:00:00-03:00",
+      "semHora": true,
+      "descricao": "Decisão da primeira divisão da Copa Palmas de Futsal.",
+      "fonte": "https://rbj.com.br/copa-palmas-de-futsal-2026-define-finalistas-da-primeira-divisao-decisao-sera-no-dia-12-de-dezembro/"
+    },
+    {
+      "id": "desfile-um-novo-conto-de-natal-pato-branco-2026-12-04",
+      "titulo": "Desfile \"Um Novo Conto de Natal\"",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Tupy",
+      "endereco": "Av. Tupi · Centro",
+      "lat": -26.2274699,
+      "lng": -52.6714073,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-04T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "O desfile do Encantos de Natal volta à Avenida Tupy, com cerca de 400 pessoas entre figurantes e personagens. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/pato-branco-lanca-natal-2026-com-retorno-do-desfile-a-av-tupy/"
+    },
+    {
+      "id": "desfile-um-novo-conto-de-natal-pato-branco-2026-12-05",
+      "titulo": "Desfile \"Um Novo Conto de Natal\"",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Tupy",
+      "endereco": "Av. Tupi · Centro",
+      "lat": -26.2274699,
+      "lng": -52.6714073,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-05T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "O desfile do Encantos de Natal volta à Avenida Tupy, com cerca de 400 pessoas entre figurantes e personagens. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/pato-branco-lanca-natal-2026-com-retorno-do-desfile-a-av-tupy/"
+    },
+    {
+      "id": "desfile-um-novo-conto-de-natal-pato-branco-2026-12-12",
+      "titulo": "Desfile \"Um Novo Conto de Natal\"",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Tupy",
+      "endereco": "Av. Tupi · Centro",
+      "lat": -26.2274699,
+      "lng": -52.6714073,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-12T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "O desfile do Encantos de Natal volta à Avenida Tupy, com cerca de 400 pessoas entre figurantes e personagens. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/pato-branco-lanca-natal-2026-com-retorno-do-desfile-a-av-tupy/"
+    },
+    {
+      "id": "desfile-um-novo-conto-de-natal-pato-branco-2026-12-13",
+      "titulo": "Desfile \"Um Novo Conto de Natal\"",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Tupy",
+      "endereco": "Av. Tupi · Centro",
+      "lat": -26.2274699,
+      "lng": -52.6714073,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-13T20:00:00-03:00",
+      "semHora": true,
+      "descricao": "O desfile do Encantos de Natal volta à Avenida Tupy, com cerca de 400 pessoas entre figurantes e personagens. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/pato-branco-lanca-natal-2026-com-retorno-do-desfile-a-av-tupy/"
+    },
+    {
+      "id": "natal-itinerante-zona-sul-pato-branco-2026-12-05",
+      "titulo": "Natal Itinerante: zona sul",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Bairro Alvorada",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-05T19:00:00-03:00",
+      "descricao": "Espetáculo gratuito com 60 voluntários e personagens natalinos no bairro Alvorada.",
+      "fonte": "https://diariodosudoeste.com.br/natal-itinerante-leva-espetaculo-a-bairros-de-pato-branco/"
+    },
+    {
+      "id": "natal-itinerante-zona-norte-pato-branco-2026-12-06",
+      "titulo": "Natal Itinerante: zona norte",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "Perto do PB Shopping",
+      "endereco": "Av. da Inovação · São Luiz",
+      "lat": -26.207253,
+      "lng": -52.6637262,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-06T19:00:00-03:00",
+      "semHora": true,
+      "descricao": "Espetáculo gratuito com personagens natalinos perto do PB Shopping, no bairro São Luiz. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/natal-itinerante-leva-espetaculo-a-bairros-de-pato-branco/"
+    },
+    {
+      "id": "natal-itinerante-sao-roque-do-chopim-2026-12-13",
+      "titulo": "Natal Itinerante em São Roque do Chopim",
+      "categoria": "outros",
+      "generos": [
+        "Natal"
+      ],
+      "pai": "encantos-de-natal-pato-branco-2026-11-21",
+      "cidade": "Pato Branco",
+      "localNome": "São Roque do Chopim",
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "inicio": "2026-12-13T19:00:00-03:00",
+      "semHora": true,
+      "descricao": "O espetáculo do Natal Itinerante de Pato Branco chega ao distrito de São Roque do Chopim. Horário a confirmar.",
+      "fonte": "https://diariodosudoeste.com.br/natal-itinerante-leva-espetaculo-a-bairros-de-pato-branco/"
+    }
+  ]
+}

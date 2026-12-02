@@ -269,13 +269,17 @@
         "Banda da Polícia Militar"
       ],
       "cidade": "Pato Branco",
-      "localNome": "Praça Presidente Vargas",
+      "localNome": "Av. Tupi com R. Silvio Vidal",
       "inicio": "2026-12-14T20:00:00-03:00",
       "semHora": true,
       "gratuito": true,
       "preco": "Entrada gratuita",
-      "descricao": "Natal Itinerante no Centro, no aniversário de Pato Branco, com apresentação especial da Banda da Polícia Militar.",
-      "fonte": "https://diariodosudoeste.com.br/programacao-de-natal-de-pato-branco-vai-ate-24-de-dezembro/"
+      "descricao": "Encerramento do Natal Itinerante no Centro, no aniversário de Pato Branco, com apresentação especial da Banda da Polícia Militar.",
+      "fonte": "https://diariodosudoeste.com.br/natal-itinerante-leva-espetaculo-a-bairros-de-pato-branco/",
+      "rev": 2,
+      "endereco": "Esquina da Av. Tupi com a R. Silvio Vidal · Centro",
+      "lat": -26.2274699,
+      "lng": -52.6714073
     },
     {
       "id": "quintaneja-murilo-e-santini-nobar-pb-2026-11-26",
