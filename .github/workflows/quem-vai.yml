@@ -2,6 +2,7 @@ name: quem-vai
 on:
   push:
     branches: ['relatorio/quem-vai-**']
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
