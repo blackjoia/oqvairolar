@@ -9,6 +9,7 @@ import { useAmigos } from '../lib/amigos-ctx'
 import Rostos from '../components/Rostos'
 import { minhasPresencas, quemSigo, salvarUsuario, atualizarVisibilidade, registrarAparelho } from '../lib/social'
 import { CalendarHeart, Bell, BadgeCheck, LogOut, Users, Store, LoaderCircle, Star, PartyPopper, UserPlus, ChevronRight, Hand } from 'lucide-react'
+import { agoraMs } from '../lib/relogio'
 
 function Google() {
   return (
@@ -44,7 +45,7 @@ export default function MeusRoles() {
     const ja = new Set(eventos.filter((e) => e.minha === 'vou').map((e) => e.id))
     const porEvento = {}
     amg.convites.forEach((c) => { if (!ja.has(c.eventoId)) (porEvento[c.eventoId] ||= []).push(amg.pessoas[c.de]?.nome?.split(' ')[0]) })
-    Promise.all(Object.entries(porEvento).map(async ([id, nomes]) => { const e = await buscarEvento(id).catch(() => null); return e && (e.fim || e.inicio).getTime() > Date.now() ? { ...e, quem: nomes.filter(Boolean).join(' e ') } : null }))
+    Promise.all(Object.entries(porEvento).map(async ([id, nomes]) => { const e = await buscarEvento(id).catch(() => null); return e && (e.fim || e.inicio).getTime() > agoraMs() ? { ...e, quem: nomes.filter(Boolean).join(' e ') } : null }))
       .then((l) => setChamados(l.filter(Boolean).sort((a, b) => a.inicio - b.inicio)))
   }, [eventos, amg.convites]) // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -52,7 +53,7 @@ export default function MeusRoles() {
     if (!usuario) return
     minhasPresencas(usuario.uid).then(async (ps) => {
       const evs = await Promise.all(ps.map(async (p) => { const e = await buscarEvento(p.eventoId).catch(() => null); return e && { ...e, minha: p.tipo } }))
-      const agora = Date.now()
+      const agora = agoraMs()
       setEventos(evs.filter(Boolean).filter((e) => (e.fim || e.inicio).getTime() > agora - 6 * 3600000).sort((a, b) => a.inicio - b.inicio))
     }).catch(() => setEventos([]))
     quemSigo(usuario.uid).then(setSigo)

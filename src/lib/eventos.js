@@ -3,7 +3,8 @@ import {
   deleteDoc, serverTimestamp, Timestamp,
 } from 'firebase/firestore'
 import { db } from './firebase'
-import { toDate } from './datas'
+import { toDate, inicioDoDia, addDias } from './datas'
+import { relogioPronto } from './relogio'
 
 const col = collection(db, 'eventos')
 
@@ -17,7 +18,8 @@ const modoDemo = () => import.meta.env.DEV && new URLSearchParams(location.searc
 
 export async function listarPublicados() {
   if (modoDemo()) return (await import('./demo')).DEMO
-  const ontem = new Date(); ontem.setHours(0, 0, 0, 0)
+  await relogioPronto() // data certa (do servidor) antes de decidir o que já passou
+  const ontem = addDias(inicioDoDia(), -1)
   const q = query(col, where('status', '==', 'publicado'), where('inicio', '>=', Timestamp.fromDate(ontem)), orderBy('inicio'))
   const snap = await getDocs(q)
   return snap.docs.map(normaliza)

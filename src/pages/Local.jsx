@@ -11,6 +11,7 @@ import { RANKING_LIGADO } from '../lib/recursos'
 import { listarPublicados, slugify } from '../lib/eventos'
 import { linkComoChegar } from '../lib/agenda'
 import { ArrowLeft, MapPin, Instagram, Share2, Check, CalendarX2, Navigation, Mic2 } from 'lucide-react'
+import { agora as agoraApp } from '../lib/relogio'
 
 // Página de um local (bar, espaço) ou de quem se apresenta/organiza (banda, DJ, produtora).
 // Junta todos os eventos publicados ligados a esse nome.
@@ -25,7 +26,7 @@ export default function Local() {
     const comoLocal = eventos.filter((e) => slugify(e.localNome) === slug)
     const comoAtracao = eventos.filter((e) => (e.atracoes || []).some((a) => slugify(a) === slug) || slugify(e.instagram) === slug)
     const todos = [...new Map([...comoLocal, ...comoAtracao].map((e) => [e.id, e])).values()].sort((a, b) => a.inicio - b.inicio)
-    const agora = new Date()
+    const agora = agoraApp()
     const proximos = todos.filter((e) => (e.fim || new Date(e.inicio.getTime() + 6 * 3600000)) > agora)
     const ref = comoLocal[0]
     const nome = ref?.localNome || comoAtracao[0]?.atracoes?.find((a) => slugify(a) === slug) || (comoAtracao[0] && '@' + comoAtracao[0].instagram) || slug.replace(/-/g, ' ')

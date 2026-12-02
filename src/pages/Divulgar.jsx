@@ -12,6 +12,7 @@ import { acharParecidos } from '../lib/parecidos'
 import { rotuloDia, hora } from '../lib/datas'
 import { paraInputLocal } from '../lib/datas'
 import { CATEGORIAS, CIDADES, opcoesSub, rotuloSub } from '../lib/constantes'
+import { agoraMs } from '../lib/relogio'
 
 const VAZIO = {
   titulo: '', categoria: 'musica', generos: [], inicio: null, fim: null,
@@ -49,7 +50,7 @@ export default function Divulgar() {
     if (e.site) return setOk(true) // robô preencheu o campo escondido
     if (!e.titulo.trim()) return setMsg('Coloque o nome do evento.')
     if (!e.inicio) return setMsg('Coloque a data e a hora.')
-    if (e.inicio < new Date(Date.now() - 3600000)) return setMsg('Essa data já passou.')
+    if (e.inicio < new Date(agoraMs() - 3600000)) return setMsg('Essa data já passou.')
     if (!e.localNome.trim()) return setMsg('Coloque o nome do local.')
     if (!perfil && (!e.quemNome.trim() || !e.quemContato.trim())) return setMsg('Coloque seu nome e um contato, para a gente tirar dúvidas.')
     try { const ultimo = Number(localStorage.getItem('ultimoEnvio') || 0); if (Date.now() - ultimo < 60000) return setMsg('Espere um minutinho antes de enviar outro evento.') } catch {}

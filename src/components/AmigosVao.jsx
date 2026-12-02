@@ -6,13 +6,14 @@ import { useAuth } from '../lib/auth'
 import { useAmigos } from '../lib/amigos-ctx'
 import { rotuloDia, horaDe } from '../lib/datas'
 import { clique } from '../lib/visitas'
+import { agoraMs } from '../lib/relogio'
 
 // "Seus amigos vão": só aparece para quem tem amigo adicionado E algum amigo marcou Eu vou num rolê que ainda vai rolar.
 export default function AmigosVao({ eventos }) {
   const { usuario } = useAuth()
   const { amigos, vao } = useAmigos()
   if (!usuario || !amigos.length || !eventos) return null
-  const agora = Date.now()
+  const agora = agoraMs()
   const lista = eventos.filter((e) => vao[e.id]?.length && (e.fim || e.inicio).getTime() > agora)
     .sort((a, b) => a.inicio - b.inicio).slice(0, 10)
   if (!lista.length) return null

@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState } from 'react'
 import { listarTodos } from '../../lib/eventos'
 import { desenharArte, paginar, paraBlob, legenda, FORMATOS } from '../../lib/artes'
-import { inicioDoDia, addDias } from '../../lib/datas'
+import { inicioDoDia, addDias, diaDaSemana } from '../../lib/datas'
 import { Download, Share2, Copy, Check, RefreshCw } from 'lucide-react'
 
 const dm = (d) => new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short' }).format(d).replace('.', '').replace(' de ', ' ')
 
 function periodos() {
-  const hoje = inicioDoDia(), dow = hoje.getDay()
+  const hoje = inicioDoDia(), dow = diaDaSemana(hoje)
   const domingo = addDias(hoje, (7 - dow) % 7)
   const seg = addDias(hoje, dow === 0 ? 1 : 8 - dow)
   const sexta = dow >= 5 || dow === 0 ? hoje : addDias(hoje, 5 - dow)

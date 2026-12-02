@@ -11,6 +11,7 @@ import { ArrowLeft, Lock } from 'lucide-react'
 import BotaoAmizade from '../components/BotaoAmizade'
 import { useAuth } from '../lib/auth'
 import { useAmigos } from '../lib/amigos-ctx'
+import { agoraMs } from '../lib/relogio'
 
 // Perfil de quem tem conta: aberto para todos se a pessoa ligou "Aparecer em quem vai";
 // para os amigos, sempre. É também o link de convite de amizade (/u/:uid?o=convite-amigo).
@@ -32,7 +33,7 @@ export default function Usuario() {
       if (!ve || !(amigo || eu)) { setEventos(null); return }
       const snap = await getDocs(query(collection(db, 'presencas'), where('uid', '==', uid), where('tipo', '==', 'vou'))).catch(() => null)
       const evs = await Promise.all((snap?.docs || []).map((d) => buscarEvento(d.data().eventoId).catch(() => null)))
-      setEventos(evs.filter((e) => e && (e.fim || e.inicio).getTime() > Date.now() - 6 * 3600000).sort((a, b) => a.inicio - b.inicio))
+      setEventos(evs.filter((e) => e && (e.fim || e.inicio).getTime() > agoraMs() - 6 * 3600000).sort((a, b) => a.inicio - b.inicio))
     })
   }, [uid, amigo, eu])
   return (
