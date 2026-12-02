@@ -187,7 +187,7 @@ export default function FormEvento() {
               <input type="datetime-local" className="campo" value={paraInputLocal(e.fim)} onChange={setData('fim')} /></label>
           </div>
           <label className="flex items-center gap-2 text-sm font-semibold">
-            <input type="checkbox" className="size-5 accent-[var(--brand)]" checked={!!e.semHora} onChange={set('semHora')} /> O local não divulgou o horário (o site mostra "horário a confirmar")
+            <input type="checkbox" className="size-5 accent-[var(--brand)]" checked={!!e.semHora} onChange={set('semHora')} /> O local não divulgou o horário (o site não mostra horário)
           </label>
           <div className="rounded-xl bg-surface-2 p-3">
             <p className="rotulo flex items-center gap-1.5"><Repeat className="size-4" aria-hidden /> Repetir</p>
