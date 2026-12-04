@@ -149,8 +149,9 @@ service cloud.firestore {
     match /usuarios/{uid} {
       allow read: if resource.data.publico == true || dono(uid) || isAdmin() || amigoOuPedido(uid);
       allow create, update: if dono(uid)
-        && request.resource.data.keys().hasOnly(['nome', 'busca', 'foto', 'publico', 'criadoEm', 'atualizadoEm'])
+        && request.resource.data.keys().hasOnly(['nome', 'busca', 'palavras', 'foto', 'publico', 'criadoEm', 'atualizadoEm'])
         && (!('busca' in request.resource.data) || (request.resource.data.busca is string && request.resource.data.busca.size() <= 60))
+        && (!('palavras' in request.resource.data) || (request.resource.data.palavras is list && request.resource.data.palavras.size() <= 40))
         && request.resource.data.nome is string && request.resource.data.nome.size() <= 60
         && request.resource.data.foto is string && request.resource.data.foto.size() <= 500
         && request.resource.data.publico is bool;
@@ -160,17 +161,23 @@ service cloud.firestore {
     // só quem recebeu aceita; qualquer um dos dois recusa, cancela ou desfaz (apaga).
     match /amizades/{id} {
       allow read: if request.auth != null && request.auth.uid in resource.data.uids;
+      // Pedido normal (pendente) ou amizade direta pelo link de convite: aí precisa do código de quem convidou.
       allow create: if request.auth != null
-        && request.resource.data.keys().hasOnly(['uids', 'de', 'para', 'status', 'em'])
+        && request.resource.data.keys().hasOnly(['uids', 'de', 'para', 'status', 'em', 'convite', 'aceitaEm'])
         && request.resource.data.de == request.auth.uid
         && request.resource.data.para is string && request.resource.data.para.size() > 0 && request.resource.data.para.size() <= 128
         && request.resource.data.para != request.auth.uid
         && id == par(request.auth.uid, request.resource.data.para)
         && request.resource.data.uids == (request.auth.uid < request.resource.data.para
           ? [request.auth.uid, request.resource.data.para] : [request.resource.data.para, request.auth.uid])
-        && request.resource.data.status == 'pendente'
         && request.resource.data.em == request.time
-        && exists(/databases/$(database)/documents/usuarios/$(request.resource.data.para));
+        && exists(/databases/$(database)/documents/usuarios/$(request.resource.data.para))
+        && ((request.resource.data.status == 'pendente'
+              && !('convite' in request.resource.data) && !('aceitaEm' in request.resource.data))
+          || (request.resource.data.status == 'aceita'
+              && request.resource.data.aceitaEm == request.time
+              && request.resource.data.convite is string && request.resource.data.convite.size() <= 40
+              && get(/databases/$(database)/documents/convitesAmizade/$(request.resource.data.convite)).data.de == request.resource.data.para));
       allow update: if request.auth != null
         && resource.data.status == 'pendente'
         && resource.data.para == request.auth.uid
@@ -178,6 +185,28 @@ service cloud.firestore {
         && request.resource.data.status == 'aceita'
         && request.resource.data.aceitaEm == request.time;
       allow delete: if request.auth != null && request.auth.uid in resource.data.uids;
+    }
+
+    // Link de convite de amizade (WhatsApp): só quem convida cria; ninguém lê pelo site (as regras de amizades conferem).
+    match /convitesAmizade/{codigo} {
+      allow read: if false;
+      allow create: if request.auth != null
+        && codigo.size() >= 16 && codigo.size() <= 40
+        && request.resource.data.keys().hasOnly(['de', 'em'])
+        && request.resource.data.de == request.auth.uid
+        && request.resource.data.em == request.time;
+      allow delete: if request.auth != null && resource.data.de == request.auth.uid;
+    }
+
+    // Eventos que cada conta abriu, para as sugestões de amigos. Só a própria conta grava; só o robô lê.
+    match /vistos/{id} {
+      allow read: if false;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['eventoId', 'uid', 'em'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.eventoId is string && request.resource.data.eventoId.size() <= 120
+        && id == request.resource.data.eventoId + '_' + request.auth.uid
+        && request.resource.data.em == request.time;
     }
 
     // "Bora?": convite de um amigo para um evento. id = eventoId_de_para.
