@@ -26,7 +26,9 @@
       "descricao": "Sexta de pista no Gama Pub com DJ Jhuly e DJ Leo Lucho. Mulher não paga entrada.",
       "fonte": "https://www.instagram.com/p/DgYYzTeq3xT/",
       "preco": "Mulher não paga entrada",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/akoaifu8nqymcz7l3caw.jpg",
+      "rev": 2
     },
     {
       "id": "discotecagem-alex-kempa-hercules-2026-12-04",
@@ -69,7 +71,9 @@
       "inicio": "2026-12-04T20:00:00-03:00",
       "gratuito": false,
       "descricao": "Fred Yack abre o fim de semana do Distrito 99 com sertanejo para cantar junto, a partir das 20h.",
-      "fonte": "https://www.instagram.com/p/DgdiWg-lSG0/"
+      "fonte": "https://www.instagram.com/p/DgdiWg-lSG0/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/pirbyijpcpednswphch7.jpg",
+      "rev": 2
     },
     {
       "id": "engenheiros-cover-celeiro-dv-2026-12-04",
@@ -91,7 +95,9 @@
       "gratuito": false,
       "descricao": "Noite de rock nacional com a banda Engenheiros do Hawaii Cover, de Curitiba. Casa abre às 18h e o show começa às 21h. Entrada com reserva de mesa: (46) 99104-8660.",
       "fonte": "https://www.instagram.com/p/DgKy_L3xOzd/",
-      "preco": "Entrada com reserva de mesa"
+      "preco": "Entrada com reserva de mesa",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/uol59o9tfchtrcce3n6e.jpg",
+      "rev": 2
     },
     {
       "id": "marcus-e-tati-avenida-bombar-2026-12-04",
@@ -136,7 +142,9 @@
       "descricao": "Baile Tropa do Funk com DJ Thiago e Rodrigo Pipper DJ. Mulher entra de graça até a meia-noite.",
       "fonte": "https://www.instagram.com/p/DgYZLwpqqLl/",
       "preco": "Mulher free até 00h",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ay6nszlhuiqloixyl8w5.jpg",
+      "rev": 2
     },
     {
       "id": "luiz-mario-distrito99-2026-12-05",
@@ -205,7 +213,9 @@
       "descricao": "Show com tributos a Kid Abelha e Engenheiros do Hawaii no Massafera. Ingressos pelo (46) 99921-9593.",
       "fonte": "https://www.instagram.com/p/Df6--gQi73i/",
       "preco": "Ingressos pelo (46) 99921-9593",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ycvih8b7zjwvfi6hafh0.jpg",
+      "rev": 2
     },
     {
       "id": "mc-rahell-dj-magna-unit-bar-2026-12-05",
@@ -279,7 +289,9 @@
       "gratuito": false,
       "descricao": "Show de country rock e folk com a banda Araucária X. Casa abre às 18h e o show começa às 21h. Entrada com reserva de mesa: (46) 99104-8660.",
       "fonte": "https://www.instagram.com/p/DgLjHYLiK4U/",
-      "preco": "Entrada com reserva de mesa"
+      "preco": "Entrada com reserva de mesa",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/pmzrrtvqtj6odfylulgq.jpg",
+      "rev": 2
     },
     {
       "id": "anna-marques-manifesto-pub-2026-12-05",
@@ -301,7 +313,9 @@
       "gratuito": false,
       "descricao": "A DJ Anna Marques comanda a pista do Manifesto Pub no sábado.",
       "fonte": "https://www.instagram.com/p/DgaQXbUxX4l/",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/dn4n8gaqtuyvjqnbvzpa.webp",
+      "rev": 2
     },
     {
       "id": "fabiano-correa-zico-rubas-avenida-bombar-2026-12-05",
@@ -368,9 +382,11 @@
       "instagram": "odgercervejaria",
       "inicio": "2026-12-06T16:00:00-03:00",
       "gratuito": false,
-      "descricao": "Transmissão da final da Copa do Brasil e, depois do jogo, o pagode de domingo com Nosso Astral e Bocchi Music. Promoção de chope.",
+      "descricao": "Transmissão ao vivo da final da Copa do Brasil, Grêmio x Palmeiras, e depois o pagode de domingo com Nosso Astral e Bocchi. Chope Pilsen a R$ 8.",
       "fonte": "https://www.instagram.com/p/DgffTFaNVbj/",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/rh2pkjfyr6drtdmfgqwu.jpg",
+      "rev": 2
     },
     {
       "id": "banda-real-pedro-klaus-montana-dv-2026-12-06",
@@ -390,12 +406,14 @@
       "lat": -25.7928894,
       "lng": -53.0348934,
       "instagram": "montanadvoficial",
-      "inicio": "2026-12-06T18:30:00-03:00",
+      "inicio": "2026-12-06T18:00:00-03:00",
       "gratuito": false,
-      "descricao": "Domingueira em dose dupla com Banda Real e Pedro Klaus. Elas pagam R$ 10 na cédula até as 19h.",
+      "descricao": "Domingueira em dose dupla com Banda Real e Pedro Klaus, início às 18h. Elas pagam R$ 10 na cédula até as 19h.",
       "fonte": "https://www.instagram.com/p/DgYcsBjBiti/",
       "preco": "Elas R$ 10 até as 19h",
-      "semHora": true
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/mo26jutneispggbhem5u.jpg",
+      "rev": 2,
+      "semHora": false
     },
     {
       "id": "noite-do-opala-boka-vianna-avenida-bombar-2026-12-09",
@@ -417,7 +435,9 @@
       "inicio": "2026-12-09T17:00:00-03:00",
       "gratuito": false,
       "descricao": "Encontro de Opalas com a rua lateral do bar fechada para a exposição e música ao vivo com Boka Vianna. Leve um brinquedo para a ação solidária.",
-      "fonte": "https://www.instagram.com/p/DgghwmfsGdW/"
+      "fonte": "https://www.instagram.com/p/DgghwmfsGdW/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/fkgwdhaxu5lj4lb6ekvu.webp",
+      "rev": 2
     },
     {
       "id": "dissonora-avenida-bombar-2026-12-11",
@@ -439,7 +459,9 @@
       "gratuito": false,
       "descricao": "Show da banda Dissonora no Avenida Bombar.",
       "fonte": "https://www.instagram.com/p/Dgbd7vmA1H0/",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/bx15dnexfahqftay4beo.webp",
+      "rev": 2
     },
     {
       "id": "gata-de-botas-rita-lee-massafera-2026-12-12",
@@ -462,11 +484,13 @@
       "gratuito": false,
       "descricao": "A banda Gata de Botas volta ao Massafera com o tributo à rainha do rock, Rita Lee.",
       "fonte": "https://www.instagram.com/p/DfyFY8Xi2YW/",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ga40txdqeabygxphlte1.jpg",
+      "rev": 2
     },
     {
       "id": "feijuca-abencoadinhos-massafera-2026-12-19",
-      "titulo": "Última Feijuca do ano com Abençoadinhos",
+      "titulo": "Feijuca de Natal com Abençoadinhos",
       "categoria": "musica",
       "generos": [
         "Pagode",
@@ -486,7 +510,9 @@
       "descricao": "Última Feijuca do ano no Massafera, com pagode dos Abençoadinhos. Ingressos pelo (46) 99921-9593.",
       "fonte": "https://www.instagram.com/p/DgGpN2ni_TJ/",
       "preco": "Ingressos pelo (46) 99921-9593",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/jdgkemdt08bvcw956pnf.jpg",
+      "rev": 2
     },
     {
       "id": "os-monarcas-realeza-2026-12-11",
@@ -503,11 +529,15 @@
       "lat": -25.7694,
       "lng": -53.5326,
       "instagram": "ativa_bailes_e_eventos",
-      "inicio": "2026-12-11T22:00:00-03:00",
+      "inicio": "2026-12-11T22:30:00-03:00",
       "gratuito": false,
-      "descricao": "Baile especial com Os Monarcas a noite toda, pela Ativa Bailes e Eventos. Informações: (46) 99909-3700.",
+      "descricao": "Baile especial com Os Monarcas a noite toda no Rei do Baile. Bilheteria abre às 22h e o baile começa às 22h30. Camarotes: (46) 99933-9818.",
       "fonte": "https://www.instagram.com/p/DfbCPwnoaun/",
-      "semHora": true
+      "semHora": false,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/xyg8tpsz43azn6kka7ig.jpg",
+      "rev": 2,
+      "localNome": "Rei do Baile",
+      "preco": "Segundo lote R$ 50 (Pix pelo (46) 99909-3700)"
     },
     {
       "id": "dj-guuga-unit-bar-2027-01-08",
@@ -551,8 +581,10 @@
       "inicio": "2027-01-09T21:00:00-03:00",
       "gratuito": false,
       "descricao": "Festa da cerveja e do chope no Splendore com o lançamento do novo projeto de Wagner Schneider e Banda DNA. Reserva de barril: (46) 99933-4036.",
-      "fonte": "https://www.instagram.com/p/DgYUt4kSSfg/",
-      "semHora": true
+      "fonte": "https://www.instagram.com/p/DgaULGLyx2X/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/cdpox2joygpckui7bcdd.jpg",
+      "rev": 2
     },
     {
       "id": "reveillon-orla46-2026-12-31",
@@ -572,7 +604,9 @@
       "gratuito": false,
       "descricao": "Virada para 2027 no Orla 46 com open bar e decoração especial. A atração e a venda de ingressos ainda vão ser divulgadas.",
       "fonte": "https://www.instagram.com/p/DgH_kZTBJuG/",
-      "semHora": true
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/khgv6lzsewck3lzzkn1g.jpg",
+      "rev": 2
     },
     {
       "id": "quase-de-ferias-norole-piscina-dariva-2026-12-05",
@@ -592,6 +626,53 @@
         "Na piscina",
         "Universitária"
       ]
+    },
+    {
+      "id": "beto-pin-patio-barley-2026-12-05",
+      "titulo": "Beto Pin no Pátio Barley",
+      "categoria": "musica",
+      "generos": [
+        "MPB",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Beto Pin"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Pátio Barley",
+      "endereco": "Av. Júlio Assis Cavalheiro · Industrial",
+      "lat": -26.0916709,
+      "lng": -53.0374324,
+      "instagram": "patiobarley",
+      "inicio": "2026-12-05T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Beto Pin, o cantor de Santiago, volta a Francisco Beltrão com voz e violão para celebrar 50 anos de música: clássicos, sucessos de várias gerações e composições próprias.",
+      "fonte": "https://www.instagram.com/p/Dgc2TboBnC9/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/el4qcjjkacqzbivxobou.jpg"
+    },
+    {
+      "id": "domingueira-os-monarcas-ebanos-splendore-2027-01-17",
+      "titulo": "Domingueira em dose dupla com Os Monarcas e Banda Ébanos",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Gaúcha / Nativista"
+      ],
+      "atracoes": [
+        "Os Monarcas",
+        "Banda Ébanos"
+      ],
+      "cidade": "Chopinzinho",
+      "localNome": "Splendore Centro de Eventos",
+      "lat": -25.8653239,
+      "lng": -52.5192726,
+      "instagram": "splendorecentrodeeventos",
+      "inicio": "2027-01-17T17:00:00-03:00",
+      "gratuito": false,
+      "preco": "Ingressos nos locais de costume",
+      "descricao": "Seis horas de baile com Os Monarcas e Banda Ébanos, começando pontualmente às 17h. Mesas e informações: (46) 99933-4036.",
+      "fonte": "https://www.instagram.com/p/DgawCBrsVnt/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/nkzrn6qxbscxclwyabll.jpg"
     }
   ]
 }
