@@ -117,6 +117,7 @@ createRoot(document.getElementById('root')).render(
             <Route path="evento/:id" element={<FormEvento />} />
           </Route>
           {import.meta.env.DEV && <Route path="/dev-form/:id" element={<main className="mx-auto max-w-5xl px-4 py-4"><FormEvento /></main>} />}
+          {import.meta.env.DEV && <Route path="/dev-avisos" element={<main className="mx-auto max-w-5xl px-4 py-4"><AvisosAdminPagina /></main>} />}
           {import.meta.env.DEV && <Route path="/dev-artes" element={<main className="mx-auto max-w-5xl px-4 py-4"><Artes /></main>} />}
           {import.meta.env.DEV && <Route path="/dev-estatisticas" element={<main className="mx-auto max-w-5xl px-4 py-4"><Estatisticas /></main>} />}
           <Route path="*" element={<NaoEncontrado />} />
