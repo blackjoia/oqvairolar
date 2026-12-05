@@ -32,6 +32,9 @@ jobs:
           if [ -z "$CHAVE" ]; then echo "::error::Falta o secret FIREBASE_SERVICE_ACCOUNT no GitHub"; exit 1; fi
           printf '%s' "$CHAVE" > "$RUNNER_TEMP/chave.json"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/chave.json" >> "$GITHUB_ENV"
+      - name: Enviar avisos escritos no painel admin
+        run: npm run avisos
+        continue-on-error: true
       - name: Cadastrar eventos novos (pasta eventos-novos)
         run: npm run importar
       - run: npm run previas
