@@ -15,10 +15,12 @@ const Admin = lazy(() => import('./pages/admin/Admin'))
 const Lista = lazy(() => import('./pages/admin/Lista'))
 const FormEvento = lazy(() => import('./pages/admin/FormEvento'))
 import InstalarApp from './components/InstalarApp'
+import AvisosApp from './components/AvisosApp'
 import AbrirNoNavegador from './components/AbrirNoNavegador'
 import Aviso from './components/Aviso'
 const Artes = lazy(() => import('./pages/admin/Artes'))
 const Pedidos = lazy(() => import('./pages/admin/Pedidos'))
+const AvisosAdminPagina = lazy(() => import('./pages/admin/Avisos'))
 const MeusRoles = lazy(() => import('./pages/MeusRoles'))
 const Usuario = lazy(() => import('./pages/Usuario'))
 const Amigos = lazy(() => import('./pages/Amigos'))
@@ -92,6 +94,7 @@ createRoot(document.getElementById('root')).render(
         <AbrirNoNavegador />
         <Aviso />
         <InstalarApp />
+        <AvisosApp />
         {RANKING_LIGADO && <Conquistas />}
         <Suspense fallback={null}>
         <Routes>
@@ -109,6 +112,7 @@ createRoot(document.getElementById('root')).render(
             <Route path="eventos" element={<Lista />} />
             <Route path="artes" element={<Artes />} />
             <Route path="pedidos" element={<Pedidos />} />
+            <Route path="avisos" element={<AvisosAdminPagina />} />
             <Route path="estatisticas" element={<Navigate to="/admin" replace />} />
             <Route path="evento/:id" element={<FormEvento />} />
           </Route>
