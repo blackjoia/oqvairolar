@@ -68,7 +68,7 @@ export default function MeusRoles() {
   }
   const ligarAvisos = async () => {
     setAvisos({ estado: 'indo', erro: '' })
-    try { await registrarAparelho(usuario.uid); setAvisos({ estado: 'ok', erro: '' }) } catch (x) { setAvisos({ estado: '', erro: x.message }) }
+    try { await registrarAparelho(usuario.uid); await import('../lib/avisos').then((m) => m.ligarAvisos()).catch(() => {}); setAvisos({ estado: 'ok', erro: '' }) } catch (x) { setAvisos({ estado: '', erro: x.message }) }
   }
 
   if (carregando) return (<><Topo /><main id="conteudo" tabIndex={-1} className="mx-auto max-w-5xl px-4 py-16"><div className="esqueleto h-40 rounded-2xl" /></main></>)
@@ -111,7 +111,7 @@ export default function MeusRoles() {
           </label>
           <div className="rounded-2xl border border-line bg-surface p-4">
             <b className="text-sm">Avisos no celular</b>
-            <p className="text-sm text-muted">Quando um bar ou banda que você segue postar evento novo.</p>
+            <p className="text-sm text-muted">Quando um bar ou banda que você segue postar evento novo, e as novidades da agenda.</p>
             {avisos.estado === 'ok' ? <p className="mt-2 text-sm font-semibold text-brand-ink">Avisos ligados neste aparelho.</p>
               : <button onClick={ligarAvisos} disabled={avisos.estado === 'indo'} className="btn-ghost mt-2 text-sm"><Bell className="size-4" aria-hidden /> Ligar avisos</button>}
             {avisos.erro && <p className="mt-1 text-xs text-danger">{avisos.erro}</p>}

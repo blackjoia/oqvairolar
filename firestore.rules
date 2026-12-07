@@ -314,6 +314,34 @@ service cloud.firestore {
         && request.resource.data.em == request.time;
     }
 
+    // Avisos do app: quem ligou os avisos (endereço do aparelho + cidade preferida). Só o admin conta/lê.
+    match /inscritos/{v} {
+      allow read: if isAdmin();
+      allow create, update: if v.size() <= 20
+        && request.resource.data.keys().hasOnly(['token', 'cidade', 'plataforma', 'em'])
+        && request.resource.data.token is string && request.resource.data.token.size() <= 4096
+        && request.resource.data.cidade is string && request.resource.data.cidade.size() <= 60
+        && request.resource.data.plataforma in ['ios', 'android', 'outro']
+        && request.resource.data.em == request.time;
+      allow delete: if true;
+    }
+
+    // Fila de avisos escritos no painel. Só o admin cria e lê; quem envia e atualiza é o robô (servidor).
+    match /envios/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+        && request.resource.data.keys().hasOnly(['titulo', 'corpo', 'url', 'cidade', 'teste', 'por', 'status', 'criadoEm'])
+        && request.resource.data.titulo is string && request.resource.data.titulo.size() > 0 && request.resource.data.titulo.size() <= 60
+        && request.resource.data.corpo is string && request.resource.data.corpo.size() > 0 && request.resource.data.corpo.size() <= 160
+        && request.resource.data.url is string && request.resource.data.url.matches('^/.{0,299}$')
+        && request.resource.data.cidade is string && request.resource.data.cidade.size() <= 60
+        && request.resource.data.teste is bool
+        && request.resource.data.por == request.auth.uid
+        && request.resource.data.status == 'pendente'
+        && request.resource.data.criadoEm == request.time;
+      allow update, delete: if false;
+    }
+
     match /lembretes/{id} {
       allow read: if false;
       allow create, update: if request.resource.data.keys().hasOnly(['eventoId', 'visitante', 'token', 'em'])

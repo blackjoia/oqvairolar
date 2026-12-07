@@ -1,0 +1,678 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "sexta-lounge-gama-pub-2026-12-04",
+      "titulo": "Sexta Lounge no Gama Pub",
+      "categoria": "festa",
+      "generos": [
+        "Funk",
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "DJ Jhuly",
+        "DJ Leo Lucho"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Gama Pub",
+      "lat": -26.0928941,
+      "lng": -53.0306314,
+      "instagram": "gama_pub",
+      "inicio": "2026-12-04T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Sexta de pista no Gama Pub com DJ Jhuly e DJ Leo Lucho. Mulher não paga entrada.",
+      "fonte": "https://www.instagram.com/p/DgYYzTeq3xT/",
+      "preco": "Mulher não paga entrada",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/akoaifu8nqymcz7l3caw.jpg",
+      "rev": 2
+    },
+    {
+      "id": "discotecagem-alex-kempa-hercules-2026-12-04",
+      "titulo": "Discotecagem no Hercules com Alex Kempa",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Indie"
+      ],
+      "atracoes": [
+        "Alex Kempa"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Hercules",
+      "endereco": "Rua Rio Grande do Sul, 1015 · Alvorada",
+      "lat": -26.0815439,
+      "lng": -53.0576208,
+      "instagram": "obarhercules",
+      "inicio": "2026-12-04T19:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Alex Kempa comanda a discotecagem de sexta no Hercules, a partir das 19h.",
+      "fonte": "https://www.instagram.com/obarhercules/"
+    },
+    {
+      "id": "fred-yack-distrito99-2026-12-04",
+      "titulo": "Fred Yack no Distrito 99",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Fred Yack"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Distrito 99 Choperia",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
+      "lat": -26.0866,
+      "lng": -53.0428,
+      "instagram": "distrito99choperia",
+      "inicio": "2026-12-04T20:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Fred Yack abre o fim de semana do Distrito 99 com sertanejo para cantar junto, a partir das 20h.",
+      "fonte": "https://www.instagram.com/p/DgdiWg-lSG0/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/pirbyijpcpednswphch7.jpg",
+      "rev": 2
+    },
+    {
+      "id": "engenheiros-cover-celeiro-dv-2026-12-04",
+      "titulo": "Engenheiros do Hawaii Cover no Celeiro",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Cover"
+      ],
+      "atracoes": [
+        "Engenheiros do Hawaii Cover Curitiba"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Celeiro",
+      "lat": -25.7253998,
+      "lng": -53.0957007,
+      "instagram": "celeiro.dv",
+      "inicio": "2026-12-04T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Noite de rock nacional com a banda Engenheiros do Hawaii Cover, de Curitiba. Casa abre às 18h e o show começa às 21h. Entrada com reserva de mesa: (46) 99104-8660.",
+      "fonte": "https://www.instagram.com/p/DgKy_L3xOzd/",
+      "preco": "Entrada com reserva de mesa",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/uol59o9tfchtrcce3n6e.jpg",
+      "rev": 2
+    },
+    {
+      "id": "marcus-e-tati-avenida-bombar-2026-12-04",
+      "titulo": "Marcus & Tati no Avenida Bombar",
+      "categoria": "musica",
+      "generos": [
+        "Acústico"
+      ],
+      "atracoes": [
+        "Marcus & Tati"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Bombar",
+      "endereco": "Av. Tupi, 1529 · Brasília",
+      "lat": -26.2188857,
+      "lng": -52.672888,
+      "instagram": "avenidabombar",
+      "inicio": "2026-12-04T20:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Música ao vivo com Marcus & Tati na sexta do Avenida Bombar.",
+      "fonte": "https://www.instagram.com/avenidabombar/",
+      "semHora": true
+    },
+    {
+      "id": "tropa-do-funk-gama-pub-2026-12-05",
+      "titulo": "Tropa do Funk no Gama Pub",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "DJ Thiago",
+        "Rodrigo Pipper DJ"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Gama Pub",
+      "lat": -26.0928941,
+      "lng": -53.0306314,
+      "instagram": "gama_pub",
+      "inicio": "2026-12-05T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Baile Tropa do Funk com DJ Thiago e Rodrigo Pipper DJ. Mulher entra de graça até a meia-noite.",
+      "fonte": "https://www.instagram.com/p/DgYZLwpqqLl/",
+      "preco": "Mulher free até 00h",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ay6nszlhuiqloixyl8w5.jpg",
+      "rev": 2
+    },
+    {
+      "id": "luiz-mario-distrito99-2026-12-05",
+      "titulo": "Luiz Mário no Distrito 99",
+      "categoria": "musica",
+      "generos": [
+        "MPB",
+        "Pop"
+      ],
+      "atracoes": [
+        "Luiz Mário"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Distrito 99 Choperia",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
+      "lat": -26.0866,
+      "lng": -53.0428,
+      "instagram": "distrito99choperia",
+      "inicio": "2026-12-05T20:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Luiz Mário num passeio pelos grandes sucessos da música nacional, a partir das 20h.",
+      "fonte": "https://www.instagram.com/p/DgdiWg-lSG0/"
+    },
+    {
+      "id": "gean-e-flavio-bar-da-schaf-2026-12-05",
+      "titulo": "Gean & Flávio no Bar da Schaf",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Gean & Flávio"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar da Schaf",
+      "lat": -26.0778751,
+      "lng": -53.0400251,
+      "instagram": "bardaschaf",
+      "inicio": "2026-12-05T20:30:00-03:00",
+      "gratuito": false,
+      "descricao": "Sábado de música para cantar junto com Gean & Flávio e chope Schaf. Reservas pelo WhatsApp (46) 99141-9520.",
+      "fonte": "https://www.instagram.com/p/DgaN5jjBxkL/",
+      "preco": "Couvert R$ 10"
+    },
+    {
+      "id": "kid-abelha-e-engenheiros-cover-massafera-2026-12-05",
+      "titulo": "Kid Abelha e Engenheiros do Hawaii cover no Massafera",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Pop",
+        "Cover"
+      ],
+      "atracoes": [
+        "Kid Abelha cover",
+        "Engenheiros do Hawaii cover"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Massafera Burger",
+      "endereco": "R. Araribóia, 1210 · La Salle",
+      "lat": -26.231177,
+      "lng": -52.6619255,
+      "instagram": "massaferaburger",
+      "inicio": "2026-12-05T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Show com tributos a Kid Abelha e Engenheiros do Hawaii no Massafera. Ingressos pelo (46) 99921-9593.",
+      "fonte": "https://www.instagram.com/p/Df6--gQi73i/",
+      "preco": "Ingressos pelo (46) 99921-9593",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ycvih8b7zjwvfi6hafh0.jpg",
+      "rev": 2
+    },
+    {
+      "id": "mc-rahell-dj-magna-unit-bar-2026-12-05",
+      "titulo": "Mc Rahell e DJ Magna na Unit",
+      "categoria": "festa",
+      "generos": [
+        "Funk",
+        "Open bar"
+      ],
+      "atracoes": [
+        "Mc Rahell",
+        "DJ Magna",
+        "DJ Gabriel PH",
+        "DJ Kun",
+        "DJ Venture"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Unit Bar",
+      "endereco": "Av. Tupi, 1413 · Brasília",
+      "lat": -26.2178927,
+      "lng": -52.6732688,
+      "instagram": "unitbarpb",
+      "inicio": "2026-12-05T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Mc Rahell e DJ Magna com os DJs residentes da Unit, com uma hora de open bar de vodka, whisky e energético. Quem tinha ingresso do show do MC Paiva entra de graça.",
+      "fonte": "https://www.instagram.com/p/Dgc3NflR8tG/",
+      "preco": "Ingressos em alcepass.com.br",
+      "semHora": true
+    },
+    {
+      "id": "resenha-da-muierada-orla46-2026-12-05",
+      "titulo": "Resenha da Muierada no Orla 46",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Julya & Maryana",
+        "Júlia & Rafaela",
+        "Kamila & Kavic"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Orla 46",
+      "endereco": "Av. Tupi, 1475 · Centro",
+      "lat": -26.2182741,
+      "lng": -52.6729656,
+      "instagram": "orla46pb",
+      "inicio": "2026-12-05T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Três duplas femininas no mesmo palco: Julya & Maryana, Júlia & Rafaela e Kamila & Kavic, com sertanejo, modão e arrocha.",
+      "fonte": "https://www.instagram.com/p/Dgcvp0DhpVV/",
+      "preco": "Ingressos antecipados",
+      "semHora": true
+    },
+    {
+      "id": "araucaria-x-celeiro-dv-2026-12-05",
+      "titulo": "Araucária X no Celeiro",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "atracoes": [
+        "Araucária X"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Celeiro",
+      "lat": -25.7253998,
+      "lng": -53.0957007,
+      "instagram": "celeiro.dv",
+      "inicio": "2026-12-05T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Show de country rock e folk com a banda Araucária X. Casa abre às 18h e o show começa às 21h. Entrada com reserva de mesa: (46) 99104-8660.",
+      "fonte": "https://www.instagram.com/p/DgLjHYLiK4U/",
+      "preco": "Entrada com reserva de mesa",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/pmzrrtvqtj6odfylulgq.jpg",
+      "rev": 2
+    },
+    {
+      "id": "anna-marques-manifesto-pub-2026-12-05",
+      "titulo": "DJ Anna Marques no Manifesto",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "Anna Marques"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Manifesto Pub",
+      "endereco": "Av. Bruno Zuttion, 3515 · Centro",
+      "lat": -25.7711014,
+      "lng": -53.5354507,
+      "instagram": "manifesto_pub",
+      "inicio": "2026-12-05T23:00:00-03:00",
+      "gratuito": false,
+      "descricao": "A DJ Anna Marques comanda a pista do Manifesto Pub no sábado.",
+      "fonte": "https://www.instagram.com/p/DgaQXbUxX4l/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/dn4n8gaqtuyvjqnbvzpa.webp",
+      "rev": 2
+    },
+    {
+      "id": "fabiano-correa-zico-rubas-avenida-bombar-2026-12-05",
+      "titulo": "Fabiano Corrêa e Zico Rubas no Avenida Bombar",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Fabiano Corrêa",
+        "Zico Rubas"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Bombar",
+      "endereco": "Av. Tupi, 1529 · Brasília",
+      "lat": -26.2188857,
+      "lng": -52.672888,
+      "instagram": "avenidabombar",
+      "inicio": "2026-12-05T20:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Fabiano Corrêa (voz e violão) e Zico Rubas (bateria) no sábado do Avenida Bombar.",
+      "fonte": "https://www.instagram.com/avenidabombar/",
+      "semHora": true
+    },
+    {
+      "id": "jack-e-zureta-distrito99-2026-12-06",
+      "titulo": "Jack & Zureta no Distrito 99",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Gaúcha / Nativista"
+      ],
+      "atracoes": [
+        "Jack & Zureta"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Distrito 99 Choperia",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2349 (a 50 m da Unipar)",
+      "lat": -26.0866,
+      "lng": -53.0428,
+      "instagram": "distrito99choperia",
+      "inicio": "2026-12-06T18:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Jack & Zureta fecham o fim de semana com rock gaúcho raiz, a partir das 18h.",
+      "fonte": "https://www.instagram.com/p/DgdiWg-lSG0/"
+    },
+    {
+      "id": "final-copa-do-brasil-pagode-odger-2026-12-06",
+      "titulo": "Final da Copa do Brasil e pagode na Odger",
+      "categoria": "musica",
+      "generos": [
+        "Pagode"
+      ],
+      "atracoes": [
+        "Nosso Astral",
+        "Bocchi Music"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Ødger Cervejaria",
+      "endereco": "Av. Júlio Assis Cavalheiro, 3250 · Industrial",
+      "lat": -26.0934172,
+      "lng": -53.0315335,
+      "instagram": "odgercervejaria",
+      "inicio": "2026-12-06T16:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Transmissão ao vivo da final da Copa do Brasil, Grêmio x Palmeiras, e depois o pagode de domingo com Nosso Astral e Bocchi. Chope Pilsen a R$ 8.",
+      "fonte": "https://www.instagram.com/p/DgffTFaNVbj/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/rh2pkjfyr6drtdmfgqwu.jpg",
+      "rev": 2
+    },
+    {
+      "id": "banda-real-pedro-klaus-montana-dv-2026-12-06",
+      "titulo": "Banda Real e Pedro Klaus no Montana",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Banda Real",
+        "Pedro Klaus"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Montana Club",
+      "endereco": "PR-493, 68",
+      "lat": -25.7928894,
+      "lng": -53.0348934,
+      "instagram": "montanadvoficial",
+      "inicio": "2026-12-06T18:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Domingueira em dose dupla com Banda Real e Pedro Klaus, início às 18h. Elas pagam R$ 10 na cédula até as 19h.",
+      "fonte": "https://www.instagram.com/p/DgYcsBjBiti/",
+      "preco": "Elas R$ 10 até as 19h",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/mo26jutneispggbhem5u.jpg",
+      "rev": 2,
+      "semHora": false
+    },
+    {
+      "id": "noite-do-opala-boka-vianna-avenida-bombar-2026-12-09",
+      "titulo": "2ª Noite do Opala com Boka Vianna",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Boka Vianna"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Bombar",
+      "endereco": "Av. Tupi, 1529 · Brasília",
+      "lat": -26.2188857,
+      "lng": -52.672888,
+      "instagram": "avenidabombar",
+      "inicio": "2026-12-09T17:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Encontro de Opalas com a rua lateral do bar fechada para a exposição e música ao vivo com Boka Vianna. Leve um brinquedo para a ação solidária.",
+      "fonte": "https://www.instagram.com/p/DgghwmfsGdW/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/fkgwdhaxu5lj4lb6ekvu.webp",
+      "rev": 2
+    },
+    {
+      "id": "dissonora-avenida-bombar-2026-12-11",
+      "titulo": "Dissonora no Avenida Bombar",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "atracoes": [
+        "Dissonora"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Avenida Bombar",
+      "endereco": "Av. Tupi, 1529 · Brasília",
+      "lat": -26.2188857,
+      "lng": -52.672888,
+      "instagram": "avenidabombar",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Show da banda Dissonora no Avenida Bombar.",
+      "fonte": "https://www.instagram.com/p/Dgbd7vmA1H0/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/bx15dnexfahqftay4beo.webp",
+      "rev": 2
+    },
+    {
+      "id": "gata-de-botas-rita-lee-massafera-2026-12-12",
+      "titulo": "Gata de Botas: tributo a Rita Lee no Massafera",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Cover"
+      ],
+      "atracoes": [
+        "Gata de Botas"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Massafera Burger",
+      "endereco": "R. Araribóia, 1210 · La Salle",
+      "lat": -26.231177,
+      "lng": -52.6619255,
+      "instagram": "massaferaburger",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "A banda Gata de Botas volta ao Massafera com o tributo à rainha do rock, Rita Lee.",
+      "fonte": "https://www.instagram.com/p/DfyFY8Xi2YW/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/ga40txdqeabygxphlte1.jpg",
+      "rev": 2
+    },
+    {
+      "id": "feijuca-abencoadinhos-massafera-2026-12-19",
+      "titulo": "Feijuca de Natal com Abençoadinhos",
+      "categoria": "musica",
+      "generos": [
+        "Pagode",
+        "Samba"
+      ],
+      "atracoes": [
+        "Abençoadinhos"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Massafera Burger",
+      "endereco": "R. Araribóia, 1210 · La Salle",
+      "lat": -26.231177,
+      "lng": -52.6619255,
+      "instagram": "massaferaburger",
+      "inicio": "2026-12-19T12:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Última Feijuca do ano no Massafera, com pagode dos Abençoadinhos. Ingressos pelo (46) 99921-9593.",
+      "fonte": "https://www.instagram.com/p/DgGpN2ni_TJ/",
+      "preco": "Ingressos pelo (46) 99921-9593",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/jdgkemdt08bvcw956pnf.jpg",
+      "rev": 2
+    },
+    {
+      "id": "os-monarcas-realeza-2026-12-11",
+      "titulo": "Baile com Os Monarcas em Realeza",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Gaúcha / Nativista"
+      ],
+      "atracoes": [
+        "Os Monarcas"
+      ],
+      "cidade": "Realeza",
+      "lat": -25.7694,
+      "lng": -53.5326,
+      "instagram": "ativa_bailes_e_eventos",
+      "inicio": "2026-12-11T22:30:00-03:00",
+      "gratuito": false,
+      "descricao": "Baile especial com Os Monarcas a noite toda no Rei do Baile. Bilheteria abre às 22h e o baile começa às 22h30. Camarotes: (46) 99933-9818.",
+      "fonte": "https://www.instagram.com/p/DfbCPwnoaun/",
+      "semHora": false,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/xyg8tpsz43azn6kka7ig.jpg",
+      "rev": 2,
+      "localNome": "Rei do Baile",
+      "preco": "Segundo lote R$ 50 (Pix pelo (46) 99909-3700)"
+    },
+    {
+      "id": "dj-guuga-unit-bar-2027-01-08",
+      "titulo": "DJ Guuga na Unit",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "DJ Guuga"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Unit Bar",
+      "endereco": "Av. Tupi, 1413 · Brasília",
+      "lat": -26.2178927,
+      "lng": -52.6732688,
+      "instagram": "unitbarpb",
+      "inicio": "2027-01-08T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "DJ Guuga pela primeira vez em Pato Branco, na Unit.",
+      "fonte": "https://www.instagram.com/p/Dga3DozRlAC/",
+      "preco": "Ingressos em alcepass.com.br",
+      "semHora": true
+    },
+    {
+      "id": "beer-fest-wagner-schneider-splendore-2027-01-09",
+      "titulo": "Beer Fest com Wagner Schneider e Banda DNA",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Wagner Schneider",
+        "Banda DNA"
+      ],
+      "cidade": "Chopinzinho",
+      "localNome": "Splendore Centro de Eventos",
+      "lat": -25.8653239,
+      "lng": -52.5192726,
+      "instagram": "splendorecentrodeeventos",
+      "inicio": "2027-01-09T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Festa da cerveja e do chope no Splendore com o lançamento do novo projeto de Wagner Schneider e Banda DNA. Reserva de barril: (46) 99933-4036.",
+      "fonte": "https://www.instagram.com/p/DgaULGLyx2X/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/cdpox2joygpckui7bcdd.jpg",
+      "rev": 2
+    },
+    {
+      "id": "reveillon-orla46-2026-12-31",
+      "titulo": "Réveillon do Orla 46",
+      "categoria": "festa",
+      "generos": [
+        "Réveillon e Carnaval",
+        "Open bar"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Orla 46",
+      "endereco": "Av. Tupi, 1475 · Centro",
+      "lat": -26.2182741,
+      "lng": -52.6729656,
+      "instagram": "orla46pb",
+      "inicio": "2026-12-31T22:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Virada para 2027 no Orla 46 com open bar e decoração especial. A atração e a venda de ingressos ainda vão ser divulgadas.",
+      "fonte": "https://www.instagram.com/p/DgH_kZTBJuG/",
+      "semHora": true,
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/khgv6lzsewck3lzzkn1g.jpg",
+      "rev": 2
+    },
+    {
+      "id": "quase-de-ferias-norole-piscina-dariva-2026-12-05",
+      "titulo": "Quase de Férias · festa na piscina do noRolê",
+      "categoria": "festa",
+      "inicio": "2026-12-05T16:00:00-03:00",
+      "fim": "2026-12-06T04:00:00-03:00",
+      "semHora": false,
+      "localNome": "Rancho Dáriva",
+      "cidade": "Francisco Beltrão",
+      "instagram": "noroleuni",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/facdf7usavwlccat6fgj.jpg",
+      "descricao": "Piscina, sol e copão para fechar o semestre, das 16h às 4h, com Lekinho PR, Loez, Leozão e Pepo. Ingressos pelo link na bio do @noroleuni.",
+      "fonte": "https://www.instagram.com/p/DgYaOT_G0RH/",
+      "rev": 4,
+      "generos": [
+        "Na piscina",
+        "Universitária"
+      ]
+    },
+    {
+      "id": "beto-pin-patio-barley-2026-12-05",
+      "titulo": "Beto Pin no Pátio Barley",
+      "categoria": "musica",
+      "generos": [
+        "MPB",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Beto Pin"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Pátio Barley",
+      "endereco": "Av. Júlio Assis Cavalheiro · Industrial",
+      "lat": -26.0916709,
+      "lng": -53.0374324,
+      "instagram": "patiobarley",
+      "inicio": "2026-12-05T21:00:00-03:00",
+      "gratuito": false,
+      "descricao": "Beto Pin, o cantor de Santiago, volta a Francisco Beltrão com voz e violão para celebrar 50 anos de música: clássicos, sucessos de várias gerações e composições próprias.",
+      "fonte": "https://www.instagram.com/p/Dgc2TboBnC9/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/el4qcjjkacqzbivxobou.jpg"
+    },
+    {
+      "id": "domingueira-os-monarcas-ebanos-splendore-2027-01-17",
+      "titulo": "Domingueira em dose dupla com Os Monarcas e Banda Ébanos",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Gaúcha / Nativista"
+      ],
+      "atracoes": [
+        "Os Monarcas",
+        "Banda Ébanos"
+      ],
+      "cidade": "Chopinzinho",
+      "localNome": "Splendore Centro de Eventos",
+      "lat": -25.8653239,
+      "lng": -52.5192726,
+      "instagram": "splendorecentrodeeventos",
+      "inicio": "2027-01-17T17:00:00-03:00",
+      "gratuito": false,
+      "preco": "Ingressos nos locais de costume",
+      "descricao": "Seis horas de baile com Os Monarcas e Banda Ébanos, começando pontualmente às 17h. Mesas e informações: (46) 99933-4036.",
+      "fonte": "https://www.instagram.com/p/DgawCBrsVnt/",
+      "cartazUrl": "https://res.cloudinary.com/i0bvq9gc/image/upload/f_auto,q_auto,w_1200/cartazes/nkzrn6qxbscxclwyabll.jpg"
+    }
+  ]
+}

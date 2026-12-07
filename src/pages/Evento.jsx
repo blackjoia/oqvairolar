@@ -148,14 +148,17 @@ export default function Evento() {
                 <dd><b>{rotuloDia(e.inicio)}</b>{e.semHora ? '' : `, ${asHora(e)}`}{e.fim && !e.semHora ? ` até ${e.fim - e.inicio > 24 * 3600000 ? rotuloDia(e.fim).toLowerCase() + ', ' : ''}${hora(e.fim)}` : ''}
                   {(() => { const s = situacao(e); return s && <div className={`mt-1 flex w-fit items-center gap-1.5 rounded-full px-2.5 py-0.5 text-sm font-bold ${s.tipo === 'passou' ? 'bg-surface-2 text-muted' : 'bg-accent text-on-accent'}`}>{s.tipo === 'agora' && <span className="ao-vivo size-2 rounded-full bg-on-accent" aria-hidden />}{s.texto}</div> })()}</dd></div>
               <div className="flex gap-3"><dt aria-label="Onde"><MapPin className="size-5 text-brand-ink" /></dt>
-                <dd>{e.localNome ? <Link to={`/local/${slugify(e.localNome)}`} className="font-bold hover:text-brand-ink">{e.localNome}</Link> : <b>Local a confirmar</b>}
-                  <div className="text-sm text-muted">{[e.endereco, e.cidade].filter(Boolean).join(' · ')}</div>
+                <dd>{e.localNome ? <Link to={`/local/${slugify(e.localNome)}`} className="font-bold hover:text-brand-ink">{e.localNome}</Link> : e.cidade && <b>{e.cidade}</b>}
+                  {/* Sem local divulgado, mostra só a cidade (regra do Luis: nunca "a confirmar") */}
+                  {(() => { const sub = [e.endereco, e.localNome && e.localNome !== e.cidade ? e.cidade : null].filter(Boolean); return sub.length > 0 && <div className="text-sm text-muted">{sub.join(' · ')}</div> })()}
                   {km({ lat: 0, lng: 0 }, e) != null && (pos
                     ? <div className="mt-1 w-fit rounded-full bg-brand/10 px-2.5 py-0.5 text-sm font-bold text-brand-ink">{textoDistancia(km(pos, e))} de você</div>
                     : <button onClick={() => { setErroLocal(''); pedirLocalizacao().then(() => clique('perto-de-mim')).catch((x) => setErroLocal(x.message)) }} className="link-toque -my-2 text-sm font-semibold text-brand-ink underline underline-offset-2">Ver a distância de você</button>)}
                   {erroLocal && <div className="mt-1 text-xs text-danger">{erroLocal}</div>}</dd></div>
-              <div className="flex gap-3"><dt aria-label="Valor"><Ticket className="size-5 text-brand-ink" /></dt>
-                <dd>{e.gratuito ? <b>Entrada gratuita</b> : <b>{e.preco || 'Valor a confirmar'}</b>}</dd></div>
+              {(e.gratuito || e.preco) && (
+                <div className="flex gap-3"><dt aria-label="Valor"><Ticket className="size-5 text-brand-ink" /></dt>
+                  <dd><b>{e.gratuito ? 'Entrada gratuita' : e.preco}</b></dd></div>
+              )}
               {e.instagram && (
                 <div className="flex gap-3"><dt aria-label="Instagram"><Instagram className="size-5 text-brand-ink" /></dt>
                   <dd><a className="font-semibold text-brand-ink" target="_blank" rel="noreferrer"

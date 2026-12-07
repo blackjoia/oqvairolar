@@ -10,6 +10,7 @@
     "importar": "node scripts/importar.mjs",
     "previas": "node scripts/previas.mjs",
     "lembretes": "node scripts/lembretes.mjs",
+    "avisos": "node scripts/avisos.mjs",
     "contagens": "node scripts/contagens.mjs"
   },
   "dependencies": {
