@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from 'react'
 import { categoria } from '../lib/constantes'
 import { diaMes, mesCurto, diaSemana, hora } from '../lib/datas'
+import { tamanho, srcSet, TAM_CARD, TAM_LARGO } from '../lib/imagem'
 
 // Encolhe o nome até caber inteiro no espaço entre a etiqueta da categoria e a da data.
 // O tamanho do CSS é o máximo; aqui só diminui quando o nome não cabe (nome longo, card baixo,
@@ -35,10 +36,13 @@ function useNomeCabe(ref, maximo, texto) {
 
 // Cartaz do evento. Sem imagem, monta um cartaz automático com o nome,
 // a data e a cor do tipo de evento.
-export default function Cartaz({ evento: e, ...props }) {
+// sizes: quanto o cartaz ocupa na tela (escolhe o arquivo certo). prioridade: está no topo da tela, baixa primeiro.
+export default function Cartaz({ evento: e, sizes, prioridade = false, ...props }) {
   if (e.cartazUrl) {
-    const { className = '' } = props
-    return <img src={e.cartazUrl} alt={`Cartaz: ${e.titulo}`} loading="lazy" className={`object-cover ${className}`} />
+    const { className = '', largo = false } = props
+    return <img src={tamanho(e.cartazUrl, 720)} srcSet={srcSet(e.cartazUrl)} sizes={sizes || (largo ? TAM_LARGO : TAM_CARD)}
+      alt={`Cartaz: ${e.titulo}`} loading={prioridade ? 'eager' : 'lazy'} fetchPriority={prioridade ? 'high' : undefined} decoding="async"
+      className={`object-cover ${className}`} />
   }
   return <CartazAuto evento={e} {...props} />
 }

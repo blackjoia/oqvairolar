@@ -1,6 +1,6 @@
 // Avisos do O Que Vai Rolar: notificações que o admin escreve e envia na hora que quiser (painel > Avisos).
 // Quem aceita fica em inscritos/{visitante} com o endereço de entrega do aparelho e a cidade preferida.
-import { doc, setDoc, deleteDoc, serverTimestamp } from 'firebase/firestore'
+import { doc, setDoc, deleteDoc, serverTimestamp } from 'firebase/firestore/lite'
 import { db } from './firebase'
 import { clique } from './visitas'
 
