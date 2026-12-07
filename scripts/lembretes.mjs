@@ -34,6 +34,7 @@ for (const d of snap.docs) {
   const pedidos = await db.collection('lembretes').where('eventoId', '==', e.id).get()
   for (const p of pedidos.docs) {
     const { token } = p.data()
+    if (!token) { await p.ref.delete(); continue } // lembrete desligado
     const dia = mesmoDia(e.inicio, agora) ? 'Hoje' : 'Amanhã'
     try {
       await fcm.send({

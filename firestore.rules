@@ -24,6 +24,16 @@ service cloud.firestore {
           && request.resource.data[campo].matches('^https?://.+'));
     }
 
+    // Campos sem texto do formulário: só o tipo certo (ou vazio), para ninguém encher o banco com lixo.
+    function camposSoltosValidos(d) {
+      return (!('lat' in d) || d.lat == null || (d.lat is number && d.lat >= -90 && d.lat <= 90))
+        && (!('lng' in d) || d.lng == null || (d.lng is number && d.lng >= -180 && d.lng <= 180))
+        && (!('fim' in d) || d.fim == null || (d.fim is timestamp && d.fim >= d.inicio && d.fim < d.inicio + duration.value(31, 'd')))
+        && (!('gratuito' in d) || d.gratuito == null || d.gratuito is bool)
+        && (!('atualizadoEm' in d) || d.atualizadoEm == request.time)
+        && (!('generos' in d) || d.generos == null || (d.generos is list && d.generos.size() <= 10));
+    }
+
     // Envio do formulário público: só cria, sempre como pendente, com campos limitados.
     function envioPublicoValido() {
       let d = request.resource.data;
@@ -38,7 +48,7 @@ service cloud.firestore {
         && texto('categoria', 30) && texto('localNome', 120) && texto('endereco', 200) && texto('cidade', 80)
         && texto('descricao', 2000) && link('cartazUrl') && link('ingressoUrl')
         && texto('preco', 80) && texto('instagram', 60)
-        && (d.generos == null || (d.generos is list && d.generos.size() <= 10))
+        && camposSoltosValidos(d)
         && d.enviadoPor is map && d.enviadoPor.keys().hasOnly(['nome', 'contato'])
         && d.enviadoPor.nome is string && d.enviadoPor.nome.size() <= 80
         && d.enviadoPor.contato is string && d.enviadoPor.contato.size() <= 120;
@@ -63,7 +73,7 @@ service cloud.firestore {
         && texto('categoria', 30) && texto('localNome', 120) && texto('endereco', 200) && texto('cidade', 80)
         && texto('descricao', 2000) && link('cartazUrl') && link('ingressoUrl')
         && texto('preco', 80) && texto('instagram', 60)
-        && (d.generos == null || (d.generos is list && d.generos.size() <= 10));
+        && camposSoltosValidos(d);
     }
 
     function dono(uid) {
@@ -275,8 +285,9 @@ service cloud.firestore {
     }
 
     // Quem segue cada bar ou banda (para avisar de evento novo).
+    // Ler: só a própria pessoa (para saber se já segue) e o admin. A contagem pública fica em contagemSeguidores.
     match /seguidores/{id} {
-      allow read: if true;
+      allow read: if isAdmin() || (request.auth != null && resource.data.uid == request.auth.uid);
       allow create: if request.auth != null
         && request.resource.data.keys().hasOnly(['slug', 'uid', 'nome', 'em'])
         && request.resource.data.uid == request.auth.uid
@@ -285,6 +296,12 @@ service cloud.firestore {
         && id == request.resource.data.slug + '_' + request.auth.uid
         && request.resource.data.em == request.time;
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+
+    // Quantas pessoas seguem cada bar ou banda. Só o número; o robô (servidor) atualiza.
+    match /contagemSeguidores/{slug} {
+      allow read: if true;
+      allow write: if false;
     }
 
     // "Tô aqui": um por pessoa e evento, só na hora do rolê (30 min antes até o fim; sem fim, 8h depois).
@@ -332,16 +349,27 @@ service cloud.firestore {
         && request.resource.data.em == request.time;
     }
 
+    // Chave secreta que só o aparelho conhece (nunca é lida por ninguém além do admin).
+    // Quem não tem a chave não consegue mudar nem desligar o registro de outro aparelho.
+    // Registros antigos (sem chave) ganham a chave na próxima vez que o aparelho renovar.
+    function chaveDoAparelho() {
+      return request.resource.data.chave is string
+        && request.resource.data.chave.size() >= 20 && request.resource.data.chave.size() <= 64
+        && (resource == null || resource.data.get('chave', null) == null
+          || resource.data.chave == request.resource.data.chave);
+    }
+
     // Avisos do app: quem ligou os avisos (endereço do aparelho + cidade preferida). Só o admin conta/lê.
     match /inscritos/{v} {
       allow read: if isAdmin();
-      allow create, update: if v.size() <= 20
-        && request.resource.data.keys().hasOnly(['token', 'cidade', 'plataforma', 'em'])
+      // Desligar = gravar token vazio (com a chave). Apagar de verdade só o robô.
+      allow create, update: if v.size() <= 20 && chaveDoAparelho()
+        && request.resource.data.keys().hasOnly(['token', 'cidade', 'plataforma', 'em', 'chave'])
         && request.resource.data.token is string && request.resource.data.token.size() <= 4096
         && request.resource.data.cidade is string && request.resource.data.cidade.size() <= 60
         && request.resource.data.plataforma in ['ios', 'android', 'outro']
         && request.resource.data.em == request.time;
-      allow delete: if true;
+      allow delete: if isAdmin();
     }
 
     // Fila de avisos escritos no painel. Só o admin cria e lê; quem envia e atualiza é o robô (servidor).
@@ -362,14 +390,15 @@ service cloud.firestore {
 
     match /lembretes/{id} {
       allow read: if false;
-      allow create, update: if request.resource.data.keys().hasOnly(['eventoId', 'visitante', 'token', 'em'])
+      allow create, update: if chaveDoAparelho()
+        && request.resource.data.keys().hasOnly(['eventoId', 'visitante', 'token', 'em', 'chave'])
         && request.resource.data.eventoId is string && request.resource.data.eventoId.size() <= 120
         && request.resource.data.visitante is string && request.resource.data.visitante.size() <= 20
         && request.resource.data.token is string && request.resource.data.token.size() <= 4096
         && id == request.resource.data.eventoId + '_' + request.resource.data.visitante
         && request.resource.data.em == request.time
         && exists(/databases/$(database)/documents/eventos/$(request.resource.data.eventoId));
-      allow delete: if true;
+      allow delete: if isAdmin();
     }
 
     match /{document=**} {

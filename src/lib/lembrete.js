@@ -1,15 +1,13 @@
 // Lembrete no celular (notificação push) algumas horas antes do evento.
 // Guarda no Firestore só o evento, o aparelho e o endereço de entrega da notificação.
-import { doc, setDoc, deleteDoc, serverTimestamp } from 'firebase/firestore/lite'
+import { doc, setDoc, serverTimestamp } from 'firebase/firestore/lite'
 import { db, app } from './firebase'
+import { visitante, chaveAparelho } from './aparelho'
 import { clique } from './visitas'
 
 const VAPID = import.meta.env.VITE_VAPID_KEY
 const chave = (id) => `lembrete_${id}`
 
-function visitante() {
-  try { let v = localStorage.getItem('vid'); if (!v) { v = Math.random().toString(36).slice(2, 12); localStorage.setItem('vid', v) } return v } catch { return null }
-}
 
 export const ehIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent)
 export const instalado = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true
@@ -44,7 +42,7 @@ export async function obterToken() {
 export async function ligarLembrete(id) {
   const token = await obterToken()
   const v = visitante()
-  await setDoc(doc(db, 'lembretes', `${id}_${v}`), { eventoId: id, visitante: v, token, em: serverTimestamp() })
+  await setDoc(doc(db, 'lembretes', `${id}_${v}`), { eventoId: id, visitante: v, token, chave: chaveAparelho(), em: serverTimestamp() })
   try { localStorage.setItem(chave(id), '1') } catch {}
   clique('lembrete', id)
 }
@@ -52,5 +50,6 @@ export async function ligarLembrete(id) {
 export async function desligarLembrete(id) {
   const v = visitante()
   try { localStorage.removeItem(chave(id)) } catch {}
-  if (v) await deleteDoc(doc(db, 'lembretes', `${id}_${v}`)).catch(() => {})
+  // Desligar = endereço vazio (com a chave do aparelho); o robô não envia e apaga.
+  if (v) await setDoc(doc(db, 'lembretes', `${id}_${v}`), { eventoId: id, visitante: v, token: '', chave: chaveAparelho(), em: serverTimestamp() }).catch(() => {})
 }

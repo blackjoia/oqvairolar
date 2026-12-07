@@ -110,7 +110,19 @@ for (const d of (await db.collection('amizades').get()).docs) {
   if (x.status === 'aceita') { add(amigosDe, a, b); add(amigosDe, b, a) }
 }
 const segue = new Map() // uid -> Set de slugs
-for (const d of (await db.collection('seguidores').get()).docs) { const x = d.data(); if (x.uid && x.slug) add(segue, x.uid, x.slug) }
+const porSlug = new Map() // slug -> quantos seguem
+for (const d of (await db.collection('seguidores').get()).docs) {
+  const x = d.data(); if (!x.uid || !x.slug) continue
+  add(segue, x.uid, x.slug); porSlug.set(x.slug, (porSlug.get(x.slug) || 0) + 1)
+}
+// Só o número de seguidores fica aberto ao público (a lista de quem segue não).
+{
+  const antes = new Map((await db.collection('contagemSeguidores').get()).docs.map((d) => [d.id, d.data().n]))
+  let mudou = 0
+  for (const [slug, n] of porSlug) if (antes.get(slug) !== n) { await db.doc(`contagemSeguidores/${slug}`).set({ n, em: Timestamp.now() }); mudou++ }
+  for (const slug of antes.keys()) if (!porSlug.has(slug)) { await db.doc(`contagemSeguidores/${slug}`).delete(); mudou++ }
+  console.log(`Contagem de seguidores: ${porSlug.size} páginas, ${mudou} atualizadas.`)
+}
 
 const contas = new Set([...gosto.keys(), ...amigosDe.keys(), ...segue.keys()])
 const pares = new Map() // uid -> Map(outro -> { pts, roles, vistos, amigos, bares, gosto })
