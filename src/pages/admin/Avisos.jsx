@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { addDoc, collection, getCountFromServer, getDocs, limit, orderBy, query, serverTimestamp, where } from 'firebase/firestore'
+import { addDoc, collection, getCount, getDocs, limit, orderBy, query, serverTimestamp, where } from 'firebase/firestore/lite'
 import { db } from '../../lib/firebase'
 import { useAuth } from '../../lib/auth'
 import { CIDADES } from '../../lib/constantes'
@@ -57,9 +57,9 @@ export default function Avisos() {
   const carregar = async () => {
     const col = collection(db, 'inscritos')
     try {
-      const total = (await getCountFromServer(col)).data().count
+      const total = (await getCount(col)).data().count
       const porCidade = {}
-      await Promise.all(CIDADES.map(async (c) => { porCidade[c] = (await getCountFromServer(query(col, where('cidade', '==', c)))).data().count }))
+      await Promise.all(CIDADES.map(async (c) => { porCidade[c] = (await getCount(query(col, where('cidade', '==', c)))).data().count }))
       setContagem({ total, porCidade })
     } catch (e) { console.error(e); setContagem({ erro: true }) }
     try {

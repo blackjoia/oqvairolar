@@ -2,7 +2,7 @@
 // { uids: [a, b], de, para, status: 'pendente' | 'aceita', em, aceitaEm }.
 import {
   doc, getDoc, setDoc, updateDoc, deleteDoc, collection, query, where, getDocs, limit, serverTimestamp,
-} from 'firebase/firestore'
+} from 'firebase/firestore/lite'
 import { db } from './firebase'
 import { clique } from './visitas'
 import { buscarUsuario, normalizar } from './social'

@@ -1,6 +1,7 @@
 import { initializeApp } from 'firebase/app'
-import { getAuth, connectAuthEmulator, signInWithCredential, GoogleAuthProvider } from 'firebase/auth'
-import { getFirestore, connectFirestoreEmulator } from 'firebase/firestore'
+import { initializeAppCheck, ReCaptchaEnterpriseProvider } from 'firebase/app-check'
+import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, connectAuthEmulator, signInWithCredential, GoogleAuthProvider } from 'firebase/auth'
+import { getFirestore, connectFirestoreEmulator } from 'firebase/firestore/lite'
 
 // Configuração pública do app web (não é segredo; a proteção está em firestore.rules).
 const firebaseConfig = {
@@ -13,7 +14,17 @@ const firebaseConfig = {
 }
 
 export const app = initializeApp(firebaseConfig)
-export const auth = getAuth(app)
+
+// App Check: prova para o Firebase que o pedido vem do site de verdade, e não de um robô.
+// Só liga quando a chave do reCAPTCHA Enterprise estiver em .env.production (VITE_APPCHECK_KEY).
+// Tem que ligar antes do primeiro pedido ao banco, senão os primeiros pedidos saem sem a prova.
+const CHAVE_APPCHECK = import.meta.env.VITE_APPCHECK_KEY
+if (CHAVE_APPCHECK && !import.meta.env.DEV) {
+  initializeAppCheck(app, { provider: new ReCaptchaEnterpriseProvider(CHAVE_APPCHECK), isTokenAutoRefreshEnabled: true })
+}
+// Sem o "popupRedirectResolver" aqui: o getAuth() padrão já baixa, no celular, a janela escondida do Google
+// (iframe + scripts) ao abrir o site, mesmo para quem nunca vai entrar. Ela só carrega quando a pessoa toca em "Entrar".
+export const auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence] })
 export const db = getFirestore(app)
 
 // UID da conta admin (Firebase > Authentication > Users). Mesmo valor de firestore.rules.

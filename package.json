@@ -11,7 +11,8 @@
     "previas": "node scripts/previas.mjs",
     "lembretes": "node scripts/lembretes.mjs",
     "avisos": "node scripts/avisos.mjs",
-    "contagens": "node scripts/contagens.mjs"
+    "contagens": "node scripts/contagens.mjs",
+    "limpar-contatos": "node scripts/limpar-contatos.mjs"
   },
   "dependencies": {
     "firebase": "^12.6.0",
