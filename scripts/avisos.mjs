@@ -65,3 +65,6 @@ if (!fila.size) console.log('Avisos: nenhum na fila.')
 // Inscrições sem renovar há mais de 120 dias: o aparelho provavelmente não existe mais.
 const velhos = await db.collection('inscritos').where('em', '<', Timestamp.fromMillis(agora - 120 * 86400000)).limit(200).get()
 await Promise.all(velhos.docs.map((v) => v.ref.delete()))
+// Quem desligou os avisos (endereço vazio): apaga.
+const desligados = await db.collection('inscritos').where('token', '==', '').limit(200).get()
+await Promise.all(desligados.docs.map((v) => v.ref.delete()))

@@ -1,7 +1,8 @@
 // Avisos do O Que Vai Rolar: notificações que o admin escreve e envia na hora que quiser (painel > Avisos).
 // Quem aceita fica em inscritos/{visitante} com o endereço de entrega do aparelho e a cidade preferida.
-import { doc, setDoc, deleteDoc, serverTimestamp } from 'firebase/firestore/lite'
+import { doc, setDoc, serverTimestamp } from 'firebase/firestore/lite'
 import { db } from './firebase'
+import { visitante, chaveAparelho } from './aparelho'
 import { clique } from './visitas'
 
 const CHAVE = 'avisosLigados'
@@ -9,9 +10,6 @@ const RENOVADO = 'avisosRenovadoEm'
 const ler = (k) => { try { return localStorage.getItem(k) } catch { return null } }
 const gravar = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch {} }
 
-function visitante() {
-  try { let v = localStorage.getItem('vid'); if (!v) { v = Math.random().toString(36).slice(2, 12); localStorage.setItem('vid', v) } return v } catch { return null }
-}
 const cidade = () => { const c = ler('cidadePreferida'); return c && c !== 'todas' ? c.slice(0, 60) : '' }
 const plataforma = () => (/iphone|ipad|ipod/i.test(navigator.userAgent) ? 'ios' : /android/i.test(navigator.userAgent) ? 'android' : 'outro')
 
@@ -19,7 +17,7 @@ export const avisosLigados = () => ler(CHAVE) === '1' && typeof Notification !==
 
 async function salvar(token) {
   const v = visitante(); if (!v) throw new Error('Não deu para ativar neste navegador.')
-  await setDoc(doc(db, 'inscritos', v), { token, cidade: cidade(), plataforma: plataforma(), em: serverTimestamp() })
+  await setDoc(doc(db, 'inscritos', v), { token, cidade: cidade(), plataforma: plataforma(), chave: chaveAparelho(), em: serverTimestamp() })
   gravar(CHAVE, '1'); gravar(RENOVADO, String(Date.now()))
 }
 
@@ -32,7 +30,8 @@ export async function ligarAvisos() {
 export async function desligarAvisos() {
   gravar(CHAVE, null)
   const v = visitante()
-  if (v) await deleteDoc(doc(db, 'inscritos', v)).catch(() => {})
+  // Desligar = endereço vazio (com a chave do aparelho). O robô não envia e apaga depois.
+  if (v) await setDoc(doc(db, 'inscritos', v), { token: '', cidade: cidade(), plataforma: plataforma(), chave: chaveAparelho(), em: serverTimestamp() }).catch(() => {})
   clique('avisos-desligar')
 }
 
