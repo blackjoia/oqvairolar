@@ -5,27 +5,10 @@ import { Rodape } from './Inicio'
 import { BotaoGoogle } from './MeusRoles'
 import { useAuth } from '../lib/auth'
 import { useAmigos } from '../lib/amigos-ctx'
-import { buscarPessoas, aceitarAmizade, desfazerAmizade, pedirAmizade, sugestoes } from '../lib/amigos'
-import { clique } from '../lib/visitas'
+import { buscarPessoas, aceitarAmizade, desfazerAmizade, pedirAmizade, compartilharConvite } from '../lib/amigos'
+import { Linha } from '../components/Pessoa'
+import SugestoesAmigos from '../components/SugestoesAmigos'
 import { ArrowLeft, Search, Share2, Check, X, UserPlus, Clock, LoaderCircle, Users } from 'lucide-react'
-
-function Foto({ p, className = 'size-12' }) {
-  return p.foto
-    ? <img src={p.foto} alt="" referrerPolicy="no-referrer" className={`${className} shrink-0 rounded-full object-cover`} />
-    : <span className={`${className} grid shrink-0 place-items-center rounded-full bg-surface-2 font-display text-xl`}>{p.nome?.[0]}</span>
-}
-
-function Linha({ p, children, sub }) {
-  return (
-    <li className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-3">
-      <Link to={`/u/${p.uid}`} className="flex min-w-0 flex-1 items-center gap-3">
-        <Foto p={p} />
-        <span className="min-w-0"><b className="block truncate">{p.nome}</b>{sub && <span className="block truncate text-sm text-muted">{sub}</span>}</span>
-      </Link>
-      <div className="flex shrink-0 items-center gap-2">{children}</div>
-    </li>
-  )
-}
 
 export default function Amigos() {
   const { usuario, carregando } = useAuth()
@@ -35,11 +18,6 @@ export default function Amigos() {
   const [ocupado, setOcupado] = useState('')
   const [erro, setErro] = useState('')
   const [copiado, setCopiado] = useState(false)
-  const [sugeridos, setSugeridos] = useState([])
-  useEffect(() => {
-    if (!usuario || !pronto) return
-    sugestoes(usuario.uid, [...amigos, ...recebidos, ...enviados]).then(setSugeridos).catch(() => {})
-  }, [usuario?.uid, pronto]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!usuario || busca.trim().length < 2) { setAchados(null); return }
@@ -53,12 +31,8 @@ export default function Amigos() {
     setOcupado('')
   }
   const convidar = async () => {
-    const url = `${location.origin}/u/${usuario.uid}?o=convite-amigo`
-    const texto = `Me adiciona no O Que Vai Rolar? pra gente ver os rolês um do outro: ${url}`
-    clique('convidar-amigo')
-    if (navigator.share) { try { await navigator.share({ title: 'O Que Vai Rolar?', text: texto }); return } catch { return } }
-    try { await navigator.clipboard.writeText(texto); setCopiado(true); setTimeout(() => setCopiado(false), 2500) }
-    catch { window.open(`https://wa.me/?text=${encodeURIComponent(texto)}`, '_blank') }
+    const r = await compartilharConvite(usuario, 'amigos')
+    if (r === 'copiado') { setCopiado(true); setTimeout(() => setCopiado(false), 2500) }
   }
 
   if (carregando) return (<><Topo /><main id="conteudo" tabIndex={-1} className="mx-auto max-w-3xl px-4 py-16"><div className="esqueleto h-40 rounded-2xl" /></main></>)
@@ -98,16 +72,22 @@ export default function Amigos() {
 
         <section className="mt-6 grid gap-3 sm:grid-cols-[1fr_auto]">
           <label className="relative block">
-            <span className="sr-only">Procurar pelo nome</span>
+            <span className="sr-only">Procurar por nome ou sobrenome</span>
             <Search className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-muted" aria-hidden />
-            <input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Procurar pelo nome" autoComplete="off"
+            <input value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Procurar por nome ou sobrenome" autoComplete="off"
               className="h-12 w-full rounded-2xl border border-campo bg-surface pl-11 pr-4 text-base outline-none focus:border-brand" />
           </label>
           <button onClick={convidar} className="btn-accent h-12 px-5 text-sm">{copiado ? <><Check className="size-4" aria-hidden /> Convite copiado</> : <><Share2 className="size-4" aria-hidden /> Convidar amigos</>}</button>
         </section>
         {achados && (
           <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-2" aria-live="polite">
-            {achados.length === 0 && <li className="text-sm text-muted">Ninguém com esse nome por aqui. Mande o convite: quem tem o perfil fechado só aparece pelo link.</li>}
+            {achados.length === 0 && (
+              <li className="rounded-2xl border border-dashed border-line p-4 text-sm">
+                <p className="font-semibold">Não achou “{busca.trim()}”?</p>
+                <p className="mt-0.5 text-muted">Talvez ainda não tenha conta, ou esteja com o perfil fechado. Mande o convite: quem entrar pelo seu link já vira seu amigo.</p>
+                <button onClick={convidar} className="btn-accent mt-3 h-11 px-4 text-sm"><Share2 className="size-4" aria-hidden /> {copiado ? 'Convite copiado' : 'Mandar convite no WhatsApp'}</button>
+              </li>
+            )}
             {achados.map((p) => {
               const s = naLista(p.uid)
               return (
@@ -123,19 +103,7 @@ export default function Amigos() {
         )}
         {erro && <p className="mt-2 text-sm text-danger" role="alert">{erro}</p>}
 
-        {sugeridos.filter((p) => !naLista(p.uid)).length > 0 && (
-          <section className="mt-8">
-            <h2 className="font-display text-2xl uppercase">Talvez você conheça</h2>
-            <p className="text-sm text-muted">Pessoas que marcaram Eu vou nos mesmos rolês que você.</p>
-            <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
-              {sugeridos.filter((p) => !naLista(p.uid)).map((p) => (
-                <Linha key={p.uid} p={p} sub={p.emComum === 1 ? '1 rolê em comum' : `${p.emComum} rolês em comum`}>
-                  <button onClick={() => agir(p.uid, pedirAmizade)} disabled={!!ocupado} className="btn-brand px-3 py-2 text-sm">{giro(p.uid) || <UserPlus className="size-4" aria-hidden />} Adicionar</button>
-                </Linha>
-              ))}
-            </ul>
-          </section>
-        )}
+        <SugestoesAmigos />
 
         <section className="mt-8">
           <h2 className="font-display text-2xl uppercase">Meus amigos{amigos.length > 0 && <span className="ml-2 font-sans text-base text-muted">{amigos.length}</span>}</h2>

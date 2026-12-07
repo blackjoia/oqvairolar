@@ -6,6 +6,7 @@ import { Rodape } from './Inicio'
 import { useAuth, entrarComGoogle, sair } from '../lib/auth'
 import { buscarEvento } from '../lib/eventos'
 import { useAmigos } from '../lib/amigos-ctx'
+import SugestoesAmigos from '../components/SugestoesAmigos'
 import Rostos from '../components/Rostos'
 import { minhasPresencas, quemSigo, salvarUsuario, atualizarVisibilidade, registrarAparelho } from '../lib/social'
 import { CalendarHeart, Bell, BadgeCheck, LogOut, Users, Store, LoaderCircle, Star, PartyPopper, UserPlus, ChevronRight, Hand } from 'lucide-react'
@@ -128,6 +129,7 @@ export default function MeusRoles() {
           </span>
           <ChevronRight className="size-5 shrink-0 text-muted" aria-hidden />
         </Link>
+        <SugestoesAmigos max={3} verMais className="mt-6" />
 
         {perfis.length > 0 && (
           <section className="mt-8">
