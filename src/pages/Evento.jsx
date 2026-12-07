@@ -22,8 +22,8 @@ import { km, textoDistancia, useMinhaPosicao, pedirLocalizacao } from '../lib/di
 import { minhaPresenca, contarPresencas, marcarPresenca } from '../lib/presenca'
 import { useAmigos } from '../lib/amigos-ctx'
 import Bora from '../components/Bora'
-import { marcarConviteVisto } from '../lib/amigos'
-import { CalendarDays, MapPin, Ticket, Instagram, CalendarPlus, Share2, Check, Navigation, ImageDown, ArrowLeft, PartyPopper, Star, Bell, BellRing, LoaderCircle, MessageCircle, MapPinCheck, Hand } from 'lucide-react'
+import { marcarConviteVisto, anotarVisto, compartilharConvite } from '../lib/amigos'
+import { CalendarDays, MapPin, Ticket, Instagram, CalendarPlus, Share2, Check, Navigation, ImageDown, ArrowLeft, PartyPopper, Star, Bell, BellRing, LoaderCircle, MessageCircle, MapPinCheck, Hand, UserPlus } from 'lucide-react'
 import { agora, agoraMs } from '../lib/relogio'
 
 // Link aberto direto (Instagram, WhatsApp): a página /evento/<id> já vem com os dados do evento (scripts/previas.mjs).
@@ -48,6 +48,8 @@ export default function Evento() {
   const pos = useMinhaPosicao()
   const [erroLocal, setErroLocal] = useState('')
   const [lembrete, setLembrete] = useState({ suporte: null, ligado: false, carregando: false, erro: '' })
+  // Guarda que esta conta abriu o evento (só o robô lê, para sugerir amigos com gostos parecidos).
+  useEffect(() => { if (user && !user.isAnonymous && !id.endsWith('-demo')) anotarVisto(user.uid, id) }, [id, user?.uid]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { podeLembrar().then((suporte) => setLembrete((l) => ({ ...l, suporte, ligado: temLembrete(id) }))).catch(() => {}) }, [id])
   async function alternarLembrete() {
     if (lembrete.suporte === 'ios-instalar') { abrirInstalar(); return }
@@ -221,6 +223,14 @@ export default function Evento() {
               </div>
             )}
             {e.inicio > new Date(agoraMs() - 4 * 3600000) && <Bora evento={e} />}
+            {amg.pronto && usuario && !amg.amigos.length && e.inicio > new Date(agoraMs() - 4 * 3600000) && (
+              <div className="mt-2 flex items-center gap-3 rounded-2xl border border-dashed border-line p-3">
+                <span className="grid size-10 shrink-0 place-items-center rounded-full bg-brand/10 text-brand-ink"><UserPlus className="size-5" aria-hidden /></span>
+                <span className="min-w-0 flex-1 text-sm"><b className="block">Vai com quem?</b><span className="text-muted">Adicione amigos e veja se eles vão.</span></span>
+                <button onClick={() => compartilharConvite(usuario, 'evento')} className="btn-brand shrink-0 px-3 py-2 text-sm">Convidar</button>
+                <Link to="/amigos" className="shrink-0 text-sm font-semibold text-brand-ink underline underline-offset-2">Procurar</Link>
+              </div>
+            )}
             {minha === 'vou' && e.inicio > new Date(agoraMs() - 4 * 3600000) && (
               <a onClick={() => clique('chamar-galera', e.id)} target="_blank" rel="noreferrer"
                 href={`https://wa.me/?text=${encodeURIComponent(`Bora? Eu vou no ${e.titulo}, ${[rotuloDia(e.inicio).toLowerCase().replace(' · ', ', '), asHora(e)].filter(Boolean).join(' ')}${e.localNome ? ` no ${e.localNome}` : ''}.\n${url}?o=galera`)}`}

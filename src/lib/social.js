@@ -12,12 +12,14 @@ export async function garantirUsuario(user) {
   const s = await getDoc(ref)
   if (s.exists()) {
     const d = s.data()
-    // Contas antigas ganham o campo da busca por nome (usado em Amigos).
-    if (d.busca !== normalizar(d.nome)) await updateDoc(ref, { busca: normalizar(d.nome) }).catch(() => {})
+    // Contas antigas ganham os campos da busca por nome (usados em Amigos).
+    const palavras = palavrasDoNome(d.nome)
+    if (d.busca !== normalizar(d.nome) || JSON.stringify(d.palavras || []) !== JSON.stringify(palavras))
+      await updateDoc(ref, { busca: normalizar(d.nome), palavras }).catch((e) => console.warn('busca', e))
     return { uid: user.uid, ...d }
   }
   const nome = (user.displayName || 'Sem nome').slice(0, 60)
-  const novo = { nome, busca: normalizar(nome), foto: (user.photoURL || '').slice(0, 500), publico: true, criadoEm: serverTimestamp() }
+  const novo = { nome, busca: normalizar(nome), palavras: palavrasDoNome(nome), foto: (user.photoURL || '').slice(0, 500), publico: true, criadoEm: serverTimestamp() }
   await setDoc(ref, novo)
   return { uid: user.uid, ...novo }
 }
@@ -27,10 +29,19 @@ export async function buscarUsuario(uid) {
 }
 // Nome sem acento e em minúsculas, para a busca por nome em Amigos.
 export const normalizar = (t = '') => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/\s+/g, ' ').slice(0, 60)
+// Começos de cada palavra do nome (de 2 até 12 letras), para achar por nome, sobrenome ou apelido:
+// "Luis Martins" -> lu, lui, luis, ma, mar, mart, ... Até 40 itens (limite das regras).
+export function palavrasDoNome(nome = '') {
+  const set = new Set()
+  for (const w of normalizar(nome).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((x) => x.length >= 2)) {
+    for (let i = 2; i <= Math.min(w.length, 12); i++) set.add(w.slice(0, i))
+  }
+  return [...set].slice(0, 40)
+}
 
 export const salvarUsuario = (uid, dados) => updateDoc(doc(db, 'usuarios', uid), {
   ...Object.fromEntries(Object.entries(dados).filter(([k]) => ['nome', 'publico'].includes(k))),
-  ...(dados.nome ? { busca: normalizar(dados.nome) } : {}),
+  ...(dados.nome ? { busca: normalizar(dados.nome), palavras: palavrasDoNome(dados.nome) } : {}),
   atualizadoEm: serverTimestamp(),
 })
 

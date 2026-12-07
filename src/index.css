@@ -279,3 +279,10 @@ h1, h2, h3 { text-wrap: balance; }
 .eu-vou-card[aria-pressed=true] { animation: eu-vou .32s var(--ease-mola, ease-out) }
 @keyframes eu-vou { 40% { transform: scale(1.12) } }
 @media (prefers-reduced-motion: reduce) { .eu-vou-card[aria-pressed=true] { animation: none } }
+
+/* Balão "Chame seus amigos" (mesmo visual do balão da conta, apontando para o botão Amigos) */
+.balao-amigos { right: 52px; max-width: min(260px, calc(100vw - 32px)); padding-bottom: 12px; }
+.balao-amigos-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 999px; background: #c6ff00; color: #1a1630; font-size: 13px; font-weight: 800; }
+.balao-amigos-link { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 700; color: #fff; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .35); }
+.dark .balao-amigos-btn { background: #1a1630; color: #c6ff00; }
+.dark .balao-amigos-link { color: #1a1630; box-shadow: inset 0 0 0 1.5px rgb(26 22 48 / .35); }

@@ -1,8 +1,7 @@
 // Amigos entre contas do Google. Coleção amizades/{uidA_uidB} (uids em ordem):
 // { uids: [a, b], de, para, status: 'pendente' | 'aceita', em, aceitaEm }.
 import {
-  doc, getDoc, setDoc, updateDoc, deleteDoc, collection, query, where, getDocs, limit, orderBy, startAt, endAt,
-  serverTimestamp,
+  doc, getDoc, setDoc, updateDoc, deleteDoc, collection, query, where, getDocs, limit, serverTimestamp,
 } from 'firebase/firestore/lite'
 import { db } from './firebase'
 import { clique } from './visitas'
@@ -48,12 +47,63 @@ export async function perfisDe(uids) {
   return us.filter(Boolean)
 }
 
-// Busca por começo do nome entre quem tem perfil aberto.
+// Busca por qualquer parte do nome (nome, sobrenome ou apelido) entre quem tem perfil aberto.
+// Cada perfil guarda "palavras": os começos de cada palavra do nome (ver palavrasDoNome em social.js).
 export async function buscarPessoas(texto, eu) {
-  const t = normalizar(texto)
-  if (t.length < 2) return []
-  const snap = await getDocs(query(collection(db, 'usuarios'), where('publico', '==', true), orderBy('busca'), startAt(t), endAt(t + ''), limit(12)))
-  return snap.docs.map((d) => ({ uid: d.id, ...d.data() })).filter((u) => u.uid !== eu)
+  const termos = normalizar(texto).split(' ').filter((t) => t.length >= 2)
+  if (!termos.length) return []
+  const [primeiro, ...resto] = termos.sort((a, b) => b.length - a.length)
+  const snap = await getDocs(query(collection(db, 'usuarios'), where('publico', '==', true), where('palavras', 'array-contains', primeiro.slice(0, 12)), limit(30)))
+  return snap.docs.map((d) => ({ uid: d.id, ...d.data() }))
+    .filter((u) => u.uid !== eu && resto.every((t) => (u.palavras || []).includes(t.slice(0, 12)) || (u.busca || '').includes(t)))
+    .slice(0, 12)
+}
+
+// ---------- convite de amizade pelo link (WhatsApp) ----------
+// Quem convida grava convitesAmizade/{codigo}. Quem entra pelo link /u/{uid}?c={codigo} vira amigo direto
+// (as regras conferem que o código é mesmo de quem convidou). Se não der, vira um pedido normal.
+const novoCodigo = () => {
+  const a = new Uint8Array(12); crypto.getRandomValues(a)
+  return Array.from(a, (b) => b.toString(36).padStart(2, '0')).join('').slice(0, 20)
+}
+export function linkConvite(usuario) {
+  const codigo = novoCodigo()
+  setDoc(doc(db, 'convitesAmizade', codigo), { de: usuario.uid, em: serverTimestamp() }).catch((e) => console.warn('convite', e))
+  return `${location.origin}/u/${usuario.uid}?o=convite-amigo&c=${codigo}`
+}
+// Abre o compartilhar do celular (ou copia). Devolve 'compartilhado' | 'copiado' | 'whatsapp' | 'cancelado'.
+export async function compartilharConvite(usuario, onde = 'amigos') {
+  const texto = `Bora ser amigos no O Que Vai Rolar? A gente vê em quais rolês o outro vai: ${linkConvite(usuario)}`
+  clique('convidar-amigo', onde)
+  if (navigator.share) { try { await navigator.share({ title: 'O Que Vai Rolar?', text: texto }); return 'compartilhado' } catch { return 'cancelado' } }
+  try { await navigator.clipboard.writeText(texto); return 'copiado' }
+  catch { window.open(`https://wa.me/?text=${encodeURIComponent(texto)}`, '_blank'); return 'whatsapp' }
+}
+// Quem chegou pelo link: vira amigo de quem convidou. Devolve a situação final.
+export async function aceitarConvite(eu, uid, codigo) {
+  if (!eu || !uid || eu === uid) return null
+  const sit = await situacaoCom(eu, uid)
+  if (sit === 'amigos') return 'amigos'
+  if (sit === 'recebido') { await aceitarAmizade(eu, uid); return 'amigos' }
+  if (sit === 'enviado') await desfazerAmizade(eu, uid).catch(() => {})
+  const uids = [eu, uid].sort()
+  try {
+    await setDoc(doc(db, 'amizades', uids.join('_')), { uids, de: eu, para: uid, status: 'aceita', convite: String(codigo).slice(0, 40), em: serverTimestamp(), aceitaEm: serverTimestamp() })
+    clique('aceitar-convite-amigo')
+    return 'amigos'
+  } catch (e) {
+    console.warn('convite', e)
+    await pedirAmizade(eu, uid)
+    return 'enviado'
+  }
+}
+
+// ---------- eventos que a pessoa abriu (para as sugestões de amigos; ninguém lê, só o robô) ----------
+export function anotarVisto(uid, eventoId) {
+  if (!uid || !eventoId) return
+  const chave = `oqv-visto-${eventoId}`
+  try { if (sessionStorage.getItem(chave)) return; sessionStorage.setItem(chave, '1') } catch {}
+  setDoc(doc(db, 'vistos', `${eventoId}_${uid}`), { eventoId, uid, em: serverTimestamp() }).catch(() => {})
 }
 
 // Eventos que os amigos marcaram "Eu vou": { eventoId: [uid, ...] }.
@@ -85,7 +135,8 @@ export async function convitesRecebidos(eu) {
 export const marcarConviteVisto = (id) => updateDoc(doc(db, 'convites', id), { visto: true })
 export const apagarConvite = (id) => deleteDoc(doc(db, 'convites', id))
 
-// ---------- sugestões: quem marcou Eu vou nos mesmos rolês (montado pelo robô em sugestoes/{uid}) ----------
+// ---------- sugestões "Talvez você conheça" (montado pelo robô em sugestoes/{uid}) ----------
+// Cada item: { uid, nome, foto, emComum, amigosEmComum, motivo }.
 export async function sugestoes(eu, excluir = []) {
   const s = await getDoc(doc(db, 'sugestoes', eu)).catch(() => null)
   const fora = new Set(excluir)
