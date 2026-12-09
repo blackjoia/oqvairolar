@@ -1,0 +1,967 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "showke-luizao-da-moda-balken-2026-12-09",
+      "titulo": "Showkê com Luizão da Moda no Balken",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Luizão da Moda"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "inicio": "2026-12-09T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Showkê, o show com karaokê do Luizão da Moda, \"o comandante\", a partir das 20h. Quem quiser sobe ao palco e solta a voz.",
+      "fonte": "https://www.instagram.com/p/DgoGRxeAS-G/"
+    },
+    {
+      "id": "showke-luizao-da-moda-balken-2026-12-23",
+      "titulo": "Showkê com Luizão da Moda no Balken",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Luizão da Moda"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "inicio": "2026-12-23T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Mais uma quarta de Showkê no Balken: Luizão da Moda no palco e karaokê para o público, a partir das 20h.",
+      "fonte": "https://www.instagram.com/p/DgoGRxeAS-G/"
+    },
+    {
+      "id": "orquestra-sanfonica-sao-joao-2026-12-09",
+      "titulo": "Orquestra Sanfônica de Pato Branco: Música Para o Povo",
+      "categoria": "musica",
+      "generos": [
+        "Gaúcha / Nativista",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Orquestra Sanfônica de Pato Branco"
+      ],
+      "cidade": "São João",
+      "localNome": "Auditório do Sicredi",
+      "inicio": "2026-12-09T19:30:00-03:00",
+      "semHora": true,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Concerto gratuito da Orquestra Sanfônica de Pato Branco, regida pelo acordeonista Diego Guerro, no auditório do Sicredi de São João.",
+      "fonte": "https://conectapatobranco.com.br/"
+    },
+    {
+      "id": "quadradinho-sertanejo-darlan-fabiano-box46-2026-12-10",
+      "titulo": "Quadradinho Sertanejo com Darlan e Fabiano na Box46",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Darlan e Fabiano"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Box46 Conveniência",
+      "endereco": "Av. Júlio Assis Cavalheiro, 1931 · Industrial",
+      "lat": -26.0821569,
+      "lng": -53.0477959,
+      "instagram": "box46conveniencia",
+      "inicio": "2026-12-10T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Elas free até 23h59; eles R$ 25",
+      "descricao": "QuintaNeja na Box46 com Darlan e Fabiano, a partir das 22h.",
+      "fonte": "https://www.instagram.com/p/DgqPgdPxVM5/"
+    },
+    {
+      "id": "quintaneja-edereluck-celeiro-2026-12-10",
+      "titulo": "1ª Quintaneja do Celeiro com Edereluck",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Edereluck"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Celeiro",
+      "lat": -25.7253998,
+      "lng": -53.0957007,
+      "instagram": "celeiro.dv",
+      "inicio": "2026-12-10T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita com reserva",
+      "descricao": "Primeira Quintaneja do Celeiro, com show de Edereluck às 21h. A casa abre às 18h. Entrada gratuita com reserva de mesa pelo WhatsApp (46) 99104-8660.",
+      "fonte": "https://www.instagram.com/p/Dgki_knBLKp/"
+    },
+    {
+      "id": "adeus-as-aulas-nobar-pb-2026-12-10",
+      "titulo": "Adeus às Aulas no noBar com Murilo e Santini",
+      "categoria": "festa",
+      "generos": [
+        "Sertanejo",
+        "Universitária"
+      ],
+      "atracoes": [
+        "Murilo e Santini",
+        "DJ Thiago PR"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "inicio": "2026-12-10T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Quinta de despedida das aulas no noBar de Pato Branco, com Murilo e Santini e DJ Thiago PR. Entrada grátis.",
+      "fonte": "https://www.instagram.com/p/DgsYh-PEVUp/"
+    },
+    {
+      "id": "sagitarius-alma-nova-challe-2026-12-11",
+      "titulo": "Banda Sagitarius e Banda Alma Nova no Challé",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Sagitarius",
+        "Banda Alma Nova"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Challé Clube",
+      "endereco": "PR-483, km 2 · Água Branca",
+      "lat": -26.1060121,
+      "lng": -53.0580244,
+      "instagram": "challeclubeoficial",
+      "inicio": "2026-12-11T23:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Até 23h: mulheres não pagam; homens R$ 30",
+      "descricao": "Baile de sexta no Challé: Banda Sagitarius às 23h e a Banda Alma Nova fechando a festa.",
+      "fonte": "https://www.instagram.com/p/Dgk4GgEzPii/"
+    },
+    {
+      "id": "sextou-sem-limites-mc-galvao-gama-pub-2026-12-11",
+      "titulo": "Sextou Sem Limites com MC Galvão da 15 no Gama Pub",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "MC Galvão da 15",
+        "DJ Dreike",
+        "DJ Eduarda"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Gama Pub",
+      "endereco": "R. Anália da Rocha Dorigoni, 62",
+      "lat": -26.0928941,
+      "lng": -53.0306314,
+      "instagram": "gama_pub",
+      "inicio": "2026-12-11T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Mulher não paga entrada",
+      "descricao": "Atração nacional do funk gaúcho no Gama Pub: MC Galvão da 15, com DJ Dreike e DJ Eduarda.",
+      "fonte": "https://www.instagram.com/p/DgqY4y-KDHt/"
+    },
+    {
+      "id": "leo-e-gian-celeiro-2026-12-11",
+      "titulo": "Leo e Gian no Celeiro",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Leo e Gian"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Celeiro",
+      "lat": -25.7253998,
+      "lng": -53.0957007,
+      "instagram": "celeiro.dv",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita com reserva",
+      "descricao": "Sexta de modão no Celeiro com Leo e Gian, às 21h. A casa abre às 18h. Entrada gratuita com reserva pelo WhatsApp (46) 99104-8660.",
+      "fonte": "https://www.instagram.com/p/DgnLXDWBwVu/"
+    },
+    {
+      "id": "meio-farmaceutico-100-dias-psico-orla-46-2026-12-11",
+      "titulo": "Meio Farmacêutico e 100 dias da Psico no Orla 46",
+      "categoria": "festa",
+      "generos": [
+        "Universitária",
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Nilton & Tiago",
+        "DJ Matheus Mello"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Orla 46",
+      "endereco": "Av. Tupi, 1475 · Centro",
+      "lat": -26.2182741,
+      "lng": -52.6729656,
+      "instagram": "orla46pb",
+      "inicio": "2026-12-11T22:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Duas festas universitárias na mesma noite no Orla 46, com Nilton & Tiago e DJ Matheus Mello.",
+      "fonte": "https://www.instagram.com/p/Dgh3mXvur5Z/"
+    },
+    {
+      "id": "tchau-brigado-nobar-pb-2026-12-11",
+      "titulo": "Tchau, Brigado! no noBar com Limma e Bocchi",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica",
+        "Universitária"
+      ],
+      "atracoes": [
+        "DJ Limma",
+        "Bocchi"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "inicio": "2026-12-11T22:00:00-03:00",
+      "semHora": true,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Sexta de abadá no noBar de Pato Branco com os DJs Limma e Bocchi. Entrada grátis.",
+      "fonte": "https://www.instagram.com/p/DgsYh-PEVUp/"
+    },
+    {
+      "id": "ceu-e-cantos-vizi-perola-negra-caldeirao-fb-2026-12-12",
+      "titulo": "Céu e Cantos, Vizi e Pérola Negra no Caldeirão",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Céu e Cantos",
+        "Banda Vizi",
+        "Banda Pérola Negra"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Caldeirão Francisco Beltrão",
+      "endereco": "Rod. Ricieri Cella",
+      "lat": -26.0225425,
+      "lng": -53.0516776,
+      "instagram": "caldeiraocasasdeshowsfb",
+      "inicio": "2026-12-12T23:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Até 23h: mulheres não pagam",
+      "descricao": "Três bandas no sábado do Caldeirão de Beltrão: Céu e Cantos às 23h, depois Vizi, e a Pérola Negra fechando a festa.",
+      "fonte": "https://www.instagram.com/p/DgndkuWNz3V/"
+    },
+    {
+      "id": "leo-e-gian-dj-harry-consulado-2026-12-12",
+      "titulo": "Leo & Gian e DJ Harry no Consulado",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Leo & Gian",
+        "DJ Harry"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Consulado",
+      "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+      "lat": -26.0756132,
+      "lng": -53.0442116,
+      "instagram": "consuladopubbar",
+      "inicio": "2026-12-12T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Sábado sertanejo no Consulado com Leo & Gian e DJ Harry.",
+      "fonte": "https://www.instagram.com/p/DgpeEWMoRYT/"
+    },
+    {
+      "id": "gama-fest-gama-pub-2026-12-12",
+      "titulo": "Gama Fest no Gama Pub",
+      "categoria": "festa",
+      "generos": [
+        "Funk",
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "The Jokers DJs",
+        "DJ Eli",
+        "DJ Fef's"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Gama Pub",
+      "endereco": "R. Anália da Rocha Dorigoni, 62",
+      "lat": -26.0928941,
+      "lng": -53.0306314,
+      "instagram": "gama_pub",
+      "inicio": "2026-12-12T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Mulher free até 0h",
+      "descricao": "Sábado de Gama Fest com The Jokers DJs, DJ Eli e DJ Fef's. Quem chega até 0h concorre a sorteio.",
+      "fonte": "https://www.instagram.com/p/DgtIYLJKdwT/"
+    },
+    {
+      "id": "derby-suave-bigorna-2026-12-12",
+      "titulo": "Derby Suave no Bigorna",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Indie"
+      ],
+      "atracoes": [
+        "Derby Suave"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bigorna Bar",
+      "endereco": "Rua Octaviano Teixeira dos Santos",
+      "instagram": "bigorna.bar",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "A banda Derby Suave toca clássicos do indie e do rock alternativo, de The Strokes, Arctic Monkeys, The Kooks e Oasis. Para maiores de 18 anos.",
+      "fonte": "https://www.instagram.com/p/DgsuzDvhTAw/"
+    },
+    {
+      "id": "nilton-tiago-kompazo-box46-2026-12-12",
+      "titulo": "Nilton e Tiago e Kompazo na Box46",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Nilton e Tiago",
+        "Kompazo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Box46 Conveniência",
+      "endereco": "Av. Júlio Assis Cavalheiro, 1931 · Industrial",
+      "lat": -26.0821569,
+      "lng": -53.0477959,
+      "instagram": "box46conveniencia",
+      "inicio": "2026-12-12T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "R$ 20 até 23h59",
+      "descricao": "Festa de aniversário da Gabi Santini, aberta ao público, com shows de Nilton e Tiago e Kompazo, a partir das 22h.",
+      "fonte": "https://www.instagram.com/p/DgtElTDBz_B/"
+    },
+    {
+      "id": "musical-integracao-estacao-caldeirao-2026-12-12",
+      "titulo": "Musical Integração na Estação Caldeirão",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Musical Integração"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Estação Caldeirão",
+      "endereco": "Rua Celeste Mazurana · Santa Luzia (saída para a Linha Fazenda)",
+      "lat": -25.7501449,
+      "lng": -53.0749969,
+      "instagram": "caldeiraocasasdeshows",
+      "inicio": "2026-12-12T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Todos free até 23h",
+      "descricao": "Baile de sábado na Estação Caldeirão com a Musical Integração.",
+      "fonte": "https://www.instagram.com/p/DgmDuibO1ta/"
+    },
+    {
+      "id": "keila-lima-e-rafael-flashback-celeiro-2026-12-12",
+      "titulo": "Keila Lima e Rafael: flashback no Celeiro",
+      "categoria": "musica",
+      "generos": [
+        "Pop",
+        "Cover"
+      ],
+      "atracoes": [
+        "Keila Lima e Rafael"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Celeiro",
+      "lat": -25.7253998,
+      "lng": -53.0957007,
+      "instagram": "celeiro.dv",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Entrada com reserva",
+      "descricao": "Keila Lima e Rafael voltam ao Celeiro com a baladinha dos anos 80 a 2000, às 21h. A casa abre às 18h. Entrada com reserva pelo WhatsApp (46) 99104-8660.",
+      "fonte": "https://www.instagram.com/p/DgpsZMthoBD/"
+    },
+    {
+      "id": "rock-night-5-anos-box-place-2026-12-12",
+      "titulo": "Rock Night: 5 anos do Box Place",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "atracoes": [
+        "Luiz Pompeo",
+        "Pobre Tereza",
+        "Máquina 74"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Box Place",
+      "instagram": "boxplacedv",
+      "inicio": "2026-12-12T18:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Noite de rock para comemorar os 5 anos do Box Place: Luiz Pompeo às 18h, Pobre Tereza às 20h e Máquina 74 às 22h.",
+      "fonte": "https://www.instagram.com/p/Dgug9U5RYi7/"
+    },
+    {
+      "id": "pato-de-ferias-nobar-pb-2026-12-12",
+      "titulo": "Pato de Férias: última chamada no noBar",
+      "categoria": "festa",
+      "generos": [
+        "Universitária",
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "Zinlli DJ",
+        "Loez",
+        "Gaab Cruz"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Ingressos no app Cheers",
+      "descricao": "Festa da Atlética Pato Branco no noBar, com Zinlli DJ, Loez e Gaab Cruz, a partir das 21h.",
+      "fonte": "https://www.instagram.com/p/DgsYh-PEVUp/"
+    },
+    {
+      "id": "submerso-unit-2026-12-12",
+      "titulo": "Submerso na Unit",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "Submerso"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Unit Bar",
+      "endereco": "Av. Tupi, 1413 · Brasília",
+      "lat": -26.2178927,
+      "lng": -52.6732688,
+      "instagram": "unitbarpb",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "A partir de R$ 15 (AlcePass)",
+      "descricao": "A label Submerso traz o som do submundo eletrônico para a Unit, com toda a sua estrutura, a partir das 21h.",
+      "fonte": "https://www.instagram.com/p/DgqpqyVjTBl/"
+    },
+    {
+      "id": "country-beat-glass-eventos-2026-12-12",
+      "titulo": "Country Beat em Pato Branco",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Country Beat"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Glass Eventos",
+      "instagram": "glasseventos_",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Ingressos na AlcePass",
+      "descricao": "O Country Beat faz show no Glass Eventos, numa realização do Confidência Bar e Hall, a partir das 21h.",
+      "fonte": "https://www.instagram.com/glasseventos_/"
+    },
+    {
+      "id": "super-sabadao-tradicao-2026-12-12",
+      "titulo": "Super Sabadão no Tradição com Pérola Negra, Ébanos, Alma Latina e Alma Nova",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Pérola Negra",
+        "Banda Ébanos",
+        "Alma Latina",
+        "Alma Nova"
+      ],
+      "cidade": "Coronel Vivida",
+      "localNome": "Tradição Centro de Eventos",
+      "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+      "lat": -25.9307025,
+      "lng": -52.7184933,
+      "instagram": "tradicaocentrodeeventos",
+      "inicio": "2026-12-12T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Mulheres não pagam até 22h30",
+      "descricao": "Seis horas de baile com quatro bandas: Pérola Negra abre às 22h, depois Banda Ébanos, Alma Latina e Alma Nova.",
+      "fonte": "https://www.instagram.com/p/DgqIBcPlShx/"
+    },
+    {
+      "id": "jantar-baile-trio-da-terra-ctg-carreteando-2026-12-12",
+      "titulo": "Jantar baile com o Trio da Terra no CTG Carreteando a Saudade",
+      "categoria": "musica",
+      "generos": [
+        "Gaúcha / Nativista",
+        "Bailão"
+      ],
+      "atracoes": [
+        "Trio da Terra"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "CTG Carreteando a Saudade",
+      "instagram": "ctgcarreteandoasaudade",
+      "inicio": "2026-12-12T20:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Mesas e ingressos pelo WhatsApp",
+      "descricao": "Jantar baile com o Trio da Terra. Mesas e ingressos pelo WhatsApp (46) 99976-9920.",
+      "fonte": "https://www.instagram.com/p/DgoP4PQheT9/"
+    },
+    {
+      "id": "feira-do-mei-natal-capanema-2026-12-12",
+      "titulo": "3ª Feira do MEI: edição de Natal",
+      "categoria": "outros",
+      "generos": [
+        "Natal",
+        "Feira e exposição"
+      ],
+      "atracoes": [
+        "Júlio e Michael Rodrigo"
+      ],
+      "cidade": "Capanema",
+      "localNome": "Praça dos Pioneiros",
+      "inicio": "2026-12-12T09:00:00-03:00",
+      "fim": "2026-12-12T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Feira de empreendedores de Capanema com alimentos, artesanato, decoração e presentes. Música ao vivo com Júlio e Michael Rodrigo (9h30 às 11h e 15h às 16h30) e brinquedos para as crianças à tarde.",
+      "fonte": "https://www.instagram.com/p/Dgpk83YxbaM/"
+    },
+    {
+      "id": "natal-da-familia-quedense-2026-12-12",
+      "titulo": "Natal da Família Quedense: Papai Noel e trenzinho",
+      "categoria": "outros",
+      "generos": [
+        "Natal",
+        "Infantil"
+      ],
+      "cidade": "Quedas do Iguaçu",
+      "localNome": "Praça Pedro Alzides Giraldi",
+      "inicio": "2026-12-12T18:30:00-03:00",
+      "fim": "2026-12-20T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "O Papai Noel e o trenzinho ficam na praça das 18h30 às 22h nos dias 12, 13, 18, 19 e 20 de dezembro.",
+      "fonte": "https://www.instagram.com/p/Dgkp8YvpjAM/",
+      "instagram": "prefeituradequedas"
+    },
+    {
+      "id": "kaue-e-davi-nobar-pb-2026-12-13",
+      "titulo": "Happy Birthday, Duck City! Kauê e Davi no noBar",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Kauê e Davi",
+        "DJ Thiago PR"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "noBar! Pato Branco",
+      "endereco": "Av. Tupi, 1571 · Centro",
+      "lat": -26.2191327,
+      "lng": -52.6726768,
+      "instagram": "nobarunipb",
+      "inicio": "2026-12-13T20:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Grátis até 21h30",
+      "descricao": "Domingo de véspera do feriado de aniversário de Pato Branco no noBar, com Kauê e Davi e DJ Thiago PR. Entrada grátis até 21h30.",
+      "fonte": "https://www.instagram.com/p/DgsYh-PEVUp/"
+    },
+    {
+      "id": "sunset-benedito-rakel-teixeira-2026-12-13",
+      "titulo": "Sunset Benedito com Rakel Teixeira e Grupo Papo Sério",
+      "categoria": "musica",
+      "generos": [
+        "Pagode",
+        "Samba"
+      ],
+      "atracoes": [
+        "Rakel Teixeira",
+        "Grupo Papo Sério"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Benedito Bar & Trattoria",
+      "instagram": "beneditotrattoria",
+      "inicio": "2026-12-13T17:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Ingresso antecipado",
+      "descricao": "Único show de Rakel Teixeira em Pato Branco em dezembro, com o Grupo Papo Sério, a partir das 17h. Reservas: (46) 99105-3029.",
+      "fonte": "https://www.instagram.com/p/Dgr9-2LRJ8f/"
+    },
+    {
+      "id": "alma-latina-montana-2026-12-13",
+      "titulo": "Alma Latina no Montana",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Alma Latina"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Montana Club",
+      "endereco": "PR-493, 68",
+      "lat": -25.7928894,
+      "lng": -53.0348934,
+      "instagram": "montanadvoficial",
+      "inicio": "2026-12-13T17:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Elas free até 19h",
+      "descricao": "Domingo de baile no Montana com a Alma Latina.",
+      "fonte": "https://www.instagram.com/p/DgqwXGgh3MW/"
+    },
+    {
+      "id": "domingueira-banda-classe-a-ctg-recordando-2026-12-13",
+      "titulo": "Domingueira com a Banda Classe A no CTG Recordando os Pagos",
+      "categoria": "musica",
+      "generos": [
+        "Gaúcha / Nativista",
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Classe A"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "CTG Recordando os Pagos",
+      "endereco": "Rua Maringá, 922 · Vila Nova",
+      "lat": -26.0775351,
+      "lng": -53.0410653,
+      "instagram": "ctgrecordandofb",
+      "inicio": "2026-12-13T15:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Última domingueira do ano no CTG Recordando os Pagos, com a Banda Classe A, a partir das 15h.",
+      "fonte": "https://www.instagram.com/p/DgpRwJ6NClT/"
+    },
+    {
+      "id": "sangue-cigano-as-centro-eventos-2026-12-13",
+      "titulo": "Banda Sangue Cigano no AS Centro de Eventos",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Sangue Cigano"
+      ],
+      "cidade": "Santa Izabel do Oeste",
+      "localNome": "AS Centro de Eventos",
+      "instagram": "ascentrodeeventos_sio",
+      "inicio": "2026-12-13T16:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Domingo de baile no AS Centro de Eventos com a Banda Sangue Cigano.",
+      "fonte": "https://www.instagram.com/p/DgtMsvHDNRM/"
+    },
+    {
+      "id": "final-copa-sudoeste-futsal-2026-12-18",
+      "titulo": "Final da Copa Sudoeste de Futsal: Nova Esperança x Salgado Filho",
+      "categoria": "esporte",
+      "generos": [
+        "Futsal"
+      ],
+      "atracoes": [
+        "Nova Esperança do Sudoeste",
+        "Salgado Filho"
+      ],
+      "cidade": "Nova Esperança do Sudoeste",
+      "localNome": "Ginásio Norberto Goedert",
+      "inicio": "2026-12-18T20:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Jogo de volta da final da Série Ouro da Copa Sudoeste de Futsal Masculino. Na ida deu 2 a 2; se empatar de novo, tem prorrogação e pênaltis. A partida foi adiada duas vezes pelas chuvas.",
+      "fonte": "https://jornaldebeltrao.com.br/"
+    },
+    {
+      "id": "duda-bertelli-orla-46-2026-12-18",
+      "titulo": "Duda Bertelli no Orla 46",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Duda Bertelli"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Orla 46",
+      "endereco": "Av. Tupi, 1475 · Centro",
+      "lat": -26.2182741,
+      "lng": -52.6729656,
+      "instagram": "orla46pb",
+      "inicio": "2026-12-18T22:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Último show nacional do ano no Orla 46: Duda Bertelli, um dos destaques do sertanejo.",
+      "fonte": "https://www.instagram.com/p/Dgn4RJxObpc/"
+    },
+    {
+      "id": "som-de-faculdade-kroko-deck-pb-2026-12-18",
+      "titulo": "Som de Faculdade no Kroko Deck",
+      "categoria": "festa",
+      "generos": [
+        "Universitária"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Kroko Deck Pato Branco",
+      "endereco": "Av. Tupi, 1509 · Brasília",
+      "lat": -26.2186477,
+      "lng": -52.6728376,
+      "instagram": "krokodeckpb",
+      "inicio": "2026-12-18T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Lote promo R$ 40 + taxa (Cheers)",
+      "descricao": "Festa Som de Faculdade no Kroko Deck de Pato Branco, a partir das 21h. Proibido para menores de 18 anos.",
+      "fonte": "https://cheers.com.br/evento/som-de-faculdade-pato-branco-39291"
+    },
+    {
+      "id": "jardim-da-dona-ana-pato-branco-2026-12-18",
+      "titulo": "Jardim da Dona Ana",
+      "categoria": "cultura",
+      "generos": [
+        "Teatro",
+        "Infantil"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Centro Regional de Eventos",
+      "inicio": "2026-12-18T19:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Apresentação \"Jardim da Dona Ana\" no Centro Regional de Eventos de Pato Branco, às 19h.",
+      "fonte": "https://www.instagram.com/p/DggLkZbRiJ-/"
+    },
+    {
+      "id": "mc-rahell-dj-limma-consulado-2026-12-19",
+      "titulo": "MC Rahell e DJ Limma no Consulado",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "MC Rahell",
+        "DJ Limma"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Consulado",
+      "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+      "lat": -26.0756132,
+      "lng": -53.0442116,
+      "instagram": "consuladopubbar",
+      "inicio": "2026-12-19T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Noite de funk no Consulado com MC Rahell e DJ Limma.",
+      "fonte": "https://www.instagram.com/p/DgqUwA_IDJy/"
+    },
+    {
+      "id": "noite-de-pagode-bodega-carca-curta-2026-12-23",
+      "titulo": "Noite de pagode na Bodega Carça Curta",
+      "categoria": "musica",
+      "generos": [
+        "Pagode"
+      ],
+      "cidade": "Dois Vizinhos",
+      "localNome": "Bodega Carça Curta",
+      "instagram": "bodega_carca_curta",
+      "inicio": "2026-12-23T20:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "A Bodega Carça Curta faz uma noite especial de pagode, pedido dos clientes. As atrações ainda não foram anunciadas.",
+      "fonte": "https://www.instagram.com/p/DgsRaLwI5Qu/"
+    },
+    {
+      "id": "encontro-de-gigantes-bugre-alto-chopinzinho-2026-12-27",
+      "titulo": "Encontro de Gigantes com a Banda Indústria Musical",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "atracoes": [
+        "Banda Indústria Musical"
+      ],
+      "cidade": "Chopinzinho",
+      "localNome": "Comunidade do Bugre Alto",
+      "instagram": "darosaproducoes",
+      "inicio": "2026-12-27T17:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Oito horas de festa na comunidade do Bugre Alto, com a Banda Indústria Musical a partir das 17h.",
+      "fonte": "https://www.instagram.com/p/DgqsRtPBB3b/"
+    },
+    {
+      "id": "aniversario-32-anos-challe-2026-12-28",
+      "titulo": "Aniversário de 32 anos do Challé Clube",
+      "categoria": "musica",
+      "generos": [
+        "Bailão"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Challé Clube",
+      "endereco": "PR-483, km 2 · Água Branca",
+      "lat": -26.1060121,
+      "lng": -53.0580244,
+      "instagram": "challeclubeoficial",
+      "inicio": "2026-12-28T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Até 21h: elas R$ 10, eles R$ 20",
+      "descricao": "O Challé Clube comemora 32 anos com show de bandas, a partir das 21h.",
+      "fonte": "https://www.instagram.com/p/DgqeTkoTv-M/"
+    },
+    {
+      "id": "elementum-festival-terra-2026-12-31",
+      "titulo": "Elementum Festival: Edição Terra",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica",
+        "Réveillon e Carnaval"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Granja Martini",
+      "instagram": "elementum_festival",
+      "inicio": "2026-12-31T16:00:00-03:00",
+      "fim": "2027-01-03T23:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Ingressos pelo link da bio do @elementum_festival",
+      "descricao": "Festival de música eletrônica na natureza que atravessa a virada do ano: de 31 de dezembro a 3 de janeiro, na Granja Martini.",
+      "fonte": "https://www.instagram.com/p/DgqX7-KhjsO/"
+    },
+    {
+      "id": "mc-pedrinho-unit-2027-01-16",
+      "titulo": "MC Pedrinho na Unit",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "MC Pedrinho"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Unit Bar",
+      "endereco": "Av. Tupi, 1413 · Brasília",
+      "lat": -26.2178927,
+      "lng": -52.6732688,
+      "instagram": "unitbarpb",
+      "inicio": "2027-01-16T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "A partir de R$ 60 (AlcePass)",
+      "descricao": "MC Pedrinho faz show na Unit, a partir das 22h.",
+      "fonte": "https://alcepass.com.br/"
+    },
+    {
+      "id": "moving-illusionize-rancho-dariva-2027-01-23",
+      "titulo": "Moving com Illusionize",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "Illusionize"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Rancho Dáriva",
+      "instagram": "ecotronicmove",
+      "inicio": "2027-01-23T22:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "A Moving começa 2027 com Illusionize, um dos nomes mais pedidos pelo público, no Rancho Dáriva.",
+      "fonte": "https://www.instagram.com/p/DcghHfTuXUo/"
+    },
+    {
+      "id": "natal-itinerante-zona-norte-pato-branco-2026-12-06",
+      "titulo": "Natal Itinerante: zona norte",
+      "localNome": "Estacionamento do PB Shopping",
+      "inicio": "2026-12-09T19:30:00-03:00",
+      "semHora": false,
+      "descricao": "Espetáculo gratuito com o Papai Noel, personagens natalinos e 60 voluntários no estacionamento do PB Shopping. Foi transferido do domingo (06/12) por causa do tempo.",
+      "fonte": "https://diariodosudoeste.com.br/",
+      "rev": 3
+    },
+    {
+      "id": "varzeano-final-2a-divisao-2026-12-13",
+      "inicio": "2026-12-06T16:30:00-03:00",
+      "semHora": false,
+      "descricao": "Decisão da Segundona do Campeonato Varzeano, no Estádio Anilado: o Santo Agostinho venceu o União Cidade Norte por 1 a 0 e foi hexacampeão.",
+      "fonte": "https://jornaldebeltrao.com.br/",
+      "rev": 3
+    },
+    {
+      "id": "fatsync-kroko-deck-pb-2026-12-13",
+      "inicio": "2026-12-13T16:00:00-03:00",
+      "semHora": false,
+      "preco": "Lote promo R$ 40 (Cheers)",
+      "rev": 2
+    },
+    {
+      "id": "gata-de-botas-rita-lee-massafera-2026-12-12",
+      "titulo": "Gata de Botas e Rock Brazuca no Massafera",
+      "atracoes": [
+        "Gata de Botas",
+        "Rock Brazuca"
+      ],
+      "descricao": "Sábado de rock no Massafera: Rock Brazuca e a Gata de Botas, com o tributo a Rita Lee. Ingressos pelo WhatsApp (46) 99921-9593.",
+      "fonte": "https://www.instagram.com/p/DgsD5w8CLW9/",
+      "rev": 3
+    }
+  ]
+}
