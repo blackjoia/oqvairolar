@@ -1,0 +1,27 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "sandri-e-o-estilhaco-formosa-2026-12-12",
+      "titulo": "Sandri e o Estilhaço no Formosa",
+      "categoria": "musica",
+      "generos": ["Rock", "MPB"],
+      "atracoes": ["Sandri e o Estilhaço"],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Formosa Pub",
+      "endereco": "Rua Ponta Grossa, 2080 · Centro",
+      "lat": -26.0758613,
+      "lng": -53.053133,
+      "instagram": "formosapub",
+      "inicio": "2026-12-12T20:30:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Entrada R$ 10",
+      "descricao": "Da psicodelia às tropicalidades brasileiras: Sandri e o Estilhaço voltam ao Formosa no sábado, com show às 20h30. Reservas pelo WhatsApp (46) 99103-7545.",
+      "fonte": "https://www.instagram.com/p/Dgn7mTaEQzE/"
+    }
+  ]
+}
