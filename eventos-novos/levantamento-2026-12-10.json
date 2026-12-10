@@ -1,0 +1,520 @@
+{
+  "comum": {
+    "status": "publicado",
+    "origem": "importado"
+  },
+  "eventos": [
+    {
+      "id": "neco-e-eduardo-balken-2026-12-11",
+      "titulo": "Neco & Eduardo no Balken",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Neco & Eduardo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Couvert R$ 5",
+      "descricao": "Sexta de música ao vivo no Balken com Neco & Eduardo e muito sertanejo, a partir das 21h. Couvert de R$ 5 por pessoa.",
+      "fonte": "https://www.instagram.com/stories/balkenbar/"
+    },
+    {
+      "id": "igor-stolfo-balken-2026-12-12",
+      "titulo": "Igor Stolfo no Balken",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Igor Stolfo"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Balken Bar",
+      "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+      "lat": -26.0893235,
+      "lng": -53.0405054,
+      "instagram": "balkenbar",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Couvert R$ 5",
+      "descricao": "Sábado com Igor Stolfo e banda no Balken: sertanejo ao vivo a partir das 21h. Couvert de R$ 5 por pessoa.",
+      "fonte": "https://www.instagram.com/stories/balkenbar/"
+    },
+    {
+      "id": "duo-tennessee-plets-2026-12-11",
+      "titulo": "Duo Tennessee no Plets",
+      "categoria": "musica",
+      "generos": [
+        "Rock",
+        "Acústico"
+      ],
+      "atracoes": [
+        "Duo Tennessee"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar do Plets",
+      "endereco": "Rua Florianópolis, 155 · Centro",
+      "lat": -26.073281,
+      "lng": -53.0559627,
+      "instagram": "bardoplets",
+      "inicio": "2026-12-11T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada free",
+      "descricao": "Sexta de country rock ao vivo no Plets com o Duo Tennessee, a partir das 22h. Entrada free.",
+      "fonte": "https://www.instagram.com/p/DgvJexdTtS8/"
+    },
+    {
+      "id": "festa-miau-plets-2026-12-12",
+      "titulo": "Festa Miau no Plets: aniversário com tema Ariana Grande",
+      "categoria": "festa",
+      "generos": [
+        "Pop"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar do Plets",
+      "endereco": "Rua Florianópolis, 155 · Centro",
+      "lat": -26.073281,
+      "lng": -53.0559627,
+      "instagram": "bardoplets",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada free",
+      "descricao": "Festa Miau de aniversário com Ariana Grande na trilha sonora, a partir das 21h. Entrada free e promoção de copão de Jack.",
+      "fonte": "https://www.instagram.com/p/DgxAzQ7Sh08/"
+    },
+    {
+      "id": "os-jardineiros-bar-da-schaf-2026-12-12",
+      "titulo": "Os Jardineiros no Bar da Schaf",
+      "categoria": "musica",
+      "generos": [
+        "Acústico"
+      ],
+      "atracoes": [
+        "Os Jardineiros"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Bar da Schaf",
+      "lat": -26.0778751,
+      "lng": -53.0400251,
+      "instagram": "bardaschaf",
+      "inicio": "2026-12-12T20:30:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Couvert R$ 10",
+      "descricao": "Sábado de música ao vivo no Bar da Schaf com o duo Os Jardineiros, a partir das 20h30, com chopp Schaf. Reserve a mesa.",
+      "fonte": "https://www.instagram.com/p/DgvRNsKPjHj/"
+    },
+    {
+      "id": "pagodeck-som-de-faculdade-kroko-fb-2026-12-19",
+      "titulo": "Pagodeck com Som de Faculdade no Kroko Deck",
+      "categoria": "musica",
+      "generos": [
+        "Pagode"
+      ],
+      "atracoes": [
+        "Som de Faculdade"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Kroko Deck Francisco Beltrão",
+      "endereco": "Av. Júlio Assis Cavalheiro, 3314 · Centro",
+      "lat": -26.0935863,
+      "lng": -53.0310943,
+      "instagram": "krokodeckfb",
+      "inicio": "2026-12-19T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Noite de Pagodeck no Kroko Deck de Beltrão com o grupo Som de Faculdade ao vivo. Informações e reservas: (46) 99131-9086.",
+      "fonte": "https://www.instagram.com/p/Dgvt8VRRo28/"
+    },
+    {
+      "id": "reveillon-no-deck-kroko-fb-2026-12-31",
+      "titulo": "Réveillon no Deck com Felipe & Murillo",
+      "categoria": "festa",
+      "generos": [
+        "Réveillon e Carnaval",
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Felipe & Murillo",
+        "Madline",
+        "Antony & Willian"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Kroko Deck Francisco Beltrão",
+      "endereco": "Av. Júlio Assis Cavalheiro, 3314 · Centro",
+      "lat": -26.0935863,
+      "lng": -53.0310943,
+      "instagram": "krokodeckfb",
+      "inicio": "2026-12-31T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Virada no Kroko Deck com show nacional de Felipe & Murillo, mais Madline e Antony & Willian. Open food com buffet, queima de fogos, decoração temática e café da manhã para fechar a festa.",
+      "fonte": "https://www.instagram.com/p/DgySH4qxTYE/"
+    },
+    {
+      "id": "pagodeck-papo-serio-camale-kroko-pb-2026-12-12",
+      "titulo": "Pagodeck com Papo Sério e Grupo Camalê",
+      "categoria": "musica",
+      "generos": [
+        "Pagode"
+      ],
+      "atracoes": [
+        "Papo Sério",
+        "Grupo Camalê"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Kroko Deck Pato Branco",
+      "endereco": "Av. Tupi, 1509 · Brasília",
+      "lat": -26.2186477,
+      "lng": -52.6728376,
+      "instagram": "krokodeckpb",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "descricao": "Sábado de Pagodeck no Kroko Deck de Pato Branco com Papo Sério e Grupo Camalê. Para as meninas, rodadas de tequila.",
+      "fonte": "https://www.instagram.com/p/DgxxeeqTgQs/"
+    },
+    {
+      "id": "reveillon-no-deck-kroko-pb-2026-12-31",
+      "titulo": "Réveillon no Deck com Felipe & Murillo",
+      "categoria": "festa",
+      "generos": [
+        "Réveillon e Carnaval",
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Felipe & Murillo",
+        "DJ Alysson",
+        "Grupo Dose Certa"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Kroko Deck Pato Branco",
+      "endereco": "Av. Tupi, 1509 · Brasília",
+      "lat": -26.2186477,
+      "lng": -52.6728376,
+      "instagram": "krokodeckpb",
+      "inicio": "2026-12-31T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Virada no Kroko Deck de Pato Branco com show nacional de Felipe & Murillo, DJ Alysson e Grupo Dose Certa. Open food com buffet, queima de fogos, decoração temática e café da manhã.",
+      "fonte": "https://www.instagram.com/p/DgySFTwzOGc/"
+    },
+    {
+      "id": "fanuel-henrique-al-capone-2026-12-11",
+      "titulo": "Fanuel Henrique no Al Capone",
+      "categoria": "musica",
+      "generos": [
+        "Acústico",
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Fanuel Henrique"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Al Capone Pub & Bar",
+      "endereco": "Av. Edmundo Gaievski, 4513",
+      "instagram": "alcapone_pub_bar",
+      "inicio": "2026-12-11T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Free até 22h30",
+      "descricao": "Sexta de voz e violão com Fanuel Henrique no Al Capone. Entrada free até 22h30. Proibido para menores de 18.",
+      "fonte": "https://www.instagram.com/reel/Dgxy9_ISuKc/"
+    },
+    {
+      "id": "seresta-matheuzinho-manifesto-2026-12-12",
+      "titulo": "Seresta do Matheuzinho no Manifesto",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Matheuzinho"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Manifesto Pub",
+      "endereco": "Av. Bruno Zuttion, 3515 · Centro",
+      "lat": -25.7711014,
+      "lng": -53.5354507,
+      "instagram": "manifesto_pub",
+      "inicio": "2026-12-12T21:00:00-03:00",
+      "semHora": true,
+      "gratuito": false,
+      "preco": "Free até 23h30; depois R$ 20",
+      "descricao": "Sábado à noite com a Seresta do Matheuzinho no Manifesto Pub. Homem e mulher não pagam até 23h30; depois, R$ 20 unissex.",
+      "fonte": "https://www.instagram.com/p/Dgxdm2_RIg1/"
+    },
+    {
+      "id": "dj-kbeatz-palace-2026-12-11",
+      "titulo": "DJ KBeatz no Palace",
+      "categoria": "festa",
+      "generos": [
+        "Funk"
+      ],
+      "atracoes": [
+        "DJ KBeatz"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Palace",
+      "endereco": "R. Farrapos, 555 · Centro",
+      "lat": -26.221805,
+      "lng": -52.6793049,
+      "instagram": "palaceclubpb",
+      "inicio": "2026-12-11T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Sexta de funk no Palace Club com a DJ KBeatz, a partir das 22h.",
+      "fonte": "https://www.instagram.com/p/DgvwtBmnegm/"
+    },
+    {
+      "id": "circo-dos-sonhos-agipb-2026-12-12",
+      "titulo": "Circo dos Sonhos: espetáculo de ginástica rítmica",
+      "categoria": "cultura",
+      "generos": [
+        "Dança",
+        "Infantil"
+      ],
+      "atracoes": [
+        "AGIPB"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Ginásio Municipal Dolivar Lavarda",
+      "instagram": "pato.esporte",
+      "inicio": "2026-12-12T20:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Sexta edição do espetáculo Toda Forma de Felicidade, da Associação dos Pais da Ginástica de Pato Branco, com o tema Circo dos Sonhos: as ginastas da ginástica rítmica apresentam o trabalho do ano.",
+      "fonte": "https://www.instagram.com/p/DgxRCTiNiCv/"
+    },
+    {
+      "id": "caominhada-causa-animal-pato-branco-2026-12-12",
+      "titulo": "Cãominhada e feira de adoção",
+      "categoria": "outros",
+      "generos": [
+        "Caminhada"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Praça Presidente Vargas",
+      "inicio": "2026-12-12T09:00:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Evento da Causa Animal da Prefeitura: concentração da Cãominhada às 9h e saída às 9h30 (pet com coleira e guia), blitz educativa sobre fogos de artifício das 10h às 12h, adoção de cães e gatos e arrecadação de ração.",
+      "fonte": "https://diariodosudoeste.com.br/"
+    },
+    {
+      "id": "dia-da-biblia-capanema-2026-12-11",
+      "titulo": "Celebração do Dia da Bíblia",
+      "categoria": "outros",
+      "generos": [],
+      "cidade": "Capanema",
+      "localNome": "Praça dos Pioneiros",
+      "instagram": "prefeituradecapanema",
+      "inicio": "2026-12-11T19:30:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Noite de fé e confraternização na Praça dos Pioneiros, com apresentações das igrejas do município e mensagens dos pastores.",
+      "fonte": "https://www.instagram.com/p/Dgs6dfGv_dc/"
+    },
+    {
+      "id": "natal-na-praca-capanema-2026-12-22",
+      "titulo": "Natal na Praça de Capanema",
+      "categoria": "outros",
+      "generos": [
+        "Natal",
+        "Infantil"
+      ],
+      "cidade": "Capanema",
+      "localNome": "Praça dos Pioneiros",
+      "instagram": "prefeituradecapanema",
+      "inicio": "2026-12-22T19:30:00-03:00",
+      "semHora": false,
+      "gratuito": true,
+      "preco": "Entrada gratuita",
+      "descricao": "Fotos com o Papai Noel e doces para as crianças, o espetáculo A Grande Missão de Natal (circo, ilusionismo e acrobacias), show com artistas de Capanema e sorteio do Capanema Nota Mil. Leve sua cadeira.",
+      "fonte": "https://www.instagram.com/p/DgviiWxSE7U/"
+    },
+    {
+      "id": "baile-de-natal-rei-do-baile-realeza-2026-12-24",
+      "titulo": "Baile de Natal no Rei do Baile",
+      "categoria": "musica",
+      "generos": [
+        "Bailão",
+        "Natal"
+      ],
+      "atracoes": [
+        "San Marino",
+        "K3",
+        "Wagner Schneider",
+        "Banda DNA"
+      ],
+      "cidade": "Realeza",
+      "localNome": "Rei do Baile",
+      "lat": -25.7694,
+      "lng": -53.5326,
+      "instagram": "ativa_bailes_e_eventos",
+      "inicio": "2026-12-24T22:45:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Baile especial de Natal com San Marino, K3 e, fechando a noite, Wagner Schneider e Banda DNA. Informações: (46) 99909-3700.",
+      "fonte": "https://www.instagram.com/reel/DgxLrbRpK0Q/"
+    },
+    {
+      "id": "thiago-araujo-casa-blanca-2026-12-12",
+      "titulo": "Thiago Araújo e Banda Acústika na Casa Blanca",
+      "categoria": "musica",
+      "generos": [
+        "Sertanejo"
+      ],
+      "atracoes": [
+        "Thiago Araújo",
+        "Banda Acústika"
+      ],
+      "cidade": "Capanema",
+      "localNome": "Casa Blanca Pub & Restô",
+      "instagram": "casa.blanca.capanema",
+      "inicio": "2026-12-12T19:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "descricao": "Sábado de show na Casa Blanca com Thiago Araújo e participação da Banda Acústika, a partir das 19h.",
+      "fonte": "https://www.instagram.com/p/Dgv6JYgSiqr/"
+    },
+    {
+      "id": "dj-guga-unit-2027-01-08",
+      "titulo": "DJ Guga na Unit",
+      "categoria": "festa",
+      "generos": [
+        "Eletrônica"
+      ],
+      "atracoes": [
+        "DJ Guga"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Unit Bar",
+      "endereco": "Av. Tupi, 1413 · Brasília",
+      "lat": -26.2178927,
+      "lng": -52.6732688,
+      "instagram": "unitbarpb",
+      "inicio": "2027-01-08T22:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "A partir de R$ 50 (AlcePass)",
+      "descricao": "Balada com DJ Guga na Unit, a partir das 22h. Ingressos na AlcePass.",
+      "fonte": "https://alcepass.com.br/"
+    },
+    {
+      "id": "dvl-rock-festival-pato-branco-2027-02-19",
+      "titulo": "DVL Rock Festival com CPM 22 e LS Jack",
+      "categoria": "musica",
+      "generos": [
+        "Rock"
+      ],
+      "atracoes": [
+        "CPM 22",
+        "LS Jack",
+        "Esteban Tavares",
+        "Veto Rubas",
+        "Boka Vianna"
+      ],
+      "cidade": "Pato Branco",
+      "localNome": "Garden Eventos",
+      "instagram": "dvlrockfestival",
+      "inicio": "2027-02-19T23:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "Ingressos pela Ticketmaster",
+      "descricao": "O DVL Rock Festival traz a turnê de 30 anos do CPM 22, LS Jack e Esteban Tavares, com Veto Rubas e Boka Vianna. Ingressos pela Ticketmaster.",
+      "fonte": "https://www.instagram.com/p/Dgvour3v2Tr/"
+    },
+    {
+      "id": "clube-dos-canalhas-francisco-beltrao-2027-04-10",
+      "titulo": "Clube dos Canalhas: show de humor",
+      "categoria": "cultura",
+      "generos": [
+        "Teatro"
+      ],
+      "atracoes": [
+        "Clube dos Canalhas"
+      ],
+      "cidade": "Francisco Beltrão",
+      "localNome": "Centro de Eventos Marabá",
+      "endereco": "Rodovia PR-566, km 2",
+      "inicio": "2027-04-10T21:00:00-03:00",
+      "semHora": false,
+      "gratuito": false,
+      "preco": "R$ 85 a R$ 170 (Sympla)",
+      "descricao": "Show de humor do Clube dos Canalhas, grupo de comediantes com Rafael Aragão e Serginho Lacerda. Ingressos de R$ 85 a R$ 170 na Sympla.",
+      "fonte": "https://bileto.sympla.com.br/event/131361"
+    },
+    {
+      "id": "varzeano-final-1a-divisao-2026-12-13",
+      "inicio": "2026-12-13T16:30:00-03:00",
+      "semHora": false,
+      "descricao": "Decisão da Primeira Divisão do Campeonato Varzeano no Estádio Anilado: Ipiranga do Jacaré x Vitral Sul, às 16h30. Antes, às 14h30, Gaúcha e Novo Mundo disputam o terceiro lugar. O público concorre a brindes.",
+      "fonte": "https://jornaldebeltrao.com.br/",
+      "rev": 3
+    },
+    {
+      "id": "reveillon-orla46-2026-12-31",
+      "inicio": "2026-12-31T22:00:00-03:00",
+      "atracoes": [
+        "André & Karina",
+        "DJ Déh Casagrande",
+        "DJ Said"
+      ],
+      "descricao": "Virada para 2027 no Orla 46 com André & Karina, DJ Déh Casagrande e DJ Said, e open bar até as 5h30.",
+      "fonte": "https://www.instagram.com/p/DgxVdN1oEh7/",
+      "rev": 3
+    },
+    {
+      "id": "noite-de-pagode-bodega-carca-curta-2026-12-23",
+      "titulo": "Pagode Carça Curta com Grupo Intuisamba",
+      "inicio": "2026-12-23T18:00:00-03:00",
+      "semHora": false,
+      "atracoes": [
+        "Grupo Intuisamba"
+      ],
+      "preco": "1 kg de alimento",
+      "descricao": "Fim de tarde de pagode na Bodega Carça Curta com o Grupo Intuisamba, a partir das 18h. A entrada é 1 kg de alimento.",
+      "fonte": "https://www.instagram.com/p/DgyIV2QxtJ-/",
+      "rev": 2
+    },
+    {
+      "id": "domingueira-ebanos-aquas-club-2026-12-13",
+      "inicio": "2026-12-13T17:00:00-03:00",
+      "atracoes": [
+        "Banda Ébanos",
+        "Edereluck"
+      ],
+      "preco": "R$ 10 na bilheteria até 17h30",
+      "descricao": "Domingueira no Aquas Club com a Banda Ébanos e Edereluck. Portões abrem às 17h.",
+      "fonte": "https://www.instagram.com/p/Dgu0N7ZtER_/",
+      "rev": 2
+    },
+    {
+      "id": "gean-e-flavio-choppbel-2026-12-19",
+      "titulo": "Renan Oliveira e André Lessei no Boteco Choppbel",
+      "inicio": "2026-12-19T20:00:00-03:00",
+      "atracoes": [
+        "Renan Oliveira",
+        "André Lessei"
+      ],
+      "descricao": "Agenda de dezembro do Boteco Choppbel: Renan Oliveira e André Lessei ao vivo.",
+      "fonte": "https://www.instagram.com/p/Dgk7DuqHEoy/",
+      "rev": 4
+    }
+  ]
+}
