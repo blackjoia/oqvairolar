@@ -1,0 +1,24 @@
+{
+ "comum": {"status": "publicado", "origem": "importado"},
+ "eventos": [
+  {
+   "id": "grill-e-groove-origens-2026-12-12",
+   "titulo": "Grill e Groove 4ª edição: Origens",
+   "categoria": "musica",
+   "generos": ["Eletrônica"],
+   "atracoes": ["MD Beats", "Helfex", "Mous DJ", "Sarturi", "Pexe", "Jantø", "Zique", "Matioda"],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Chef's Steak Grill",
+   "endereco": "Av. Júlio Assis Cavalheiro, 2397 · Centro",
+   "lat": -26.0893,
+   "lng": -53.0405,
+   "instagram": "grill_e_groove",
+   "inicio": "2026-12-12T17:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Open food · ingressos pelo link da bio do @grill_e_groove (2º lote)",
+   "descricao": "Sunset com open food e música eletrônica no Chef's Steak Grill, onde a festa começou. No line-up: MD Beats, Helfex, Mous DJ, Sarturi, Pexe, Jantø, Zique e Matioda, com tech house, bass house e minimal. Início às 17h.",
+   "fonte": "https://www.instagram.com/p/DgeUwn6OTrg/"
+  }
+ ]
+}
