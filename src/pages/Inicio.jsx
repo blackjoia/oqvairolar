@@ -11,6 +11,8 @@ import AbasCategoria from '../components/AbasCategoria'
 import { abrirInstalar } from '../components/InstalarApp'
 // import HojeANoite from '../components/HojeANoite' // desativado por enquanto (25/11)
 import EmAlta from '../components/EmAlta'
+import VencedorDisputa from '../components/VencedorDisputa'
+import { comDisputa } from '../lib/disputa'
 import AmigosVao from '../components/AmigosVao'
 import { PrimeiraCidade, SeletorCidade } from '../components/EscolherCidade'
 import { useCidadePreferida, definirCidade } from '../lib/cidade'
@@ -85,7 +87,7 @@ export default function Inicio() {
 
   useRelogio() // redesenha se a hora do servidor chegar depois
   const agora = agoraApp()
-  const futuros = useMemo(() => (eventos || []).filter((e) => (e.fim || new Date(e.inicio.getTime() + 6 * 3600000)) > agora), [eventos])
+  const futuros = useMemo(() => comDisputa((eventos || []).filter((e) => (e.fim || new Date(e.inicio.getTime() + 6 * 3600000)) > agora)), [eventos])
 
   // Cidades com rolê, as com mais eventos primeiro: [nome, quantidade]
   const cidades = useMemo(() => {
@@ -180,6 +182,7 @@ export default function Inicio() {
             <input type="search" value={textoBusca} onChange={(x) => setTextoBusca(x.target.value)} placeholder="Buscar banda, bar ou evento"
               className="campo rounded-full py-3 pl-12" enterKeyHint="search" />
           </label>
+          <VencedorDisputa eventos={futuros} cidade={cidade} />
         </section>
 
         {eventos && !temFiltro && (<>
