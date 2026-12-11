@@ -48,7 +48,7 @@ function CardEvento({ evento: e, soHora = false, grande = false, prioridade = fa
             <div className="text-xs font-bold uppercase">{mesCurto(e.inicio)}</div>
           </div>
         )}
-        {e.destaque && !agora && <span className={`absolute right-2 ${e.gratuito ? 'top-9' : 'top-2'} rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-on-brand shadow ring-2 ring-accent`}>★ DESTAQUE</span>}
+        {e.destaque && !agora && <span className={`absolute right-2 ${e.gratuito ? 'top-9' : 'top-2'} rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-on-brand shadow ring-2 ring-accent`}>{e.vencedor ? '🏆 VENCEDOR' : '★ DESTAQUE'}</span>}
         {agora && <span className={`absolute right-2 ${e.gratuito ? 'top-9' : 'top-2'} inline-flex items-center gap-1.5 rounded-full bg-[#1a1630]/90 px-2.5 py-1 text-xs font-extrabold uppercase tracking-wide text-white shadow`}><span className="ao-vivo size-2 rounded-full bg-accent" aria-hidden />Rolando agora</span>}
         {e.gratuito && <span className="absolute right-2 top-2 rounded-full bg-accent px-2 py-0.5 text-xs font-extrabold text-on-accent shadow">GRÁTIS</span>}
       </div>
