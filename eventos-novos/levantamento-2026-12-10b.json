@@ -1,27 +1,59 @@
 {
-  "comum": {
-    "status": "publicado",
-    "origem": "importado"
+ "comum": {
+  "status": "publicado",
+  "origem": "importado"
+ },
+ "eventos": [
+  {
+   "id": "sandri-e-o-estilhaco-formosa-2026-12-12",
+   "titulo": "Sandri e o Estilhaço no Formosa",
+   "categoria": "musica",
+   "generos": [
+    "Rock",
+    "MPB"
+   ],
+   "atracoes": [
+    "Sandri e o Estilhaço"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Formosa Pub",
+   "endereco": "Rua Ponta Grossa, 2080 · Centro",
+   "lat": -26.0758613,
+   "lng": -53.053133,
+   "instagram": "formosapub",
+   "inicio": "2026-12-12T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada R$ 10",
+   "descricao": "Da psicodelia às tropicalidades brasileiras: Sandri e o Estilhaço voltam ao Formosa no sábado, com show às 20h30. Reservas pelo WhatsApp (46) 99103-7545.",
+   "fonte": "https://www.instagram.com/p/Dgn7mTaEQzE/"
   },
-  "eventos": [
-    {
-      "id": "sandri-e-o-estilhaco-formosa-2026-12-12",
-      "titulo": "Sandri e o Estilhaço no Formosa",
-      "categoria": "musica",
-      "generos": ["Rock", "MPB"],
-      "atracoes": ["Sandri e o Estilhaço"],
-      "cidade": "Francisco Beltrão",
-      "localNome": "Formosa Pub",
-      "endereco": "Rua Ponta Grossa, 2080 · Centro",
-      "lat": -26.0758613,
-      "lng": -53.053133,
-      "instagram": "formosapub",
-      "inicio": "2026-12-12T20:30:00-03:00",
-      "semHora": false,
-      "gratuito": false,
-      "preco": "Entrada R$ 10",
-      "descricao": "Da psicodelia às tropicalidades brasileiras: Sandri e o Estilhaço voltam ao Formosa no sábado, com show às 20h30. Reservas pelo WhatsApp (46) 99103-7545.",
-      "fonte": "https://www.instagram.com/p/Dgn7mTaEQzE/"
-    }
-  ]
+  {
+   "id": "jorge-lara-choppbel-2026-12-11",
+   "rev": 4,
+   "inicio": "2026-12-11T20:30:00-03:00",
+   "semHora": false,
+   "descricao": "Sexta no Boteco Choppbel: Jorge Lara ao vivo às 20h30. Reservas pelo WhatsApp (46) 99132-4652.",
+   "fonte": "https://www.instagram.com/p/DgxsnnXDG2C/"
+  },
+  {
+   "id": "michele-e-fernando-choppbel-2026-12-12",
+   "rev": 4,
+   "inicio": "2026-12-12T20:30:00-03:00",
+   "semHora": false,
+   "descricao": "Sábado no Boteco Choppbel: Michele e Fernando ao vivo às 20h30. Reservas pelo WhatsApp (46) 99132-4652.",
+   "fonte": "https://www.instagram.com/p/DgxsnnXDG2C/"
+  },
+  {
+   "id": "sagitarius-alma-nova-challe-2026-12-11",
+   "rev": 2,
+   "inicio": "2026-12-11T23:00:00-03:00",
+   "titulo": "Banda Sagytaryus e Banda Alma Nova no Challé",
+   "atracoes": [
+    "Banda Sagytaryus",
+    "Banda Alma Nova"
+   ],
+   "descricao": "Baile de sexta no Challé: Banda Sagytaryus às 23h e a Banda Alma Nova fechando a festa."
+  }
+ ]
 }
