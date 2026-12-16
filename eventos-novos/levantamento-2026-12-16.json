@@ -1,0 +1,1264 @@
+{
+ "comum": {
+  "status": "publicado",
+  "origem": "importado"
+ },
+ "eventos": [
+  {
+   "id": "digao-cantor-balken-2026-12-16",
+   "titulo": "Digão Cantor no Balken",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Digão Cantor"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Balken Bar",
+   "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+   "lat": -26.0893235,
+   "lng": -53.0405054,
+   "instagram": "balkenbar",
+   "inicio": "2026-12-16T21:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Quarta de música ao vivo no Balken com Digão Cantor.",
+   "fonte": "https://www.instagram.com/p/Dg-SkaQNR81/"
+  },
+  {
+   "id": "bisolo-balken-2026-12-18",
+   "titulo": "Bisolo no Balken",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Bisolo"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Balken Bar",
+   "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+   "lat": -26.0893235,
+   "lng": -53.0405054,
+   "instagram": "balkenbar",
+   "inicio": "2026-12-18T21:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sexta de música ao vivo no Balken com Bisolo.",
+   "fonte": "https://www.instagram.com/p/Dg-SkaQNR81/"
+  },
+  {
+   "id": "jorge-lara-so-modao-balken-2026-12-19",
+   "titulo": "Jorge Lara: Só Modão no Balken",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Jorge Lara"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Balken Bar",
+   "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+   "lat": -26.0893235,
+   "lng": -53.0405054,
+   "instagram": "balkenbar",
+   "inicio": "2026-12-19T21:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sábado de modão ao vivo no Balken com Jorge Lara.",
+   "fonte": "https://www.instagram.com/p/Dg-SkaQNR81/"
+  },
+  {
+   "id": "reveillon-balken-michele-e-fernando-2026-12-31",
+   "titulo": "Réveillon no Balken com Michele e Fernando",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Michele e Fernando"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Balken Bar",
+   "endereco": "Av. Júlio Assis Cavalheiro, 2439 · Centro",
+   "lat": -26.0893235,
+   "lng": -53.0405054,
+   "instagram": "balkenbar",
+   "inicio": "2026-12-31T21:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "preco": "Com reserva",
+   "descricao": "Virada do ano no Balken Gastronomia & Eventos com música ao vivo de Michele e Fernando. Lugares com reserva.",
+   "fonte": "https://www.instagram.com/p/DhAYIqkRnD6/"
+  },
+  {
+   "id": "quadradinho-sertanejo-box46-2026-12-17",
+   "titulo": "Quadradinho Sertanejo na Box46",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Fábio e Léo Mineiro",
+    "DJ Pepo"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Box46 Conveniência",
+   "endereco": "Av. Júlio Assis Cavalheiro, 1931 · Industrial",
+   "lat": -26.0821569,
+   "lng": -53.0477959,
+   "instagram": "box46conveniencia",
+   "inicio": "2026-12-17T22:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Elas free até 23h59",
+   "descricao": "Quinta de sertanejo na Box46 com Fábio e Léo Mineiro e DJ Pepo, a partir das 22h. Elas free até 23h59.",
+   "fonte": "https://www.instagram.com/p/Dg51db3iXrI/"
+  },
+  {
+   "id": "keila-lima-e-rafael-bar-da-schaf-2026-12-18",
+   "titulo": "Keila Lima & Rafael no Bar da Schaf",
+   "categoria": "musica",
+   "generos": [
+    "Pop",
+    "Acústico"
+   ],
+   "atracoes": [
+    "Keila Lima & Rafael"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Bar da Schaf",
+   "lat": -26.0778751,
+   "lng": -53.0400251,
+   "instagram": "bardaschaf",
+   "inicio": "2026-12-18T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Couvert R$ 10",
+   "descricao": "Sexta de música ao vivo no Bar da Schaf com Keila Lima & Rafael, às 20h30.",
+   "fonte": "https://www.instagram.com/p/Dg_KXS4tNBX/"
+  },
+  {
+   "id": "acustico-lua-cheia-bar-da-schaf-2026-12-19",
+   "titulo": "Acústico Lua Cheia no Bar da Schaf",
+   "categoria": "musica",
+   "generos": [
+    "Acústico"
+   ],
+   "atracoes": [
+    "Acústico Lua Cheia"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Bar da Schaf",
+   "lat": -26.0778751,
+   "lng": -53.0400251,
+   "instagram": "bardaschaf",
+   "inicio": "2026-12-19T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Couvert R$ 10",
+   "descricao": "Sábado de música ao vivo no Bar da Schaf com o Acústico Lua Cheia, às 20h30.",
+   "fonte": "https://www.instagram.com/p/Dg_KXS4tNBX/"
+  },
+  {
+   "id": "andre-e-leandro-formosa-2026-12-18",
+   "titulo": "André e Leandro no Formosa",
+   "categoria": "musica",
+   "generos": [
+    "Rock",
+    "Pop"
+   ],
+   "atracoes": [
+    "André e Leandro"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Formosa Pub",
+   "endereco": "Rua Ponta Grossa, 2080 · Centro",
+   "lat": -26.0758613,
+   "lng": -53.053133,
+   "instagram": "formosapub",
+   "inicio": "2026-12-18T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Couvert R$ 10",
+   "descricao": "Sexta de pop rock internacional no Formosa com André e Leandro, numa seleção de músicas que marcaram época. Show às 20h30, couvert a partir das 20h.",
+   "fonte": "https://www.instagram.com/p/Dg55ss8iHcN/"
+  },
+  {
+   "id": "chico-kurt-e-bruno-formosa-2026-12-19",
+   "titulo": "Chico, Kurt e Bruno: bossa nova no Formosa",
+   "categoria": "musica",
+   "generos": [
+    "MPB",
+    "Samba"
+   ],
+   "atracoes": [
+    "Chico, Kurt e Bruno"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Formosa Pub",
+   "endereco": "Rua Ponta Grossa, 2080 · Centro",
+   "lat": -26.0758613,
+   "lng": -53.053133,
+   "instagram": "formosapub",
+   "inicio": "2026-12-19T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Couvert R$ 10",
+   "descricao": "Sábado de bossa nova e samba no Formosa com Chico, Kurt e Bruno. Show às 20h30, couvert a partir das 20h.",
+   "fonte": "https://www.instagram.com/p/Dg55ss8iHcN/"
+  },
+  {
+   "id": "black-magic-circle-bigorna-2026-12-19",
+   "titulo": "Black Magic Circle no Bigorna",
+   "categoria": "musica",
+   "generos": [
+    "Rock",
+    "Autoral"
+   ],
+   "atracoes": [
+    "Black Magic Circle"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Bigorna Bar",
+   "endereco": "Rua Octaviano Teixeira dos Santos",
+   "instagram": "bigorna.bar",
+   "inicio": "2026-12-19T22:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Couvert R$ 20",
+   "descricao": "A banda Black Magic Circle apresenta na íntegra o EP novo, Tenebris Arte, mais clássicos do rock dos anos 70.",
+   "fonte": "https://www.instagram.com/p/Dgz9Bzip3dH/"
+  },
+  {
+   "id": "expressao-sul-passarela-challe-2026-12-18",
+   "titulo": "Expressão Sul e Passarela no Challé",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Banda Expressão Sul",
+    "Banda Passarela"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Challé Clube",
+   "endereco": "PR-483, km 2 · Água Branca",
+   "lat": -26.1060121,
+   "lng": -53.0580244,
+   "instagram": "challeclubeoficial",
+   "inicio": "2026-12-18T23:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Mulheres free até 23h",
+   "descricao": "Sexta de bailão no Challé com a Banda Expressão Sul às 23h e a Banda Passarela fechando a festa. Mulheres não pagam até 23h.",
+   "fonte": "https://www.instagram.com/p/Dg2wq7Mztae/"
+  },
+  {
+   "id": "alma-latina-caldeirao-fb-2026-12-19",
+   "titulo": "Banda Alma Latina no Caldeirão",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Banda Alma Latina"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Caldeirão Francisco Beltrão",
+   "endereco": "Rod. Ricieri Cella",
+   "lat": -26.0225425,
+   "lng": -53.0516776,
+   "instagram": "caldeiraocasasdeshowsfb",
+   "inicio": "2026-12-19T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "preco": "Mulheres free · homens R$ 40 até 23h",
+   "descricao": "Sábado de bailão com a Banda Alma Latina a noite toda no Caldeirão de Beltrão. Mulheres não pagam a noite toda; homens R$ 40 até 23h na bilheteria.",
+   "fonte": "https://www.instagram.com/p/Dg5aswKh6MY/"
+  },
+  {
+   "id": "mc-guh-sr-gama-pub-2026-12-18",
+   "titulo": "MC Guh SR no Gama Pub",
+   "categoria": "festa",
+   "generos": [
+    "Funk"
+   ],
+   "atracoes": [
+    "MC Guh SR",
+    "DJ João Santos"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Gama Pub",
+   "endereco": "R. Anália da Rocha Dorigoni, 62",
+   "lat": -26.0928941,
+   "lng": -53.0306314,
+   "instagram": "gama_pub",
+   "inicio": "2026-12-18T22:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Sexta de show nacional no Gama Pub: MC Guh SR ao vivo, com DJ João Santos na pista. Nome na lista ou ingresso antecipado.",
+   "fonte": "https://www.instagram.com/p/Dg8TjPoKkj2/"
+  },
+  {
+   "id": "baile-do-7-gama-pub-2026-12-19",
+   "titulo": "Baile do 7 no Gama Pub",
+   "categoria": "festa",
+   "generos": [
+    "Funk"
+   ],
+   "atracoes": [
+    "DJL",
+    "DJ Léo Lucho"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Gama Pub",
+   "endereco": "R. Anália da Rocha Dorigoni, 62",
+   "lat": -26.0928941,
+   "lng": -53.0306314,
+   "instagram": "gama_pub",
+   "inicio": "2026-12-19T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sábado 100% baile funk no Gama Pub com DJL e DJ Léo Lucho.",
+   "fonte": "https://www.instagram.com/reel/DhA1rUJxhUC/"
+  },
+  {
+   "id": "sigilo-consulado-2026-12-18",
+   "titulo": "Sigilo no Consulado",
+   "categoria": "festa",
+   "generos": [],
+   "atracoes": [
+    "DJ Pepo",
+    "DJ Anny"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Consulado",
+   "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+   "lat": -26.0756132,
+   "lng": -53.0442116,
+   "instagram": "consuladopubbar",
+   "inicio": "2026-12-18T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sexta de festa no Consulado com DJ Pepo e DJ Anny.",
+   "fonte": "https://www.instagram.com/p/Dg-Ick6RDRw/"
+  },
+  {
+   "id": "natal-no-consulado-2026-12-24",
+   "titulo": "Natal no Consulado com Rodagem",
+   "categoria": "musica",
+   "generos": [
+    "Pop",
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Rodagem",
+    "Marlon & Vacari",
+    "DJ Déh Casagrande"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Consulado",
+   "endereco": "Rua Brasília, 627 · Presidente Kennedy",
+   "lat": -26.0756132,
+   "lng": -53.0442116,
+   "instagram": "consuladopubbar",
+   "inicio": "2026-12-24T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Depois da ceia, Natal no Consulado com Rodagem, Marlon & Vacari e DJ Déh Casagrande.",
+   "fonte": "https://www.instagram.com/p/Dg7id3yxQ65/"
+  },
+  {
+   "id": "natal-na-cresol-francisco-beltrao-2026-12-18",
+   "titulo": "Natal na Cresol",
+   "categoria": "outros",
+   "generos": [
+    "Natal",
+    "Infantil"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Central Cresol Baser",
+   "endereco": "Rua Ernesto Sanderson, 101 · Industrial",
+   "inicio": "2026-12-18T19:00:00-03:00",
+   "semHora": false,
+   "gratuito": true,
+   "preco": "Entrada gratuita",
+   "descricao": "Noite de Natal aberta ao público na Central Cresol Baser, com Papai Noel, apresentação circense, praça de alimentação, algodão-doce e pipoca.",
+   "fonte": "https://orole.com.br/"
+  },
+  {
+   "id": "domingueira-trio-da-terra-ctg-recordando-2026-12-20",
+   "titulo": "Domingueira com Trio da Terra no CTG Recordando os Pagos",
+   "categoria": "musica",
+   "generos": [
+    "Gaúcha / Nativista",
+    "Bailão"
+   ],
+   "atracoes": [
+    "Trio da Terra"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "CTG Recordando os Pagos",
+   "endereco": "Rua Maringá, 922 · Vila Nova",
+   "instagram": "ctgrecordandofb",
+   "inicio": "2026-12-20T15:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Tarde de fandango no galpão do CTG Recordando os Pagos com o Trio da Terra, a partir das 15h.",
+   "fonte": "https://www.instagram.com/p/Dg9tOQQhj3h/"
+  },
+  {
+   "id": "miaucutaya-reveillon-odger-2026-12-31",
+   "titulo": "Miaucutaya: Réveillon na Ødger",
+   "categoria": "festa",
+   "generos": [
+    "Réveillon e Carnaval",
+    "Eletrônica"
+   ],
+   "atracoes": [
+    "Miau",
+    "Coletivo Maracutaya"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Ødger Cervejaria",
+   "endereco": "Av. Júlio Assis Cavalheiro, 3250 · Industrial",
+   "lat": -26.0934172,
+   "lng": -53.0315335,
+   "instagram": "odgercervejaria",
+   "inicio": "2026-12-31T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "1º lote R$ 27 + taxa (Sympla)",
+   "ingressoUrl": "https://www.sympla.com.br/evento/miaucutaya-1a-festa/3682236",
+   "descricao": "Virada do ano na Ødger Cervejaria com a festa Miau e o Coletivo Maracutaya, das 21h às 3h30. Ingressos na Sympla.",
+   "fonte": "https://www.sympla.com.br/evento/miaucutaya-1a-festa/3682236"
+  },
+  {
+   "id": "norole-reveillon-rancho-dariva-2026-12-31",
+   "titulo": "Réveillon do noRolê no Rancho Dáriva",
+   "categoria": "festa",
+   "generos": [
+    "Réveillon e Carnaval",
+    "Universitária"
+   ],
+   "cidade": "Francisco Beltrão",
+   "localNome": "Rancho Dáriva",
+   "instagram": "noroleuni",
+   "inicio": "2026-12-31T23:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Pré-venda R$ 35",
+   "descricao": "O último noRolê de 2026 e o primeiro de 2027, com fogos à meia-noite. Pré-venda de R$ 35 a partir de sexta (18/12), ao meio-dia, no grupo do WhatsApp do noRolê. Ingressos limitados.",
+   "fonte": "https://www.instagram.com/reel/DhA4AmLt6eh/"
+  },
+  {
+   "id": "nilton-e-tiago-podpato-2026-12-16",
+   "titulo": "Canto, Bebo e Choro com Nilton & Tiago no PodPato",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Nilton & Tiago"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Boteco PodPato",
+   "instagram": "botecopodpato",
+   "inicio": "2026-12-16T20:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Quarta de sofrência no Boteco PodPato com Nilton & Tiago.",
+   "fonte": "https://www.instagram.com/p/Dg_BeoEHnZn/"
+  },
+  {
+   "id": "quinta-pod-pagode-papo-serio-2026-12-17",
+   "titulo": "Quinta Pod Pagode com Papo Sério",
+   "categoria": "musica",
+   "generos": [
+    "Pagode"
+   ],
+   "atracoes": [
+    "Papo Sério"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Boteco PodPato",
+   "instagram": "botecopodpato",
+   "inicio": "2026-12-17T20:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Quinta de pagode no Boteco PodPato com o Grupo Papo Sério.",
+   "fonte": "https://www.instagram.com/p/Dg_BeoEHnZn/"
+  },
+  {
+   "id": "andrey-nunes-podpato-2026-12-18",
+   "titulo": "Andrey Nunes no PodPato",
+   "categoria": "musica",
+   "generos": [
+    "Acústico"
+   ],
+   "atracoes": [
+    "Andrey Nunes"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Boteco PodPato",
+   "instagram": "botecopodpato",
+   "inicio": "2026-12-18T20:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sexta de música ao vivo no Boteco PodPato com Andrey Nunes.",
+   "fonte": "https://www.instagram.com/p/Dg_BeoEHnZn/"
+  },
+  {
+   "id": "fanuel-henrique-podpato-2026-12-19",
+   "titulo": "Fanuel Henrique no PodPato",
+   "categoria": "musica",
+   "generos": [
+    "Acústico",
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Fanuel Henrique"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Boteco PodPato",
+   "instagram": "botecopodpato",
+   "inicio": "2026-12-19T20:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sábado de música ao vivo no Boteco PodPato com Fanuel Henrique.",
+   "fonte": "https://www.instagram.com/p/Dg_BeoEHnZn/"
+  },
+  {
+   "id": "vivy-lyra-zeky-johnson-brauhalle-2026-12-19",
+   "titulo": "Vivy Lyra e Zeky Johnson na Brauhalle",
+   "categoria": "musica",
+   "generos": [
+    "Rock",
+    "Pop"
+   ],
+   "atracoes": [
+    "Vivy Lyra",
+    "Zeky Johnson"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Brauhalle Tap House",
+   "instagram": "brauhallecervejaria",
+   "inicio": "2026-12-19T20:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Noite de rock e pop rock ao vivo na Brauhalle Tap House com Vivy Lyra e Zeky Johnson, a partir das 20h30.",
+   "fonte": "https://www.instagram.com/p/Dg8NJwevvBC/"
+  },
+  {
+   "id": "baile-404-mandelao-unit-2026-12-19",
+   "titulo": "Baile 404: Edição Mandelão na Unit",
+   "categoria": "festa",
+   "generos": [
+    "Funk",
+    "Open bar"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Unit Bar",
+   "endereco": "Av. Tupi, 1413 · Brasília",
+   "lat": -26.2178927,
+   "lng": -52.6732688,
+   "instagram": "unitbarpb",
+   "inicio": "2026-12-19T22:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "A partir de R$ 15 (AlcePass)",
+   "ingressoUrl": "https://alcepass.com.br/",
+   "descricao": "O Baile 404 volta à Unit na edição Mandelão, com open bar. Ingressos na AlcePass.",
+   "fonte": "https://www.instagram.com/p/Dg_M2HBjYhp/"
+  },
+  {
+   "id": "agro-churrasco-agrobar-2026-12-20",
+   "titulo": "Agro Churrasco no Agrobar",
+   "categoria": "gastronomia",
+   "generos": [
+    "Churrasco e costelão"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Agrobar",
+   "endereco": "R. Paraná, 1655",
+   "instagram": "agrobar.patobranco",
+   "inicio": "2026-12-20T12:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "1ª edição do Agro Churrasco: almoço de domingo com costela e três atrações ao vivo.",
+   "fonte": "https://www.instagram.com/reel/Dg5aTcmhFnc/"
+  },
+  {
+   "id": "pato-basquete-x-itatiaiucu-cruzeiro-2027-01-19",
+   "titulo": "Pato Basquete x Itatiaiuçu Cruzeiro (NBB)",
+   "categoria": "esporte",
+   "generos": [],
+   "atracoes": [
+    "Pato Basquete",
+    "Itatiaiuçu Cruzeiro Basquete"
+   ],
+   "cidade": "Pato Branco",
+   "localNome": "Ginásio do Sesi",
+   "endereco": "Sesi Pato Branco",
+   "lat": -26.234993,
+   "lng": -52.6799046,
+   "instagram": "patobasquete",
+   "inicio": "2027-01-19T19:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Pato Basquete recebe o Itatiaiuçu Cruzeiro no Ginásio do Sesi pelo NBB.",
+   "fonte": "https://lnb.com.br/nbb/tabela-de-jogos"
+  },
+  {
+   "id": "super-sabadao-paulinho-dill-tradicao-2026-12-19",
+   "titulo": "Super Sabadão com Paulinho Dill e Maninho",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Paulinho Dill e Maninho"
+   ],
+   "cidade": "Coronel Vivida",
+   "localNome": "Tradição Centro de Eventos",
+   "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+   "lat": -25.9307025,
+   "lng": -52.7184933,
+   "instagram": "tradicaocentrodeeventos",
+   "inicio": "2026-12-19T23:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Quatro horas de bailão raiz no Tradição de Vista Alegre com Paulinho Dill e Maninho. Mulheres não pagam. Ingresso antecipado: (46) 99131-4400.",
+   "fonte": "https://www.instagram.com/p/Dg5a5XwhCC1/"
+  },
+  {
+   "id": "super-domingueira-som-sete-tradicao-2026-12-20",
+   "titulo": "Super Domingueira com Som Sete",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Som Sete"
+   ],
+   "cidade": "Coronel Vivida",
+   "localNome": "Tradição Centro de Eventos",
+   "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+   "lat": -25.9307025,
+   "lng": -52.7184933,
+   "instagram": "tradicaocentrodeeventos",
+   "inicio": "2026-12-20T18:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Mulheres free até 18h",
+   "descricao": "Quatro horas de bailão no Tradição de Vista Alegre com a banda Som Sete a noite toda. Mulheres não pagam chegando até 18h.",
+   "fonte": "https://www.instagram.com/p/Dg5ZWZhBLaS/"
+  },
+  {
+   "id": "festa-de-natal-tradicao-vista-alegre-2026-12-25",
+   "titulo": "Festa de Natal no Tradição de Vista Alegre",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "San Francisco",
+    "Porto do Som",
+    "André & Karina",
+    "Amanda & Alessandra",
+    "Paulinho Dill e Maninho"
+   ],
+   "cidade": "Coronel Vivida",
+   "localNome": "Tradição Centro de Eventos",
+   "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+   "lat": -25.9307025,
+   "lng": -52.7184933,
+   "instagram": "tradicaocentrodeeventos",
+   "inicio": "2026-12-25T17:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Baile de Natal no Tradição de Vista Alegre com San Francisco, Porto do Som, André & Karina, Amanda & Alessandra e Paulinho Dill e Maninho.",
+   "fonte": "https://orole.com.br/"
+  },
+  {
+   "id": "show-de-bandas-primeiro-do-ano-tradicao-2027-01-01",
+   "titulo": "Show de Bandas: Primeiro do Ano",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Indústria Musical",
+    "Banda Céu e Cantos",
+    "Banda Mercosul",
+    "Banda Nave Som",
+    "San Francisco",
+    "Doce Pecado"
+   ],
+   "cidade": "Coronel Vivida",
+   "localNome": "Tradição Centro de Eventos",
+   "endereco": "Tradição de Vista Alegre · Coronel Vivida",
+   "lat": -25.9307025,
+   "lng": -52.7184933,
+   "instagram": "tradicaocentrodeeventos",
+   "inicio": "2027-01-01T16:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Seis bandas no primeiro dia do ano no Tradição de Vista Alegre: Indústria Musical, Céu e Cantos, Mercosul, Nave Som, San Francisco e Doce Pecado, a partir das 16h. Ingressos antecipados: (46) 99131-4400.",
+   "fonte": "https://www.instagram.com/p/Dg0NXRCBoQl/"
+  },
+  {
+   "id": "mateus-zanotti-galpao-2026-12-16",
+   "titulo": "Quartaneja com Mateus Zanotti no Galpão",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Mateus Zanotti"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Galpão Gastro Pub",
+   "instagram": "galpaogastropub",
+   "inicio": "2026-12-16T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada R$ 10",
+   "descricao": "Quarta de sertanejo no Galpão Gastro Pub com Mateus Zanotti.",
+   "fonte": "https://www.instagram.com/p/Dg-YjZukU6M/"
+  },
+  {
+   "id": "isa-fernandes-filipe-guimaraes-galpao-2026-12-17",
+   "titulo": "Isa Fernandes e Filipe Guimarães no Galpão",
+   "categoria": "musica",
+   "generos": [
+    "Acústico"
+   ],
+   "atracoes": [
+    "Isa Fernandes",
+    "Filipe Guimarães"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Galpão Gastro Pub",
+   "instagram": "galpaogastropub",
+   "inicio": "2026-12-17T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada R$ 10",
+   "descricao": "Quinta de música ao vivo no Galpão Gastro Pub com Isa Fernandes e Filipe Guimarães.",
+   "fonte": "https://www.instagram.com/p/Dg-YwHJRZEk/"
+  },
+  {
+   "id": "andri-e-hector-galpao-2026-12-18",
+   "titulo": "Andri & Hector no Galpão",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Andri & Hector"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Galpão Gastro Pub",
+   "instagram": "galpaogastropub",
+   "inicio": "2026-12-18T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada R$ 10",
+   "descricao": "Sexta de sertanejo no Galpão Gastro Pub com Andri & Hector.",
+   "fonte": "https://www.instagram.com/p/Dg-Y-jDxM-6/"
+  },
+  {
+   "id": "brunao-vibes-galpao-2026-12-19",
+   "titulo": "Brunão Vibes no Galpão",
+   "categoria": "musica",
+   "generos": [
+    "Acústico"
+   ],
+   "atracoes": [
+    "Brunão Vibes"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Galpão Gastro Pub",
+   "instagram": "galpaogastropub",
+   "inicio": "2026-12-19T21:30:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada R$ 10",
+   "descricao": "Último sábado do ano no Galpão Gastro Pub, com Brunão Vibes ao vivo. A casa fecha para férias depois deste dia e volta em 07/01.",
+   "fonte": "https://www.instagram.com/p/Dg-ZIE1RTGu/"
+  },
+  {
+   "id": "dvd-andre-e-matheus-celeiro-2026-12-17",
+   "titulo": "Gravação do DVD de André & Matheus no Celeiro",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "André & Matheus"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Celeiro",
+   "lat": -25.7253998,
+   "lng": -53.0957007,
+   "instagram": "celeiro.dv",
+   "inicio": "2026-12-17T20:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "preco": "Reservas: (46) 99104-8660",
+   "descricao": "A dupla André & Matheus grava DVD no Celeiro. Casa abre às 18h; nesta noite as reservas de mesa são só para a área externa: (46) 99104-8660.",
+   "fonte": "https://www.instagram.com/p/Dg7t_SfxP_Y/"
+  },
+  {
+   "id": "diretoria-do-pagode-celeiro-2026-12-18",
+   "titulo": "Diretoria do Pagode no Celeiro",
+   "categoria": "musica",
+   "generos": [
+    "Pagode"
+   ],
+   "atracoes": [
+    "Diretoria do Pagode"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Celeiro",
+   "lat": -25.7253998,
+   "lng": -53.0957007,
+   "instagram": "celeiro.dv",
+   "inicio": "2026-12-18T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada com reserva",
+   "descricao": "Sexta de pagode no Celeiro com a Diretoria do Pagode. Casa abre às 18h e o show começa às 21h. Entrada com reserva pelo (46) 99104-8660.",
+   "fonte": "https://www.instagram.com/p/Dg52XZEi0XJ/"
+  },
+  {
+   "id": "felipe-montenegro-celeiro-2026-12-19",
+   "titulo": "Felipe Montenegro no Celeiro",
+   "categoria": "musica",
+   "generos": [
+    "Sertanejo"
+   ],
+   "atracoes": [
+    "Felipe Montenegro"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Celeiro",
+   "lat": -25.7253998,
+   "lng": -53.0957007,
+   "instagram": "celeiro.dv",
+   "inicio": "2026-12-19T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Entrada com reserva",
+   "descricao": "Noite de modão de viola no Celeiro com Felipe Montenegro. Casa abre às 18h e o show começa às 21h. Entrada com reserva pelo (46) 99104-8660.",
+   "fonte": "https://www.instagram.com/p/Dg5Jryux7qU/"
+  },
+  {
+   "id": "expressao-sul-estacao-caldeirao-dv-2026-12-19",
+   "titulo": "Expressão Sul na Estação Caldeirão",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Expressão Sul"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Estação Caldeirão",
+   "endereco": "Rua Celeste Mazurana · Santa Luzia (saída para a Linha Fazenda)",
+   "lat": -25.7501449,
+   "lng": -53.0749969,
+   "instagram": "caldeiraocasasdeshows",
+   "inicio": "2026-12-19T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "preco": "Elas R$ 5 até 23h · eles R$ 20",
+   "descricao": "Sábado de bailão com o Expressão Sul na Estação Caldeirão. Mulheres R$ 5 até 23h, homens R$ 20, ingressos na bilheteria.",
+   "fonte": "https://www.instagram.com/p/Dg5Kd5dRmYd/"
+  },
+  {
+   "id": "bailao-do-boss-lumi-2026-12-18",
+   "titulo": "Bailão do Boss na Lumi",
+   "categoria": "festa",
+   "generos": [
+    "Sertanejo"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Lumi Lounge Club",
+   "instagram": "lumiloungeclub",
+   "inicio": "2026-12-18T23:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Noite de Bailão do Boss na Lumi Lounge Club, a partir das 23h.",
+   "fonte": "https://www.instagram.com/p/Dg8RY0chAyk/"
+  },
+  {
+   "id": "flashback-2000-three46-2026-12-19",
+   "titulo": "Flashback 2000: última edição",
+   "categoria": "festa",
+   "generos": [
+    "Eletrônica",
+    "Temática"
+   ],
+   "atracoes": [
+    "Joseph DJ",
+    "DJ Izzidro",
+    "Yan DJ"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Three46 Club",
+   "instagram": "three46club",
+   "inicio": "2026-12-19T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Lista: feminino R$ 25 · masculino R$ 30",
+   "descricao": "A última edição da festa Flashback 2000 na Three46 Club, com Joseph DJ, DJ Izzidro e Yan DJ.",
+   "fonte": "https://www.instagram.com/p/Dg-8W5-pAHf/"
+  },
+  {
+   "id": "millennium-e-djavu-montana-2026-12-20",
+   "titulo": "Millennium Cia Show e Banda Djavú no Montana",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Millennium Cia Show",
+    "Banda Djavú"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Montana Club",
+   "instagram": "montanadvoficial",
+   "inicio": "2026-12-20T19:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Elas free até 19h",
+   "descricao": "Domingo de bailão no Montana Club com Millennium Cia Show e Banda Djavú, cinco horas de festa. Elas free até 19h.",
+   "fonte": "https://www.instagram.com/p/Dg92GbqBVci/"
+  },
+  {
+   "id": "natal-montana-caso-marcado-2026-12-25",
+   "titulo": "Natal no Montana com Caso Marcado e Terceira Dimensão",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Banda Caso Marcado",
+    "Terceira Dimensão"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Montana Club",
+   "instagram": "montanadvoficial",
+   "inicio": "2026-12-25T19:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Elas R$ 10 até 19h",
+   "descricao": "Noite de Natal no Montana Club com Banda Caso Marcado e Terceira Dimensão, a partir das 19h. Elas R$ 10 até 19h.",
+   "fonte": "https://www.instagram.com/p/Dg92NvKAUXB/"
+  },
+  {
+   "id": "exposicao-belezas-brasileiras-dois-vizinhos-2026-12-16",
+   "titulo": "Exposição Belezas Brasileiras",
+   "categoria": "cultura",
+   "generos": [
+    "Exposição"
+   ],
+   "cidade": "Dois Vizinhos",
+   "localNome": "Galeria da Arte (anexa à Biblioteca Pública)",
+   "endereco": "Av. Prefeito Dedi Barichello Montagner, 191 · Centro Norte",
+   "instagram": "culturadvz",
+   "inicio": "2026-12-16T07:30:00-03:00",
+   "semHora": false,
+   "gratuito": true,
+   "fim": "2026-12-18T17:30:00-03:00",
+   "preco": "Entrada gratuita",
+   "descricao": "Exposição de artes visuais com obras de artistas de Dois Vizinhos, na Galeria da Arte. Visitação de segunda a sexta, das 7h30 às 11h30 e das 13h30 às 17h30, até 18/12; reabre depois do recesso e fica até março.",
+   "fonte": "https://www.jornaldebeltrao.com.br/"
+  },
+  {
+   "id": "millennium-alma-latina-rei-do-baile-2026-12-18",
+   "titulo": "Millennium e Alma Latina no Rei do Baile",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Banda Millennium",
+    "Banda Alma Latina"
+   ],
+   "cidade": "Realeza",
+   "localNome": "Rei do Baile",
+   "lat": -25.7694,
+   "lng": -53.5326,
+   "instagram": "reidobailee_",
+   "inicio": "2026-12-18T22:45:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Elas free até 22h30 · eles R$ 40",
+   "descricao": "Sexta de Ouro no Rei do Baile: Banda Millennium às 22h45 e Banda Alma Latina fechando a festa. Elas free até 22h30, eles R$ 40 na bilheteria.",
+   "fonte": "https://www.instagram.com/p/Dg5onaOibax/"
+  },
+  {
+   "id": "mati-baile-corpo-e-alma-rei-do-baile-2026-12-20",
+   "titulo": "Mati-baile com Corpo e Alma no Rei do Baile",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Corpo e Alma"
+   ],
+   "cidade": "Realeza",
+   "localNome": "Rei do Baile",
+   "lat": -25.7694,
+   "lng": -53.5326,
+   "instagram": "reidobailee_",
+   "inicio": "2026-12-20T19:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Domingão especial no Rei do Baile com a banda Corpo e Alma a noite toda, a partir das 19h.",
+   "fonte": "https://www.instagram.com/p/Dg87SzQChuS/"
+  },
+  {
+   "id": "show-de-bandas-fim-de-ano-rei-do-baile-2026-12-28",
+   "titulo": "Show de bandas de fim de ano no Rei do Baile",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "cidade": "Realeza",
+   "localNome": "Rei do Baile",
+   "lat": -25.7694,
+   "lng": -53.5326,
+   "instagram": "reidobailee_",
+   "inicio": "2026-12-28T21:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Show de bandas especial de fim de ano no Rei do Baile, com mais de 8 horas de música a partir das 21h.",
+   "fonte": "https://www.instagram.com/reel/DgxxKLZCP3C/"
+  },
+  {
+   "id": "se-beber-nao-case-manifesto-2026-12-19",
+   "titulo": "Se Beber, Não Case! no Manifesto",
+   "categoria": "festa",
+   "generos": [],
+   "atracoes": [
+    "VDJs Brasil"
+   ],
+   "cidade": "Realeza",
+   "localNome": "Manifesto Pub",
+   "endereco": "Av. Bruno Zuttion, 3515 · Centro",
+   "lat": -25.7711014,
+   "lng": -53.5354507,
+   "instagram": "manifesto_pub",
+   "inicio": "2026-12-19T23:00:00-03:00",
+   "semHora": true,
+   "gratuito": false,
+   "descricao": "Sábado de festa no Manifesto Pub com os VDJs Brasil.",
+   "fonte": "https://www.instagram.com/p/Dg0tDi9xmKK/"
+  },
+  {
+   "id": "sexta-delas-quintal-bar-2026-12-18",
+   "titulo": "Sexta Delas no Quintal Bar",
+   "categoria": "festa",
+   "generos": [],
+   "cidade": "Realeza",
+   "localNome": "Quintal Bar",
+   "endereco": "Av. Bruno Zuttion · anexo ao CTG Sinuelo da Saudade",
+   "lat": -25.7649968,
+   "lng": -53.5243231,
+   "instagram": "quintalbar_gastronomia",
+   "inicio": "2026-12-18T23:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "descricao": "Sexta Delas no Quintal Bar, a partir das 23h, com copão de gin a R$ 10 para elas (até durar o estoque).",
+   "fonte": "https://www.instagram.com/p/Dg8Mj5SSR0G/"
+  },
+  {
+   "id": "passarela-caso-marcado-trevao-2026-12-18",
+   "titulo": "Passarela e Caso Marcado no Clube Trevão",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "Banda Passarela",
+    "Banda Caso Marcado"
+   ],
+   "cidade": "Salto do Lontra",
+   "localNome": "Clube Trevão",
+   "instagram": "clubetrevao.reserva",
+   "inicio": "2026-12-18T22:45:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Antecipado: elas R$ 30 · eles R$ 40",
+   "descricao": "Super bailão no Clube Trevão com Banda Passarela e Banda Caso Marcado, pontualmente às 22h45. Antecipados no PIX: (46) 99907-3448.",
+   "fonte": "https://www.instagram.com/p/Dg2iY7vBVl-/"
+  },
+  {
+   "id": "natal-no-aquas-2026-12-25",
+   "titulo": "Natal no Aquas",
+   "categoria": "musica",
+   "generos": [
+    "Bailão"
+   ],
+   "atracoes": [
+    "San Francisco",
+    "Paulinho Dill e Maninho",
+    "Terceira Dimensão",
+    "Porto do Som"
+   ],
+   "cidade": "Salto do Lontra",
+   "localNome": "Aquas Club",
+   "lat": -25.797868,
+   "lng": -53.319372,
+   "instagram": "clubaquas",
+   "inicio": "2026-12-25T18:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Antecipado R$ 40",
+   "descricao": "Especial de Natal no Aquas Club com San Francisco, Paulinho Dill e Maninho, Terceira Dimensão e Porto do Som. Portões abrem às 17h.",
+   "fonte": "https://www.instagram.com/p/DhA3kEUNn8R/"
+  },
+  {
+   "id": "noite-cultural-marmeleiro-2026-12-20",
+   "titulo": "Noite Cultural de Marmeleiro com Gean e Flávio",
+   "categoria": "cultura",
+   "generos": [],
+   "atracoes": [
+    "Gean e Flávio"
+   ],
+   "cidade": "Marmeleiro",
+   "localNome": "Praça da Independência",
+   "instagram": "marmeleiropr",
+   "inicio": "2026-12-20T17:30:00-03:00",
+   "semHora": false,
+   "gratuito": true,
+   "preco": "Entrada gratuita",
+   "descricao": "A partir das 17h30, apresentações das Oficinas Culturais e dos vencedores do Canta Marmeleiro; depois da missa, às 20h, estreia da série documental Marmeleiro 65 Anos e show de Gean e Flávio.",
+   "fonte": "https://www.instagram.com/p/Dg-fDbnRJRa/"
+  },
+  {
+   "id": "treno-do-papai-noel-marmeleiro-2026-12-16",
+   "titulo": "Trenó do Papai Noel em Marmeleiro",
+   "categoria": "outros",
+   "generos": [
+    "Natal",
+    "Infantil"
+   ],
+   "cidade": "Marmeleiro",
+   "localNome": "Praça Central",
+   "instagram": "marmeleiropr",
+   "inicio": "2026-12-16T19:30:00-03:00",
+   "semHora": false,
+   "gratuito": true,
+   "fim": "2026-12-23T22:00:00-03:00",
+   "preco": "Gratuito",
+   "descricao": "O Trenó do Papai Noel passeia pela cidade com as crianças. Todos os dias até 23/12, das 19h30 às 22h, saindo da Praça Central. Passeios gratuitos.",
+   "fonte": "https://www.instagram.com/p/Dg8TrH_xau5/"
+  },
+  {
+   "id": "noite-de-pasteis-paroquia-quedas-2026-12-19",
+   "titulo": "Noite de Pastéis da Renovação Carismática",
+   "categoria": "gastronomia",
+   "generos": [
+    "Festa de comunidade"
+   ],
+   "cidade": "Quedas do Iguaçu",
+   "localNome": "Salão Paroquial",
+   "instagram": "paroquiaquedas",
+   "inicio": "2026-12-19T16:00:00-03:00",
+   "semHora": false,
+   "gratuito": false,
+   "preco": "Pastel R$ 7",
+   "descricao": "Noite de pastéis da Renovação Carismática no Salão Paroquial, a partir das 16h.",
+   "fonte": "https://www.instagram.com/p/Dg7PUPfEWe4/"
+  },
+  {
+   "id": "som-de-faculdade-kroko-deck-pb-2026-12-18",
+   "titulo": "Pagodeck com Som de Faculdade e Nosso Astral",
+   "categoria": "musica",
+   "generos": [
+    "Pagode"
+   ],
+   "atracoes": [
+    "Som de Faculdade",
+    "Nosso Astral"
+   ],
+   "preco": "Ingressos na Cheers",
+   "descricao": "Pagodeck no Kroko Deck de Pato Branco com Som de Faculdade e Nosso Astral na mesma noite. Ingressos na Cheers.",
+   "rev": 2
+  },
+  {
+   "id": "pagodeck-som-de-faculdade-kroko-fb-2026-12-19",
+   "titulo": "Pagodeck com Som de Faculdade e Nosso Astral",
+   "atracoes": [
+    "Som de Faculdade",
+    "Nosso Astral"
+   ],
+   "preco": "Ingressos na Cheers",
+   "descricao": "Noite de Pagodeck no Kroko Deck de Beltrão com Som de Faculdade e Nosso Astral ao vivo.",
+   "rev": 2
+  },
+  {
+   "id": "mc-rahell-dj-limma-consulado-2026-12-19",
+   "titulo": "Sábado Prime com MC Rahell no Consulado",
+   "atracoes": [
+    "MC Rahell",
+    "DJ Limma",
+    "DJ Léo Machado"
+   ],
+   "descricao": "Sábado Prime no Consulado: noite de funk com MC Rahell, DJ Limma e DJ Léo Machado.",
+   "rev": 2
+  },
+  {
+   "id": "eletro-party-magic-2026-12-19",
+   "titulo": "Eletro Party Magic: edição de Natal",
+   "localNome": "Box46 Conveniência",
+   "endereco": "Av. Júlio Assis Cavalheiro, 1931 · Industrial",
+   "lat": -26.0821569,
+   "lng": -53.0477959,
+   "descricao": "Última Eletro Party do ano, edição especial de Natal na Box46, com 6 DJs e muito tech house. Ingressos na Sympla.",
+   "rev": 3
+  },
+  {
+   "id": "reveillon-renascenca-lago-yara-2026-12-30",
+   "titulo": "Réveillon de Renascença com De Corpo e Alma",
+   "inicio": "2026-12-31T22:00:00-03:00",
+   "fim": "2027-01-01T03:00:00-03:00",
+   "atracoes": [
+    "De Corpo e Alma"
+   ],
+   "descricao": "A Prefeitura de Renascença mudou o Réveillon por causa dos estragos das chuvas: o espetáculo de águas e o Réveillon inclusivo foram cancelados, e fica mantido o show da banda De Corpo e Alma em 31 de dezembro.",
+   "rev": 2
+  },
+  {
+   "id": "festival-de-verao-bison-e-comassetto-splendore-2026-12-19",
+   "atracoes": [
+    "Bison & Comassetto",
+    "Resenha da Muerada",
+    "DJ Schons"
+   ],
+   "rev": 2
+  },
+  {
+   "id": "encontro-de-gigantes-bugre-alto-chopinzinho-2026-12-27",
+   "titulo": "Encontro de Gigantes no Bugre Alto",
+   "atracoes": [
+    "Banda Energia Nova",
+    "Banda Nave Som"
+   ],
+   "descricao": "Festa na comunidade do Bugre Alto com Banda Energia Nova e Nave Som. Começa às 17h em ponto; quem chegar até as 17h concorre a um salário.",
+   "rev": 2
+  }
+ ],
+ "remover": [
+  "dj-guga-unit-2027-01-08",
+  "thiago-araujo-casa-blanca-2026-12-12"
+ ]
+}
