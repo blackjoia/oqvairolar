@@ -23,7 +23,11 @@ for (const arq of readdirSync(pasta).filter((f) => f.endsWith('.json'))) {
     if (m.exists && (m.data().rev || 1) >= rev) continue
     if (m.exists && !(await ref.get()).exists) continue // apagado no painel: não volta
     const d = { ...comum, ...resto }
-    await ref.set({ ...d, inicio: Timestamp.fromDate(new Date(d.inicio)), fim: d.fim ? Timestamp.fromDate(new Date(d.fim)) : null, ...(m.exists ? {} : { criadoEm: FieldValue.serverTimestamp() }), atualizadoEm: FieldValue.serverTimestamp() }, { merge: true })
+    // numa correção (rev) sem inicio/fim, mantém as datas que já estão gravadas
+    const datas = {}
+    if (d.inicio) datas.inicio = Timestamp.fromDate(new Date(d.inicio))
+    if (!m.exists || 'fim' in d) datas.fim = d.fim ? Timestamp.fromDate(new Date(d.fim)) : null
+    await ref.set({ ...d, ...datas, ...(m.exists ? {} : { criadoEm: FieldValue.serverTimestamp() }), atualizadoEm: FieldValue.serverTimestamp() }, { merge: true })
     await marca.set({ em: FieldValue.serverTimestamp(), arquivo: arq, rev })
     novos++; console.log(m.exists ? 'atualizado:' : 'novo:', id)
   }
